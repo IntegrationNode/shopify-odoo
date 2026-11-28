@@ -108,7 +108,7 @@
     <div class="privacy-page">
         <div class="container">
             <h1>Privacybeleid</h1>
-            <p class="last-updated"><span>Laatst bijgewerkt</span>: July 5, 2026</p>
+            <p class="last-updated"><span>Laatst bijgewerkt</span>: November 28, 2026</p>
 
             <section class="policy-section">
                 <h2>Overzicht</h2>
@@ -140,12 +140,13 @@
                 <p><strong>Over het Shopify-token:</strong> <span>Het Shopify Admin-token wordt verkregen uit je Odoo-connectorconfiguratie en alleen in het geheugen van de service worker bewaard. Het wordt nooit op schijf opgeslagen en nooit blootgesteld aan de pagina of het DOM.</span></p>
 
                 <h3>Lokaal opgeslagen gegevens</h3>
-                <p>De Extensie slaat een kleine hoeveelheid operationele gegevens lokaal op via Chrome's opslag (chrome.storage.local):</p>
+                <p>De Extensie slaat een kleine hoeveelheid operationele gegevens lokaal op via Chrome's opslag (chrome.storage.local), plus een minimaal installatierecord in de gesynchroniseerde opslag van Chrome (chrome.storage.sync):</p>
                 <ul>
-                    <li>Gedetecteerde Odoo-sessie-informatie (basis-URL en database)</li>
+                    <li>De laatste versie waarvan u de nieuwigheden hebt gezien</li>
                     <li>Een geleerde winkel-naar-instantie-koppeling (welke Shopify-winkel bij welke Odoo-instantie hoort)</li>
                     <li>De installatiedatum van de proefperiode (gebruikt om de gratis proefperiode bij te houden)</li>
-                    <li>Licentieactivatiestatus voor je abonnement</li>
+                    <li>Uw licentiesleutel en het resultaat van de laatste controle</li>
+                    <li>Analysestatus: een willekeurige anonieme identificatie, uw opt-outvoorkeur, markeringen tegen dubbele meldingen en een minimaal installatierecord (installatiedatum en dezelfde anonieme identificatie) in de gesynchroniseerde opslag, om een herinstallatie te onderscheiden van een nieuwe installatie</li>
                 </ul>
                 <p><strong>Geen ordergegevens worden opgeslagen:</strong> <span>Orderdetails gelezen uit Odoo en Shopify worden alleen gebruikt om de vergelijking in je browser te produceren. Ze worden niet opgeslagen voorbij de vluchtige cache die het paneel responsief houdt.</span></p>
             </section>
@@ -166,7 +167,7 @@
                 <p><strong>Alleen-lezen:</strong> <span>De Extensie leest alleen uit Odoo en Shopify. Ze maakt, bewerkt of verwijdert nooit een record in een van beide systemen.</span></p>
                 <p><strong>Netwerk uitsluitend via service worker:</strong> <span>Alle netwerkaanvragen naar Odoo, Shopify en Polar worden uitsluitend gedaan vanuit de service worker van de Extensie. Het geïnjecteerde paneel (contentscript) doet nooit cross-origin-aanvragen en ontvangt nooit je inloggegevens.</span></p>
                 <p><strong>Token alleen in het geheugen:</strong> <span>Het Shopify Admin-token wordt alleen in het geheugen bewaard voor de duur van een vergelijking. Het wordt nooit naar opslag geschreven en nooit blootgesteld aan de pagina of het DOM.</span></p>
-                <p><strong>Alleen lokale opslag:</strong> <span>Operationele gegevens (sessie-informatie, winkelkoppeling, proefperiodedatum, licentiestatus) worden lokaal op je apparaat opgeslagen via Chrome's opslag-API's. Er worden geen ordergegevens naar een externe server verstuurd.</span></p>
+                <p><strong>Alleen lokale opslag:</strong> <span>Operationele gegevens (winkelkoppeling, proefdatum, licentiestatus, analysestatus) worden op uw apparaat opgeslagen via de opslag-API's van Chrome. Er worden geen bestelgegevens opgeslagen of naar servers van derden verzonden.</span></p>
                 <p><strong>Gegevensoverdracht:</strong> <span>De Extensie communiceert rechtstreeks met JE eigen Odoo-instantie en (via de connector) JE eigen Shopify-winkel over HTTPS. Je Odoo-sessie/inloggegevens en ordergegevens worden nooit naar de extensieontwikkelaar of derden gestuurd.</span></p>
             </section>
 
@@ -187,12 +188,12 @@
                 <p>De Extensie gebruikt PostHog (https://posthog.com/), gehost in de EU, voor anonieme gebruiksanalyses. PostHog helpt ons te begrijpen hoe de extensie wordt gebruikt en problemen te identificeren. Verzamelde gegevens omvatten:</p>
                 <ul>
                     <li>Anonieme gebruikers-ID (willekeurige UUID, niet gekoppeld aan uw identiteit)</li>
-                    <li>Functiegebruik-gebeurtenissen (bijv. “order vergeleken” en de uitkomst als code) met basale technische omgevingsinformatie (Odoo-versie en connectortype)</li>
+                    <li>Gebruiksgebeurtenissen (bijv. "bestelling vergeleken" en de uitkomst als code) met basale technische omgevingsinformatie: Odoo-versie en type connector, browserfamilie en taal van de interface, uw toegangsstatus (proefperiode, abonnement of geblokkeerd), dagen sinds de installatie en of de extensie eerder in uw Chrome-profiel was geïnstalleerd. Wanneer een vergelijking Odoo of Shopify niet bereikt, het soort fout en de HTTP-statuscode — nooit de inhoud van het antwoord</li>
                     <li>Abonnementsgebeurtenissen (proef- en licentiestatus — nooit de licentiesleutel)</li>
                     <li>Foutrapporten voor debugging (geen persoonsgegevens of orderinhoud)</li>
                 </ul>
                 <p><strong>PostHog Privacybeleid:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Uitschakelen:</strong> <span>U kunt gebruiksanalyses op elk moment uitschakelen in de instellingen van de Extensie (het tandwielpictogram in het paneel of de popup in de werkbalk). Foutrapporten en integriteitssignalen van de gratis proefperiode blijven actief; ze bevatten geen persoons- of bedrijfsgegevens.</span></p>
+                <p><strong>Uitschakelen:</strong> <span>U kunt gebruiksanalyses op elk moment uitschakelen in de instellingen van de Extensie (het tandwielpictogram in het paneel of de popup in de werkbalk). Foutrapporten en integriteitssignalen van de proefperiode blijven actief; naast foutcodes bevatten ze alleen de browserfamilie en de taal van de interface, en geen persoonlijke of zakelijke gegevens.</span></p>
             </section>
 
             <section class="policy-section">
@@ -219,11 +220,11 @@
 
                 <h3>Aangevraagde machtigingen</h3>
                 <ul>
-                    <li><strong>storage:</strong> <span>Vereist om de gedetecteerde Odoo-sessie-informatie, de geleerde winkel-naar-instantie-koppeling, de installatiedatum van de proefperiode en je licentieactivatiestatus lokaal op te slaan</span></li>
+                    <li><strong>storage:</strong> <span>Vereist om de geleerde koppeling tussen winkel en instantie, de installatiedatum van de proefperiode, uw licentiesleutel en de controlestatus ervan, de laatst bekeken versie en de anonieme analysestatus lokaal op te slaan</span></li>
                     <li><strong>host_permissions (*.myshopify.com):</strong> <span>Vereist om de huidige bestelling via de Shopify Admin API te lezen voor de vergelijking (alleen-lezen)</span></li>
                     <li><strong>host_permissions (*.odoo.com / Odoo.sh):</strong> <span>Vereist om order- en connectorgegevens te lezen uit je Odoo Online- of Odoo.sh-instantie (bijv. jouwbedrijf.odoo.com)</span></li>
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>Vereist voor licentievalidatie, abonnementsbeheer en de gehoste checkout / het klantenportaal</span></li>
-                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Optioneel — wordt alleen tijdens runtime gevraagd als uw Odoo op een eigen domein draait (buiten *.odoo.com)</span></li>
+                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Optioneel — gedeclareerd voor toekomstige ondersteuning van Odoo op eigen domeinen (buiten *.odoo.com); de huidige versie vraagt er nooit om</span></li>
                 </ul>
 
                 <h3>Waarom deze machtigingen?</h3>
@@ -251,7 +252,7 @@
                 <h2>Gegevensbewaring</h2>
                 <p>De Extensie bewaart gegevens als volgt:</p>
                 <ul>
-                    <li><strong>Lokale gegevens:</strong> <span>Sessie-informatie, winkelkoppeling, proefperiodedatum en licentiestatus worden bewaard totdat je de Extensie verwijdert</span></li>
+                    <li><strong>Lokale gegevens:</strong> <span>Winkelkoppeling, proefdatum, licentiestatus en analysestatus worden bewaard totdat u de Extensie verwijdert (het gesynchroniseerde installatierecord blijft in de gesynchroniseerde opslag van uw Chrome-profiel)</span></li>
                     <li><strong>Gecachte antwoorden:</strong> <span>Vluchtige vergelijkingsgegevens worden alleen kort bewaard om het paneel responsief te houden en worden niet permanent opgeslagen</span></li>
                     <li><strong>Ordergegevens:</strong> <span>Orderdetails worden nooit opgeslagen buiten de vluchtige cache die wordt gebruikt om de huidige vergelijking te renderen</span></li>
                 </ul>

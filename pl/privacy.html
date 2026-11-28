@@ -108,7 +108,7 @@
     <div class="privacy-page">
         <div class="container">
             <h1>Polityka prywatności</h1>
-            <p class="last-updated"><span>Ostatnia aktualizacja</span>: July 5, 2026</p>
+            <p class="last-updated"><span>Ostatnia aktualizacja</span>: November 28, 2026</p>
 
             <section class="policy-section">
                 <h2>Przegląd</h2>
@@ -140,12 +140,13 @@
                 <p><strong>O tokenie Shopify:</strong> <span>Token Shopify Admin jest uzyskiwany z konfiguracji konektora Odoo i przechowywany w pamięci wyłącznie w service workerze. Nigdy nie jest utrwalany na dysku ani ujawniany stronie lub DOM.</span></p>
 
                 <h3>Dane przechowywane lokalnie</h3>
-                <p>Rozszerzenie przechowuje niewielką ilość danych operacyjnych lokalnie przy użyciu pamięci Chrome (chrome.storage.local):</p>
+                <p>Rozszerzenie przechowuje niewielką ilość danych operacyjnych lokalnie przy użyciu pamięci Chrome (chrome.storage.local), a także minimalny zapis instalacji w synchronizowanej pamięci Chrome (chrome.storage.sync):</p>
                 <ul>
-                    <li>Wykryte informacje o sesji Odoo (bazowy URL i baza danych)</li>
+                    <li>Ostatnia wersja, której nowości zostały wyświetlone</li>
                     <li>Wyuczone mapowanie sklep–instancja (który sklep Shopify jest przypisany do której instancji Odoo)</li>
                     <li>Data instalacji okresu próbnego (używana do śledzenia bezpłatnego okresu próbnego)</li>
-                    <li>Stan aktywacji licencji dla Twojej subskrypcji</li>
+                    <li>Twój klucz licencyjny i wynik jego ostatniej weryfikacji</li>
+                    <li>Stan analityki: losowy anonimowy identyfikator, Twoja preferencja rezygnacji, znaczniki zapobiegające powtórzeniom oraz minimalny zapis instalacji (data instalacji i ten sam anonimowy identyfikator) w pamięci synchronizowanej, aby odróżnić ponowną instalację od nowej</li>
                 </ul>
                 <p><strong>Żadne dane zamówień nie są utrwalane:</strong> <span>Szczegóły zamówień odczytane z Odoo i Shopify są używane wyłącznie do wygenerowania porównania w przeglądarce. Nie są przechowywane poza tymczasowym buforowaniem w celu utrzymania responsywności panelu.</span></p>
             </section>
@@ -166,7 +167,7 @@
                 <p><strong>Tylko do odczytu:</strong> <span>Rozszerzenie tylko odczytuje dane z Odoo i Shopify. Nigdy nie tworzy, nie edytuje ani nie usuwa żadnego rekordu w żadnym z systemów.</span></p>
                 <p><strong>Sieć wyłącznie przez service worker:</strong> <span>Wszystkie żądania sieciowe do Odoo, Shopify i Polar są wykonywane wyłącznie przez service workera Rozszerzenia. Wstrzyknięty panel (content script) nigdy nie wykonuje żądań cross-origin i nigdy nie otrzymuje Twoich danych uwierzytelniających.</span></p>
                 <p><strong>Token przechowywany w pamięci:</strong> <span>Token Shopify Admin jest przechowywany w pamięci tylko przez czas trwania porównania. Nigdy nie jest zapisywany do pamięci trwałej i nigdy nie jest ujawniany stronie lub DOM.</span></p>
-                <p><strong>Tylko lokalne przechowywanie:</strong> <span>Dane operacyjne (informacje o sesji, mapowanie sklepu, data okresu próbnego, stan licencji) są przechowywane lokalnie na Twoim urządzeniu przy użyciu API pamięci Chrome. Żadne dane zamówień nie są przesyłane do żadnego serwera strony trzeciej.</span></p>
+                <p><strong>Tylko lokalne przechowywanie:</strong> <span>Dane operacyjne (powiązanie sklepów, data okresu próbnego, stan licencji, stan analityki) są przechowywane na Twoim urządzeniu za pomocą interfejsów pamięci Chrome. Żadne dane zamówień nie są przechowywane ani przesyłane do serwerów stron trzecich.</span></p>
                 <p><strong>Transmisja danych:</strong> <span>Rozszerzenie komunikuje się bezpośrednio z TWOJĄ instancją Odoo i (przez konektor) z TWOIM sklepem Shopify przez HTTPS. Twoja sesja/dane uwierzytelniające Odoo i dane zamówień nigdy nie są wysyłane do dewelopera rozszerzenia ani żadnej strony trzeciej.</span></p>
             </section>
 
@@ -187,12 +188,12 @@
                 <p>Rozszerzenie używa PostHog (https://posthog.com/), hostowanego w UE, do anonimowej analityki użytkowania. PostHog pomaga nam zrozumieć, jak rozszerzenie jest używane, i identyfikować problemy. Zbierane dane obejmują:</p>
                 <ul>
                     <li>Anonimowy identyfikator użytkownika (losowy UUID, niepowiązany z Twoją tożsamością)</li>
-                    <li>Zdarzenia użycia funkcji (np. „porównano zamówienie” i jego wynik jako kod) z podstawowymi informacjami technicznymi o środowisku (wersja Odoo i typ konektora)</li>
+                    <li>Zdarzenia użycia funkcji (np. "zamówienie porównane" i jego wynik jako kod) z podstawowymi informacjami technicznymi o środowisku: wersja Odoo i typ konektora, rodzina przeglądarki i język interfejsu, Twój status dostępu (okres próbny, plan lub zablokowany), dni od instalacji oraz czy rozszerzenie było już wcześniej zainstalowane w Twoim profilu Chrome. Gdy porównanie nie może połączyć się z Odoo lub Shopify, rodzaj błędu i kod stanu HTTP — nigdy treść odpowiedzi</li>
                     <li>Zdarzenia cyklu subskrypcji (status okresu próbnego i licencji — nigdy klucz licencyjny)</li>
                     <li>Raporty błędów do debugowania (bez danych osobowych i treści zamówień)</li>
                 </ul>
                 <p><strong>Polityka prywatności PostHog:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Rezygnacja:</strong> <span>Możesz wyłączyć analitykę użytkowania w każdej chwili w ustawieniach Rozszerzenia (ikona zębatki w panelu lub popup na pasku narzędzi). Raporty błędów i sygnały integralności okresu próbnego pozostają aktywne; nie zawierają danych osobowych ani biznesowych.</span></p>
+                <p><strong>Rezygnacja:</strong> <span>Możesz wyłączyć analitykę użytkowania w każdej chwili w ustawieniach Rozszerzenia (ikona zębatki w panelu lub popup na pasku narzędzi). Raporty błędów i sygnały integralności okresu próbnego pozostają aktywne; poza kodami błędów zawierają tylko rodzinę przeglądarki i język interfejsu, bez danych osobowych ani biznesowych.</span></p>
             </section>
 
             <section class="policy-section">
@@ -219,11 +220,11 @@
 
                 <h3>Żądane uprawnienia</h3>
                 <ul>
-                    <li><strong>storage:</strong> <span>Wymagane do lokalnego przechowywania wykrytych informacji o sesji Odoo, wyuczonego mapowania sklep–instancja, daty instalacji okresu próbnego i stanu aktywacji licencji</span></li>
+                    <li><strong>storage:</strong> <span>Wymagane do lokalnego przechowywania wyuczonego powiązania sklepu z instancją, daty instalacji okresu próbnego, Twojego klucza licencyjnego i stanu jego weryfikacji, ostatnio wyświetlonej wersji oraz anonimowego stanu analityki</span></li>
                     <li><strong>host_permissions (*.myshopify.com):</strong> <span>Wymagane do odczytu bieżącego zamówienia przez interfejs Shopify Admin API na potrzeby porównania (tylko do odczytu)</span></li>
                     <li><strong>host_permissions (*.odoo.com / Odoo.sh):</strong> <span>Wymagane do odczytywania danych zamówień i konektora z instancji Odoo Online lub Odoo.sh (np. twojafirma.odoo.com)</span></li>
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>Wymagane do walidacji licencji, zarządzania subskrypcją i hostowanej kasy / portalu klienta</span></li>
-                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Opcjonalne — żądane w czasie działania tylko wtedy, gdy Twoje Odoo działa we własnej domenie (poza *.odoo.com)</span></li>
+                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Opcjonalne — zadeklarowane z myślą o przyszłej obsłudze Odoo we własnych domenach (poza *.odoo.com); obecna wersja nigdy o nie nie prosi</span></li>
                 </ul>
 
                 <h3>Dlaczego te uprawnienia?</h3>
@@ -251,7 +252,7 @@
                 <h2>Przechowywanie danych</h2>
                 <p>Rozszerzenie przechowuje dane w następujący sposób:</p>
                 <ul>
-                    <li><strong>Dane lokalne:</strong> <span>Informacje o sesji, mapowanie sklepu, data okresu próbnego i stan licencji są przechowywane do czasu usunięcia Rozszerzenia</span></li>
+                    <li><strong>Dane lokalne:</strong> <span>Powiązanie sklepów, data okresu próbnego, stan licencji i stan analityki są przechowywane do momentu usunięcia Rozszerzenia (zsynchronizowany zapis instalacji pozostaje w synchronizowanej pamięci Twojego profilu Chrome)</span></li>
                     <li><strong>Buforowane odpowiedzi:</strong> <span>Przejściowe dane porównania są przechowywane tylko chwilowo w celu utrzymania responsywności panelu i nie są utrwalane</span></li>
                     <li><strong>Dane zamówień:</strong> <span>Szczegóły zamówień nigdy nie są przechowywane poza przejściowym buforem używanym do renderowania bieżącego porównania</span></li>
                 </ul>

@@ -544,11 +544,12 @@
       "tokenNoteTitle": "About the Shopify token:",
       "tokenNote": "The Shopify Admin token is obtained from your Odoo connector configuration and kept in memory in the service worker only. It is never persisted to disk and is never exposed to the page or DOM.",
       "localData": "Data Stored Locally",
-      "localDataDesc": "The Extension stores a small amount of operational data locally using Chrome's storage (chrome.storage.local):",
-      "localData1": "Detected Odoo session info (base URL and database)",
+      "localDataDesc": "The Extension stores a small amount of operational data locally using Chrome's storage (chrome.storage.local), plus a minimal installation record in Chrome's synced storage (chrome.storage.sync):",
+      "localData1": "The last version whose release notes you have seen",
       "localData2": "A learned shop-to-instance mapping (which Shopify store maps to which Odoo instance)",
       "localData3": "The trial install date (used to track the free trial period)",
-      "localData4": "License activation state for your subscription",
+      "localData4": "Your license key and the result of its most recent validation",
+      "localData5": "Analytics state: a random anonymous identifier, your opt-out preference, de-duplication flags, and a minimal installation record (installation date and the same anonymous identifier) in synced storage, used to tell a reinstall apart from a new installation",
       "noOrderDataTitle": "No order data is persisted:",
       "noOrderData": "Order details read from Odoo and Shopify are used only to produce the comparison in your browser. They are not stored beyond transient caching to keep the panel responsive."
     },
@@ -573,7 +574,7 @@
       "tokenInMemory": "Token Kept in Memory:",
       "tokenInMemoryDesc": "The Shopify Admin token is held in memory only for the duration of a comparison. It is never written to storage and never exposed to the page or DOM.",
       "localOnly": "Local Storage Only:",
-      "localOnlyDesc": "Operational data (session info, shop mapping, trial date, license state) is stored locally on your device using Chrome's storage APIs. No order data is transmitted to any third-party server.",
+      "localOnlyDesc": "Operational data (shop mapping, trial date, license state, analytics state) is stored on your device using Chrome's storage APIs. No order data is stored or transmitted to any third-party server.",
       "transmission": "Data Transmission:",
       "transmissionDesc": "The Extension communicates directly with YOUR Odoo instance and (via the connector) YOUR Shopify store over HTTPS. Your Odoo session/credentials and order data are never sent to the extension developer or any third party."
     },
@@ -590,13 +591,13 @@
       "importantDesc": "Payment data is handled entirely by Polar and Stripe. The Extension never receives or stores your credit card information.",
       "posthogIntro": "The Extension uses PostHog (https://posthog.com/), hosted in the EU, for anonymous usage analytics. PostHog helps us understand how the extension is used and identify issues. Data collected includes:",
       "posthog1": "Anonymous user ID (random UUID, not linked to your identity)",
-      "posthog2": "Feature usage events (e.g., \"order compared\" and its outcome as a code) with basic technical environment info (Odoo version and connector type)",
+      "posthog2": "Feature usage events (e.g., \"order compared\" and its outcome as a code) with basic technical environment info: Odoo version and connector type, browser family and interface language, your access status (trial, plan, or locked), days since installation, and whether the extension was installed before in your Chrome profile. When a comparison fails to reach Odoo or Shopify, the kind of failure and the HTTP status code — never the content of the response",
       "posthog3": "Subscription lifecycle events (trial and license status — never the license key)",
       "posthog4": "Error reports for debugging (no personal data or order content)",
       "posthogPolicy": "PostHog Privacy Policy:",
       "analytics": "Analytics",
       "optOut": "Opt-out:",
-      "optOutDesc": "You can disable usage analytics at any time in the Extension's settings (the gear icon in the panel, or the toolbar popup). Error reports and free-trial integrity signals remain active; they contain no personal or business data."
+      "optOutDesc": "You can disable usage analytics at any time in the Extension's settings (the gear icon in the panel, or the toolbar popup). Error reports and free-trial integrity signals remain active; besides error codes, they carry only your browser family and interface language, and they contain no personal or business data."
     },
     "dataSharing": {
       "title": "Third-Party Data Sharing",
@@ -617,11 +618,11 @@
       "title": "Permissions Explained",
       "intro": "The Extension requests the following Chrome permissions:",
       "required": "Permissions Requested",
-      "storage": "Required to store the detected Odoo session info, the learned shop-to-instance mapping, the trial install date, and your license activation state locally",
+      "storage": "Required to store the learned shop-to-instance mapping, the trial install date, your license key and its validation state, the last seen version, and the anonymous analytics state locally",
       "hostShopify": "Required to read the current order from the Shopify Admin API for the comparison (read-only)",
       "hostOdoo": "Required to read order and connector data from your Odoo Online or Odoo.sh instance (e.g., yourcompany.odoo.com)",
       "hostPolar": "Required for license validation, subscription management, and the hosted checkout / customer portal",
-      "hostOptional": "Optional — requested at runtime only if your Odoo runs on a custom domain (outside *.odoo.com)",
+      "hostOptional": "Optional — declared for future support of Odoo on custom domains (outside *.odoo.com); the current version never requests it",
       "why": "Why These Permissions?",
       "whyIntro": "Every permission maps directly to a feature you can see:",
       "why1": "Host permissions are ONLY used to read order data from your Shopify store and your Odoo instance, and to talk to Polar for licensing",
@@ -646,7 +647,7 @@
       "title": "Data Retention",
       "intro": "The Extension retains data as follows:",
       "localData": "Local Data:",
-      "localDataDesc": "Session info, shop mapping, trial date, and license state are stored until you remove the Extension",
+      "localDataDesc": "Shop mapping, trial date, license state, and analytics state are stored until you remove the Extension (the synced installation record stays in your Chrome profile's synced storage)",
       "cachedData": "Cached Responses:",
       "cachedDataDesc": "Transient comparison data is kept only briefly to keep the panel responsive and is not persisted",
       "orderData": "Order Data:",
@@ -722,6 +723,11 @@
       "historyColumnsDesc": "Rows that only exist in Odoo (such as gift card payments) now show \"—\" instead of quantities borrowed from the connector.",
       "deliveryGhostRow": "No phantom rows in the delivery check",
       "deliveryGhostRowDesc": "Odoo-only service lines that never produce a delivery order (such as gift card payments) no longer appear in the delivery block."
+    },
+    "v131": {
+      "date": "November 28, 2026",
+      "serverDown": "Odoo being down no longer looks like a logged-out session",
+      "serverDownDesc": "When Odoo answered with a server error page (during maintenance or an update, for example), the panel said your session had expired. It now says the system could not be reached, so you know to try again later instead of logging in again."
     },
     "v130": {
       "date": "November 26, 2026",

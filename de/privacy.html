@@ -108,7 +108,7 @@
     <div class="privacy-page">
         <div class="container">
             <h1>Datenschutzrichtlinie</h1>
-            <p class="last-updated"><span>Zuletzt aktualisiert</span>: July 5, 2026</p>
+            <p class="last-updated"><span>Zuletzt aktualisiert</span>: November 28, 2026</p>
 
             <section class="policy-section">
                 <h2>Übersicht</h2>
@@ -140,12 +140,13 @@
                 <p><strong>Zum Shopify-Token:</strong> <span>Das Shopify-Admin-Token wird aus Ihrer Odoo-Connector-Konfiguration bezogen und ausschließlich im Arbeitsspeicher des Service Workers gehalten. Es wird niemals auf die Festplatte geschrieben und der Seite oder dem DOM niemals zugänglich gemacht.</span></p>
 
                 <h3>Lokal gespeicherte Daten</h3>
-                <p>Die Erweiterung speichert eine kleine Menge betrieblicher Daten lokal über Chromes Speicher (chrome.storage.local):</p>
+                <p>Die Erweiterung speichert eine kleine Menge betrieblicher Daten lokal über Chromes Speicher (chrome.storage.local) sowie einen minimalen Installationseintrag im synchronisierten Speicher von Chrome (chrome.storage.sync):</p>
                 <ul>
-                    <li>Erkannte Odoo-Sitzungsinformationen (Basis-URL und Datenbank)</li>
+                    <li>Die letzte Version, deren Neuerungen Sie gesehen haben</li>
                     <li>Eine erlernte Shop-zu-Instanz-Zuordnung (welcher Shopify-Shop welcher Odoo-Instanz zugeordnet ist)</li>
                     <li>Das Installationsdatum der Testphase (zur Verfolgung der kostenlosen Testperiode)</li>
-                    <li>Lizenzaktivierungsstatus für Ihr Abonnement</li>
+                    <li>Ihr Lizenzschlüssel und das Ergebnis seiner letzten Prüfung</li>
+                    <li>Analytik-Status: eine zufällige anonyme Kennung, Ihre Opt-out-Einstellung, Markierungen gegen Doppelmeldungen und ein minimaler Installationseintrag (Installationsdatum und dieselbe anonyme Kennung) im synchronisierten Speicher, um eine Neuinstallation von einer erneuten Installation zu unterscheiden</li>
                 </ul>
                 <p><strong>Keine Auftragsdaten werden gespeichert:</strong> <span>Aus Odoo und Shopify gelesene Auftragsdetails werden ausschließlich zur Erstellung des Vergleichs in Ihrem Browser verwendet. Sie werden nicht über einen flüchtigen Cache hinaus gespeichert, der das Panel reaktionsfähig hält.</span></p>
             </section>
@@ -166,7 +167,7 @@
                 <p><strong>Nur lesend:</strong> <span>Die Erweiterung liest nur aus Odoo und Shopify. Sie erstellt, bearbeitet oder löscht niemals einen Datensatz in einem der beiden Systeme.</span></p>
                 <p><strong>Ausschließlich Service-Worker-Netzwerk:</strong> <span>Alle Netzwerkanfragen an Odoo, Shopify und Polar werden ausschließlich vom Service Worker der Erweiterung gestellt. Das eingebettete Panel (Content Script) stellt niemals Cross-Origin-Anfragen und empfängt niemals Ihre Anmeldedaten.</span></p>
                 <p><strong>Token nur im Arbeitsspeicher:</strong> <span>Das Shopify-Admin-Token wird nur für die Dauer eines Vergleichs im Arbeitsspeicher gehalten. Es wird niemals in den Speicher geschrieben und der Seite oder dem DOM niemals zugänglich gemacht.</span></p>
-                <p><strong>Ausschließlich lokale Speicherung:</strong> <span>Betriebsdaten (Sitzungsinformationen, Shop-Zuordnung, Testdatum, Lizenzstatus) werden lokal auf Ihrem Gerät über Chromes Speicher-APIs gespeichert. Es werden keine Auftragsdaten an Server Dritter übermittelt.</span></p>
+                <p><strong>Ausschließlich lokale Speicherung:</strong> <span>Betriebsdaten (Shop-Zuordnung, Testdatum, Lizenzstatus, Analytik-Status) werden über die Speicher-APIs von Chrome auf Ihrem Gerät gespeichert. Keine Bestelldaten werden gespeichert oder an Server Dritter übertragen.</span></p>
                 <p><strong>Datenübertragung:</strong> <span>Die Erweiterung kommuniziert direkt mit IHRER Odoo-Instanz und (über den Connector) IHREM Shopify-Shop über HTTPS. Ihre Odoo-Sitzung/Anmeldedaten und Auftragsdaten werden niemals an den Erweiterungsentwickler oder Dritte gesendet.</span></p>
             </section>
 
@@ -187,12 +188,12 @@
                 <p>Die Erweiterung verwendet PostHog (https://posthog.com/), gehostet in der EU, für anonyme Nutzungsanalysen. PostHog hilft uns zu verstehen, wie die Erweiterung verwendet wird, und Probleme zu identifizieren. Gesammelte Daten umfassen:</p>
                 <ul>
                     <li>Anonyme Benutzer-ID (zufällige UUID, nicht mit Ihrer Identität verknüpft)</li>
-                    <li>Funktionsnutzungs-Ereignisse (z. B. „Bestellung verglichen“ und ihr Ergebnis als Code) mit grundlegenden technischen Umgebungsinformationen (Odoo-Version und Konnektor-Typ)</li>
+                    <li>Nutzungsereignisse (z. B. "Bestellung verglichen" und ihr Ergebnis als Code) mit grundlegenden technischen Umgebungsinformationen: Odoo-Version und Konnektortyp, Browserfamilie und Sprache der Oberfläche, Ihr Zugangsstatus (Testphase, Plan oder gesperrt), Tage seit der Installation und ob die Erweiterung schon einmal in Ihrem Chrome-Profil installiert war. Wenn ein Vergleich Odoo oder Shopify nicht erreicht, die Art des Fehlers und der HTTP-Statuscode — niemals der Inhalt der Antwort</li>
                     <li>Abonnement-Ereignisse (Test- und Lizenzstatus — niemals der Lizenzschlüssel)</li>
                     <li>Fehlerberichte zur Fehlerbehebung (keine personenbezogenen Daten oder Bestellinhalte)</li>
                 </ul>
                 <p><strong>PostHog Datenschutzrichtlinie:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Deaktivieren:</strong> <span>Sie können die Nutzungsanalytik jederzeit in den Einstellungen der Erweiterung deaktivieren (Zahnrad-Symbol im Panel oder Popup in der Symbolleiste). Fehlerberichte und Integritätssignale der Testphase bleiben aktiv; sie enthalten keine personenbezogenen oder geschäftlichen Daten.</span></p>
+                <p><strong>Deaktivieren:</strong> <span>Sie können die Nutzungsanalytik jederzeit in den Einstellungen der Erweiterung deaktivieren (Zahnrad-Symbol im Panel oder Popup in der Symbolleiste). Fehlerberichte und Integritätssignale der Testphase bleiben aktiv; neben Fehlercodes enthalten sie nur die Browserfamilie und die Sprache der Oberfläche und keine personenbezogenen oder geschäftlichen Daten.</span></p>
             </section>
 
             <section class="policy-section">
@@ -219,11 +220,11 @@
 
                 <h3>Angeforderte Berechtigungen</h3>
                 <ul>
-                    <li><strong>storage:</strong> <span>Erforderlich, um die erkannten Odoo-Sitzungsinformationen, die erlernte Shop-zu-Instanz-Zuordnung, das Testinstallationsdatum und Ihren Lizenzaktivierungsstatus lokal zu speichern</span></li>
+                    <li><strong>storage:</strong> <span>Erforderlich, um die gelernte Zuordnung von Shop zu Instanz, das Installationsdatum der Testphase, Ihren Lizenzschlüssel und dessen Prüfstatus, die zuletzt gesehene Version und den anonymen Analytik-Status lokal zu speichern</span></li>
                     <li><strong>host_permissions (*.myshopify.com):</strong> <span>Erforderlich, um die aktuelle Bestellung über die Shopify-Admin-API für den Vergleich zu lesen (schreibgeschützt)</span></li>
                     <li><strong>host_permissions (*.odoo.com / Odoo.sh):</strong> <span>Erforderlich, um Auftrags- und Connector-Daten von Ihrer Odoo Online- oder Odoo.sh-Instanz zu lesen (z. B. ihrefirma.odoo.com)</span></li>
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>Erforderlich für Lizenzvalidierung, Abonnementverwaltung und den gehosteten Checkout / das Kundenportal</span></li>
-                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Optional — wird nur zur Laufzeit angefordert, wenn Ihr Odoo unter einer eigenen Domain läuft (außerhalb von *.odoo.com)</span></li>
+                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Optional — deklariert für die künftige Unterstützung von Odoo auf eigenen Domains (außerhalb von *.odoo.com); die aktuelle Version fordert sie nie an</span></li>
                 </ul>
 
                 <h3>Warum diese Berechtigungen?</h3>
@@ -251,7 +252,7 @@
                 <h2>Datenspeicherdauer</h2>
                 <p>Die Erweiterung bewahrt Daten wie folgt auf:</p>
                 <ul>
-                    <li><strong>Lokale Daten:</strong> <span>Sitzungsinformationen, Shop-Zuordnung, Testdatum und Lizenzstatus werden gespeichert, bis Sie die Erweiterung entfernen</span></li>
+                    <li><strong>Lokale Daten:</strong> <span>Shop-Zuordnung, Testdatum, Lizenzstatus und Analytik-Status werden gespeichert, bis Sie die Erweiterung entfernen (der synchronisierte Installationseintrag bleibt im synchronisierten Speicher Ihres Chrome-Profils)</span></li>
                     <li><strong>Zwischengespeicherte Antworten:</strong> <span>Flüchtige Vergleichsdaten werden nur kurz aufbewahrt, um das Panel reaktionsfähig zu halten, und werden nicht dauerhaft gespeichert</span></li>
                     <li><strong>Auftragsdaten:</strong> <span>Auftragsdetails werden niemals über den flüchtigen Cache hinaus gespeichert, der zur Darstellung des aktuellen Vergleichs verwendet wird</span></li>
                 </ul>

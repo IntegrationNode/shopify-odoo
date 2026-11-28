@@ -108,7 +108,7 @@
     <div class="privacy-page">
         <div class="container">
             <h1>Privacy Policy</h1>
-            <p class="last-updated"><span>Last updated</span>: July 5, 2026</p>
+            <p class="last-updated"><span>Last updated</span>: November 28, 2026</p>
 
             <section class="policy-section">
                 <h2>Overview</h2>
@@ -140,12 +140,13 @@
                 <p><strong>About the Shopify token:</strong> <span>The Shopify Admin token is obtained from your Odoo connector configuration and kept in memory in the service worker only. It is never persisted to disk and is never exposed to the page or DOM.</span></p>
 
                 <h3>Data Stored Locally</h3>
-                <p>The Extension stores a small amount of operational data locally using Chrome's storage (chrome.storage.local):</p>
+                <p>The Extension stores a small amount of operational data locally using Chrome's storage (chrome.storage.local), plus a minimal installation record in Chrome's synced storage (chrome.storage.sync):</p>
                 <ul>
-                    <li>Detected Odoo session info (base URL and database)</li>
+                    <li>The last version whose release notes you have seen</li>
                     <li>A learned shop-to-instance mapping (which Shopify store maps to which Odoo instance)</li>
                     <li>The trial install date (used to track the free trial period)</li>
-                    <li>License activation state for your subscription</li>
+                    <li>Your license key and the result of its most recent validation</li>
+                    <li>Analytics state: a random anonymous identifier, your opt-out preference, de-duplication flags, and a minimal installation record (installation date and the same anonymous identifier) in synced storage, used to tell a reinstall apart from a new installation</li>
                 </ul>
                 <p><strong>No order data is persisted:</strong> <span>Order details read from Odoo and Shopify are used only to produce the comparison in your browser. They are not stored beyond transient caching to keep the panel responsive.</span></p>
             </section>
@@ -166,7 +167,7 @@
                 <p><strong>Read-Only:</strong> <span>The Extension only reads from Odoo and Shopify. It never creates, edits, or deletes any record in either system.</span></p>
                 <p><strong>Service-Worker-Only Network:</strong> <span>All network requests to Odoo, Shopify, and Polar are made exclusively from the Extension's service worker. The injected panel (content script) never makes cross-origin requests and never receives your credentials.</span></p>
                 <p><strong>Token Kept in Memory:</strong> <span>The Shopify Admin token is held in memory only for the duration of a comparison. It is never written to storage and never exposed to the page or DOM.</span></p>
-                <p><strong>Local Storage Only:</strong> <span>Operational data (session info, shop mapping, trial date, license state) is stored locally on your device using Chrome's storage APIs. No order data is transmitted to any third-party server.</span></p>
+                <p><strong>Local Storage Only:</strong> <span>Operational data (shop mapping, trial date, license state, analytics state) is stored on your device using Chrome's storage APIs. No order data is stored or transmitted to any third-party server.</span></p>
                 <p><strong>Data Transmission:</strong> <span>The Extension communicates directly with YOUR Odoo instance and (via the connector) YOUR Shopify store over HTTPS. Your Odoo session/credentials and order data are never sent to the extension developer or any third party.</span></p>
             </section>
 
@@ -187,12 +188,12 @@
                 <p>The Extension uses PostHog (https://posthog.com/), hosted in the EU, for anonymous usage analytics. PostHog helps us understand how the extension is used and identify issues. Data collected includes:</p>
                 <ul>
                     <li>Anonymous user ID (random UUID, not linked to your identity)</li>
-                    <li>Feature usage events (e.g., "order compared" and its outcome as a code) with basic technical environment info (Odoo version and connector type)</li>
+                    <li>Feature usage events (e.g., "order compared" and its outcome as a code) with basic technical environment info: Odoo version and connector type, browser family and interface language, your access status (trial, plan, or locked), days since installation, and whether the extension was installed before in your Chrome profile. When a comparison fails to reach Odoo or Shopify, the kind of failure and the HTTP status code — never the content of the response</li>
                     <li>Subscription lifecycle events (trial and license status — never the license key)</li>
                     <li>Error reports for debugging (no personal data or order content)</li>
                 </ul>
                 <p><strong>PostHog Privacy Policy:</strong> <a href="https://posthog.com/privacy" target="_blank">https://posthog.com/privacy</a></p>
-                <p><strong>Opt-out:</strong> <span>You can disable usage analytics at any time in the Extension's settings (the gear icon in the panel, or the toolbar popup). Error reports and free-trial integrity signals remain active; they contain no personal or business data.</span></p>
+                <p><strong>Opt-out:</strong> <span>You can disable usage analytics at any time in the Extension's settings (the gear icon in the panel, or the toolbar popup). Error reports and free-trial integrity signals remain active; besides error codes, they carry only your browser family and interface language, and they contain no personal or business data.</span></p>
             </section>
 
             <section class="policy-section">
@@ -219,11 +220,11 @@
 
                 <h3>Permissions Requested</h3>
                 <ul>
-                    <li><strong>storage:</strong> <span>Required to store the detected Odoo session info, the learned shop-to-instance mapping, the trial install date, and your license activation state locally</span></li>
+                    <li><strong>storage:</strong> <span>Required to store the learned shop-to-instance mapping, the trial install date, your license key and its validation state, the last seen version, and the anonymous analytics state locally</span></li>
                     <li><strong>host_permissions (*.myshopify.com):</strong> <span>Required to read the current order from the Shopify Admin API for the comparison (read-only)</span></li>
                     <li><strong>host_permissions (*.odoo.com / Odoo.sh):</strong> <span>Required to read order and connector data from your Odoo Online or Odoo.sh instance (e.g., yourcompany.odoo.com)</span></li>
                     <li><strong>host_permissions (api.polar.sh):</strong> <span>Required for license validation, subscription management, and the hosted checkout / customer portal</span></li>
-                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Optional — requested at runtime only if your Odoo runs on a custom domain (outside *.odoo.com)</span></li>
+                    <li><strong>optional_host_permissions (https://*/*):</strong> <span>Optional — declared for future support of Odoo on custom domains (outside *.odoo.com); the current version never requests it</span></li>
                 </ul>
 
                 <h3>Why These Permissions?</h3>
@@ -251,7 +252,7 @@
                 <h2>Data Retention</h2>
                 <p>The Extension retains data as follows:</p>
                 <ul>
-                    <li><strong>Local Data:</strong> <span>Session info, shop mapping, trial date, and license state are stored until you remove the Extension</span></li>
+                    <li><strong>Local Data:</strong> <span>Shop mapping, trial date, license state, and analytics state are stored until you remove the Extension (the synced installation record stays in your Chrome profile's synced storage)</span></li>
                     <li><strong>Cached Responses:</strong> <span>Transient comparison data is kept only briefly to keep the panel responsive and is not persisted</span></li>
                     <li><strong>Order Data:</strong> <span>Order details are never stored beyond the transient cache used to render the current comparison</span></li>
                 </ul>

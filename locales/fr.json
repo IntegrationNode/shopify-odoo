@@ -544,11 +544,12 @@
       "tokenNoteTitle": "À propos du token Shopify :",
       "tokenNote": "Le token Admin Shopify est obtenu depuis la configuration de votre connecteur Odoo et conservé uniquement en mémoire dans le service worker. Il n'est jamais persisté sur disque et n'est jamais exposé à la page ou au DOM.",
       "localData": "Données stockées localement",
-      "localDataDesc": "L'Extension stocke une petite quantité de données opérationnelles localement en utilisant le stockage Chrome (chrome.storage.local) :",
-      "localData1": "Informations de session Odoo détectées (URL de base et base de données)",
+      "localDataDesc": "L'Extension stocke une petite quantité de données opérationnelles localement en utilisant le stockage Chrome (chrome.storage.local), ainsi qu'un enregistrement d'installation minimal dans le stockage synchronisé de Chrome (chrome.storage.sync) :",
+      "localData1": "La dernière version dont vous avez vu les nouveautés",
       "localData2": "Un mappage boutique-instance appris (quelle boutique Shopify correspond à quelle instance Odoo)",
       "localData3": "La date d'installation de l'essai (utilisée pour suivre la période d'essai gratuit)",
-      "localData4": "État d'activation de la licence pour votre abonnement",
+      "localData4": "Votre clé de licence et le résultat de sa dernière validation",
+      "localData5": "État des analyses : un identifiant anonyme aléatoire, votre préférence de désactivation, des indicateurs anti-doublons et un enregistrement d'installation minimal (date d'installation et le même identifiant anonyme) dans le stockage synchronisé, pour distinguer une réinstallation d'une nouvelle installation",
       "noOrderDataTitle": "Aucune donnée de commande n'est persistée :",
       "noOrderData": "Les détails de commande lus depuis Odoo et Shopify sont utilisés uniquement pour produire la comparaison dans votre navigateur. Ils ne sont pas stockés au-delà d'un cache transitoire pour maintenir la réactivité du panneau."
     },
@@ -573,7 +574,7 @@
       "tokenInMemory": "Token conservé en mémoire :",
       "tokenInMemoryDesc": "Le token Admin Shopify est conservé en mémoire uniquement pendant la durée d'une comparaison. Il n'est jamais écrit dans le stockage et n'est jamais exposé à la page ou au DOM.",
       "localOnly": "Stockage local uniquement :",
-      "localOnlyDesc": "Les données opérationnelles (informations de session, mappage boutique, date d'essai, état de la licence) sont stockées localement sur votre appareil en utilisant les API de stockage Chrome. Aucune donnée de commande n'est transmise à un serveur tiers.",
+      "localOnlyDesc": "Les données opérationnelles (association des boutiques, date d'essai, état de la licence, état des analyses) sont stockées sur votre appareil via les API de stockage de Chrome. Aucune donnée de commande n'est stockée ni transmise à un serveur tiers.",
       "transmission": "Transmission des données :",
       "transmissionDesc": "L'Extension communique directement avec VOTRE instance Odoo et (via le connecteur) VOTRE boutique Shopify via HTTPS. Vos identifiants/session Odoo et vos données de commande ne sont jamais envoyés au développeur de l'extension ni à un tiers."
     },
@@ -590,13 +591,13 @@
       "importantDesc": "Les données de paiement sont entièrement gérées par Polar et Stripe. L'Extension ne reçoit ni ne stocke jamais vos informations de carte bancaire.",
       "posthogIntro": "L'Extension utilise PostHog (https://posthog.com/), hébergé dans l'UE, pour des analyses d'utilisation anonymes. PostHog nous aide à comprendre comment l'extension est utilisée et à identifier les problèmes. Les données collectées incluent:",
       "posthog1": "ID utilisateur anonyme (UUID aléatoire, non lié à votre identité)",
-      "posthog2": "Événements d'utilisation des fonctionnalités (p. ex. « commande comparée » et son résultat sous forme de code) avec des informations techniques de base sur l'environnement (version d'Odoo et type de connecteur)",
+      "posthog2": "Événements d'utilisation des fonctionnalités (par ex. « commande comparée » et son résultat sous forme de code) avec des informations techniques de base sur l'environnement : version d'Odoo et type de connecteur, famille du navigateur et langue de l'interface, votre statut d'accès (essai, formule ou bloqué), jours depuis l'installation et si l'extension avait déjà été installée dans votre profil Chrome. Lorsqu'une comparaison ne parvient pas à joindre Odoo ou Shopify, le type d'échec et le code d'état HTTP — jamais le contenu de la réponse",
       "posthog3": "Événements du cycle d'abonnement (statut de l'essai et de la licence — jamais la clé de licence)",
       "posthog4": "Rapports d'erreurs pour le débogage (aucune donnée personnelle ni contenu de commande)",
       "posthogPolicy": "Politique de Confidentialité de PostHog:",
       "analytics": "Analytiques",
       "optOut": "Désactiver:",
-      "optOutDesc": "Vous pouvez désactiver les analyses d'utilisation à tout moment dans les paramètres de l'Extension (l'icône d'engrenage du panneau ou le popup de la barre d'outils). Les rapports d'erreurs et les signaux d'intégrité de l'essai gratuit restent actifs ; ils ne contiennent aucune donnée personnelle ou commerciale."
+      "optOutDesc": "Vous pouvez désactiver les analyses d'utilisation à tout moment dans les paramètres de l'Extension (l'icône d'engrenage du panneau ou le popup de la barre d'outils). Les rapports d'erreurs et les signaux d'intégrité de l'essai restent actifs ; en plus des codes d'erreur, ils ne contiennent que la famille du navigateur et la langue de l'interface, et aucune donnée personnelle ou commerciale."
     },
     "dataSharing": {
       "title": "Partage de données avec des tiers",
@@ -617,11 +618,11 @@
       "title": "Autorisations expliquées",
       "intro": "L'Extension demande les autorisations Chrome suivantes :",
       "required": "Autorisations demandées",
-      "storage": "Nécessaire pour stocker localement les informations de session Odoo détectées, le mappage boutique-instance appris, la date d'installation de l'essai et votre état d'activation de licence",
+      "storage": "Nécessaire pour stocker localement l'association apprise entre boutique et instance, la date d'installation de l'essai, votre clé de licence et son état de validation, la dernière version vue et l'état anonyme des analyses",
       "hostShopify": "Nécessaire pour lire la commande actuelle via l'API Shopify Admin pour la comparaison (lecture seule)",
       "hostOdoo": "Nécessaire pour lire les données de commande et de connecteur depuis votre instance Odoo Online ou Odoo.sh (ex. : votreentreprise.odoo.com)",
       "hostPolar": "Nécessaire pour la validation de licence, la gestion des abonnements et le paiement/portail client hébergé",
-      "hostOptional": "Facultatif — demandé à l'exécution uniquement si votre Odoo utilise un domaine personnalisé (hors *.odoo.com)",
+      "hostOptional": "Facultatif — déclaré pour une prise en charge future d'Odoo sur des domaines personnalisés (hors *.odoo.com) ; la version actuelle ne le demande jamais",
       "why": "Pourquoi ces autorisations ?",
       "whyIntro": "Chaque autorisation correspond directement à une fonctionnalité visible :",
       "why1": "Les permissions d'hôte servent UNIQUEMENT à lire les données de commande de votre boutique Shopify et de votre instance Odoo, et à communiquer avec Polar pour la gestion des licences",
@@ -646,7 +647,7 @@
       "title": "Conservation des données",
       "intro": "L'Extension conserve les données de la manière suivante :",
       "localData": "Données locales :",
-      "localDataDesc": "Les informations de session, le mappage boutique, la date d'essai et l'état de la licence sont stockés jusqu'à ce que vous supprimiez l'Extension",
+      "localDataDesc": "L'association des boutiques, la date d'essai, l'état de la licence et l'état des analyses sont conservés jusqu'à ce que vous supprimiez l'Extension (l'enregistrement d'installation synchronisé reste dans le stockage synchronisé de votre profil Chrome)",
       "cachedData": "Réponses mises en cache :",
       "cachedDataDesc": "Les données de comparaison transitoires sont conservées brièvement uniquement pour maintenir la réactivité du panneau et ne sont pas persistées",
       "orderData": "Données de commande :",
@@ -722,6 +723,11 @@
       "historyColumnsDesc": "Les lignes qui n'existent que dans Odoo (comme les paiements par carte cadeau) affichent désormais « — » au lieu de quantités empruntées au connecteur.",
       "deliveryGhostRow": "Plus de lignes fantômes dans la vérification de livraison",
       "deliveryGhostRowDesc": "Les lignes de service présentes uniquement dans Odoo qui ne génèrent jamais de bon de livraison (comme les paiements par carte cadeau) n'apparaissent plus dans le bloc livraison."
+    },
+    "v131": {
+      "date": "28 novembre 2026",
+      "serverDown": "Une panne d'Odoo ne ressemble plus à une session fermée",
+      "serverDownDesc": "Quand Odoo répondait par une page d'erreur du serveur (pendant une maintenance ou une mise à jour, par exemple), le panneau indiquait que votre session avait expiré. Il indique désormais que le système est injoignable : vous savez qu'il faut réessayer plus tard au lieu de vous reconnecter."
     },
     "v130": {
       "date": "26 novembre 2026",

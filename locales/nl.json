@@ -544,11 +544,12 @@
       "tokenNoteTitle": "Over het Shopify-token:",
       "tokenNote": "Het Shopify Admin-token wordt verkregen uit je Odoo-connectorconfiguratie en alleen in het geheugen van de service worker bewaard. Het wordt nooit op schijf opgeslagen en nooit blootgesteld aan de pagina of het DOM.",
       "localData": "Lokaal opgeslagen gegevens",
-      "localDataDesc": "De Extensie slaat een kleine hoeveelheid operationele gegevens lokaal op via Chrome's opslag (chrome.storage.local):",
-      "localData1": "Gedetecteerde Odoo-sessie-informatie (basis-URL en database)",
+      "localDataDesc": "De Extensie slaat een kleine hoeveelheid operationele gegevens lokaal op via Chrome's opslag (chrome.storage.local), plus een minimaal installatierecord in de gesynchroniseerde opslag van Chrome (chrome.storage.sync):",
+      "localData1": "De laatste versie waarvan u de nieuwigheden hebt gezien",
       "localData2": "Een geleerde winkel-naar-instantie-koppeling (welke Shopify-winkel bij welke Odoo-instantie hoort)",
       "localData3": "De installatiedatum van de proefperiode (gebruikt om de gratis proefperiode bij te houden)",
-      "localData4": "Licentieactivatiestatus voor je abonnement",
+      "localData4": "Uw licentiesleutel en het resultaat van de laatste controle",
+      "localData5": "Analysestatus: een willekeurige anonieme identificatie, uw opt-outvoorkeur, markeringen tegen dubbele meldingen en een minimaal installatierecord (installatiedatum en dezelfde anonieme identificatie) in de gesynchroniseerde opslag, om een herinstallatie te onderscheiden van een nieuwe installatie",
       "noOrderDataTitle": "Geen ordergegevens worden opgeslagen:",
       "noOrderData": "Orderdetails gelezen uit Odoo en Shopify worden alleen gebruikt om de vergelijking in je browser te produceren. Ze worden niet opgeslagen voorbij de vluchtige cache die het paneel responsief houdt."
     },
@@ -573,7 +574,7 @@
       "tokenInMemory": "Token alleen in het geheugen:",
       "tokenInMemoryDesc": "Het Shopify Admin-token wordt alleen in het geheugen bewaard voor de duur van een vergelijking. Het wordt nooit naar opslag geschreven en nooit blootgesteld aan de pagina of het DOM.",
       "localOnly": "Alleen lokale opslag:",
-      "localOnlyDesc": "Operationele gegevens (sessie-informatie, winkelkoppeling, proefperiodedatum, licentiestatus) worden lokaal op je apparaat opgeslagen via Chrome's opslag-API's. Er worden geen ordergegevens naar een externe server verstuurd.",
+      "localOnlyDesc": "Operationele gegevens (winkelkoppeling, proefdatum, licentiestatus, analysestatus) worden op uw apparaat opgeslagen via de opslag-API's van Chrome. Er worden geen bestelgegevens opgeslagen of naar servers van derden verzonden.",
       "transmission": "Gegevensoverdracht:",
       "transmissionDesc": "De Extensie communiceert rechtstreeks met JE eigen Odoo-instantie en (via de connector) JE eigen Shopify-winkel over HTTPS. Je Odoo-sessie/inloggegevens en ordergegevens worden nooit naar de extensieontwikkelaar of derden gestuurd."
     },
@@ -590,13 +591,13 @@
       "importantDesc": "Betalingsgegevens worden volledig afgehandeld door Polar en Stripe. De Extensie ontvangt of slaat nooit je creditcardgegevens op.",
       "posthogIntro": "De Extensie gebruikt PostHog (https://posthog.com/), gehost in de EU, voor anonieme gebruiksanalyses. PostHog helpt ons te begrijpen hoe de extensie wordt gebruikt en problemen te identificeren. Verzamelde gegevens omvatten:",
       "posthog1": "Anonieme gebruikers-ID (willekeurige UUID, niet gekoppeld aan uw identiteit)",
-      "posthog2": "Functiegebruik-gebeurtenissen (bijv. “order vergeleken” en de uitkomst als code) met basale technische omgevingsinformatie (Odoo-versie en connectortype)",
+      "posthog2": "Gebruiksgebeurtenissen (bijv. \"bestelling vergeleken\" en de uitkomst als code) met basale technische omgevingsinformatie: Odoo-versie en type connector, browserfamilie en taal van de interface, uw toegangsstatus (proefperiode, abonnement of geblokkeerd), dagen sinds de installatie en of de extensie eerder in uw Chrome-profiel was geïnstalleerd. Wanneer een vergelijking Odoo of Shopify niet bereikt, het soort fout en de HTTP-statuscode — nooit de inhoud van het antwoord",
       "posthog3": "Abonnementsgebeurtenissen (proef- en licentiestatus — nooit de licentiesleutel)",
       "posthog4": "Foutrapporten voor debugging (geen persoonsgegevens of orderinhoud)",
       "posthogPolicy": "PostHog Privacybeleid:",
       "analytics": "Analytics",
       "optOut": "Uitschakelen:",
-      "optOutDesc": "U kunt gebruiksanalyses op elk moment uitschakelen in de instellingen van de Extensie (het tandwielpictogram in het paneel of de popup in de werkbalk). Foutrapporten en integriteitssignalen van de gratis proefperiode blijven actief; ze bevatten geen persoons- of bedrijfsgegevens."
+      "optOutDesc": "U kunt gebruiksanalyses op elk moment uitschakelen in de instellingen van de Extensie (het tandwielpictogram in het paneel of de popup in de werkbalk). Foutrapporten en integriteitssignalen van de proefperiode blijven actief; naast foutcodes bevatten ze alleen de browserfamilie en de taal van de interface, en geen persoonlijke of zakelijke gegevens."
     },
     "dataSharing": {
       "title": "Gegevens delen met derden",
@@ -617,11 +618,11 @@
       "title": "Machtigingen uitgelegd",
       "intro": "De Extensie vraagt de volgende Chrome-machtigingen aan:",
       "required": "Aangevraagde machtigingen",
-      "storage": "Vereist om de gedetecteerde Odoo-sessie-informatie, de geleerde winkel-naar-instantie-koppeling, de installatiedatum van de proefperiode en je licentieactivatiestatus lokaal op te slaan",
+      "storage": "Vereist om de geleerde koppeling tussen winkel en instantie, de installatiedatum van de proefperiode, uw licentiesleutel en de controlestatus ervan, de laatst bekeken versie en de anonieme analysestatus lokaal op te slaan",
       "hostShopify": "Vereist om de huidige bestelling via de Shopify Admin API te lezen voor de vergelijking (alleen-lezen)",
       "hostOdoo": "Vereist om order- en connectorgegevens te lezen uit je Odoo Online- of Odoo.sh-instantie (bijv. jouwbedrijf.odoo.com)",
       "hostPolar": "Vereist voor licentievalidatie, abonnementsbeheer en de gehoste checkout / het klantenportaal",
-      "hostOptional": "Optioneel — wordt alleen tijdens runtime gevraagd als uw Odoo op een eigen domein draait (buiten *.odoo.com)",
+      "hostOptional": "Optioneel — gedeclareerd voor toekomstige ondersteuning van Odoo op eigen domeinen (buiten *.odoo.com); de huidige versie vraagt er nooit om",
       "why": "Waarom deze machtigingen?",
       "whyIntro": "Elke machtiging is direct gekoppeld aan een functie die je kunt zien:",
       "why1": "Host-machtigingen worden UITSLUITEND gebruikt om bestelgegevens uit uw Shopify-winkel en uw Odoo-instantie te lezen en om met Polar te communiceren voor licentiebeheer",
@@ -646,7 +647,7 @@
       "title": "Gegevensbewaring",
       "intro": "De Extensie bewaart gegevens als volgt:",
       "localData": "Lokale gegevens:",
-      "localDataDesc": "Sessie-informatie, winkelkoppeling, proefperiodedatum en licentiestatus worden bewaard totdat je de Extensie verwijdert",
+      "localDataDesc": "Winkelkoppeling, proefdatum, licentiestatus en analysestatus worden bewaard totdat u de Extensie verwijdert (het gesynchroniseerde installatierecord blijft in de gesynchroniseerde opslag van uw Chrome-profiel)",
       "cachedData": "Gecachte antwoorden:",
       "cachedDataDesc": "Vluchtige vergelijkingsgegevens worden alleen kort bewaard om het paneel responsief te houden en worden niet permanent opgeslagen",
       "orderData": "Ordergegevens:",
@@ -722,6 +723,11 @@
       "historyColumnsDesc": "Rijen die alleen in Odoo bestaan (zoals betalingen met een cadeaubon) tonen nu \"—\" in plaats van hoeveelheden die van de connector zijn overgenomen.",
       "deliveryGhostRow": "Geen spookrijen meer in de leveringscontrole",
       "deliveryGhostRowDesc": "Serviceregels die alleen in Odoo bestaan en nooit een leveringsbon genereren (zoals betalingen met een cadeaubon) verschijnen niet meer in het leveringsblok."
+    },
+    "v131": {
+      "date": "28 november 2026",
+      "serverDown": "Een storing in Odoo lijkt niet langer op een verlopen sessie",
+      "serverDownDesc": "Als Odoo antwoordde met een serverfoutpagina (bijvoorbeeld tijdens onderhoud of een update), meldde het paneel dat je sessie was verlopen. Nu meldt het dat het systeem niet bereikbaar is, zodat je weet dat je het later opnieuw moet proberen in plaats van opnieuw in te loggen."
     },
     "v130": {
       "date": "26 november 2026",
