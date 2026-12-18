@@ -1,574 +1,148 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odoo–Shopify Order Check</title>
+<meta name="description" content="Odoo–Shopify Order Check - Porównaj dowolne zamówienie między Odoo a Shopify pole po polu, uzyskaj natychmiastowy werdykt i przejrzysty podgląd rozbieżności. Rozszerzenie Chrome tylko do odczytu.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/shopify-odoo/pl/">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/shopify-odoo/"><link rel="alternate" hreflang="es" href="https://integrationnode.com/shopify-odoo/es/"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/shopify-odoo/fr/"><link rel="alternate" hreflang="de" href="https://integrationnode.com/shopify-odoo/de/"><link rel="alternate" hreflang="it" href="https://integrationnode.com/shopify-odoo/it/"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/shopify-odoo/pt/"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/shopify-odoo/nl/"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/shopify-odoo/pl/">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/shopify-odoo/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://integrationnode.com/shopify-odoo/pl/"><meta property="og:title" content="Odoo–Shopify Order Check"><meta property="og:description" content="Wykrywaj niezgodności zamówień między Odoo a Shopify, zanim będą Cię kosztować. Porównanie pole po polu, werdykt oparty na tym, co zostało zafakturowane, i zestawienie rozbieżności — tylko do odczytu."><meta property="og:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo–Shopify Order Check">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Odoo–Shopify Order Check"><meta name="twitter:description" content="Porównanie zamówień pole po polu między Odoo a Shopify, z natychmiastowym werdyktem i zestawieniem rozbieżności. Tylko do odczytu."><meta name="twitter:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
 
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="TODO_AHREFS_KEY" async></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://integrationnode.com/shopify-odoo/#software","name":"Odoo–Shopify Order Check","description":"Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.","applicationCategory":"BusinessApplication","applicationSubCategory":"E-commerce Integration","operatingSystem":"Chrome Browser","url":"https://integrationnode.com/shopify-odoo/","downloadUrl":"https://integrationnode.com/shopify-odoo/","installUrl":"https://integrationnode.com/shopify-odoo/","image":"https://integrationnode.com/shopify-odoo/assets/og-image.png","screenshot":"https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png","featureList":["Field-by-field order comparison between Odoo and Shopify","Global match/mismatch verdict","Verdict based on the net invoiced amount (invoices minus refunds)","Discrepancy breakdown: totals, taxes, quantities, line items, addresses","Refunds, returns and order edits shown in context","Cancelled order detection","Zero-config Odoo instance autodetection","Read-only — never writes to Odoo or Shopify"],"offers":{"@type":"Offer","name":"14-day free trial","price":"0","priceCurrency":"USD","description":"Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."},"author":{"@id":"https://integrationnode.com/shopify-odoo/#organization"},"publisher":{"@id":"https://integrationnode.com/shopify-odoo/#organization"}},{"@type":"Organization","@id":"https://integrationnode.com/shopify-odoo/#organization","name":"IntegrationNode","url":"https://integrationnode.com/shopify-odoo/","email":"odoointegrations.team@gmail.com","description":"Developer of productivity tools for Odoo ERP users"},{"@type":"WebSite","@id":"https://integrationnode.com/shopify-odoo/#website","url":"https://integrationnode.com/shopify-odoo/","name":"Odoo–Shopify Order Check","description":"Official website for the Odoo–Shopify Order Check Chrome extension","publisher":{"@id":"https://integrationnode.com/shopify-odoo/#organization"},"inLanguage":"en"},{"@type":"FAQPage","@id":"https://integrationnode.com/shopify-odoo/#faq","mainEntity":[{"@type":"Question","name":"What does Odoo–Shopify Order Check do?","acceptedAnswer":{"@type":"Answer","text":"When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."}},{"@type":"Question","name":"Does it change anything in Odoo or Shopify?","acceptedAnswer":{"@type":"Answer","text":"No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."}},{"@type":"Question","name":"Do I need to configure anything?","acceptedAnswer":{"@type":"Answer","text":"No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."}},{"@type":"Question","name":"Why compare against the invoiced amount instead of the order?","acceptedAnswer":{"@type":"Answer","text":"When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."}},{"@type":"Question","name":"Is there a free trial?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://integrationnode.com/shopify-odoo/"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../favicon.png">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Odoo–Shopify Order Check - Porównaj dowolne zamówienie między Odoo a Shopify pole po polu, uzyskaj natychmiastowy werdykt i przejrzysty podgląd rozbieżności. Rozszerzenie Chrome tylko do odczytu.">
-    <meta name="robots" content="index, follow">
-    <meta name="google-site-verification" content="TODO_SEARCH_CONSOLE">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/shopify-odoo/">
+<link rel="stylesheet" href="/shopify-odoo/assets/ui/sitio.564e67ce.css">
+<link rel="preload" href="/shopify-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/shopify-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/shopify-odoo/assets/ui/interaccion.b773a50f.js"></script>
 
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/shopify-odoo/">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/shopify-odoo/es/">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/shopify-odoo/fr/">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/shopify-odoo/de/">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/shopify-odoo/it/">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/shopify-odoo/pt/">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/shopify-odoo/nl/">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/shopify-odoo/pl/">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/shopify-odoo/">
-
-    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://integrationnode.com/shopify-odoo/">
-    <meta property="og:title" content="Odoo–Shopify Order Check">
-    <meta property="og:description" content="Wykrywaj niezgodności zamówień między Odoo a Shopify, zanim będą Cię kosztować. Porównanie pole po polu, werdykt oparty na tym, co zostało zafakturowane, i zestawienie rozbieżności — tylko do odczytu.">
-    <meta property="og:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo–Shopify Order Check">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Odoo–Shopify Order Check">
-    <meta name="twitter:description" content="Porównanie zamówień pole po polu między Odoo a Shopify, z natychmiastowym werdyktem i zestawieniem rozbieżności. Tylko do odczytu.">
-    <meta name="twitter:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
-
-    <title>Odoo–Shopify Order Check</title>
-    <link rel="icon" type="image/png" href="../favicon.png">
-    <!-- Preload LCP hero image (mobile LCP element) -->
-    <link rel="preload" as="image" href="../assets/hero-screenshot.webp" fetchpriority="high">
-    <!-- Preload icon font (8 KB subset) so icons render at final size on first paint → no CLS -->
-    <link rel="preload" as="font" type="font/woff2" href="../fonts/material-symbols-outlined.woff2" crossorigin>
-    <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css">
-
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "SoftwareApplication",
-                "@id": "https://integrationnode.com/shopify-odoo/#software",
-                "name": "Odoo–Shopify Order Check",
-                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
-                "applicationCategory": "BusinessApplication",
-                "applicationSubCategory": "E-commerce Integration",
-                "operatingSystem": "Chrome Browser",
-                "url": "https://integrationnode.com/shopify-odoo/",
-                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
-                "installUrl": "https://integrationnode.com/shopify-odoo/",
-                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
-                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
-                "featureList": [
-                    "Field-by-field order comparison between Odoo and Shopify",
-                    "Global match/mismatch verdict",
-                    "Verdict based on the net invoiced amount (invoices minus refunds)",
-                    "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
-                    "Refunds, returns and order edits shown in context",
-                    "Cancelled order detection",
-                    "Zero-config Odoo instance autodetection",
-                    "Read-only — never writes to Odoo or Shopify"
-                ],
-                "offers": {
-                    "@type": "Offer",
-                    "name": "14-day free trial",
-                    "price": "0",
-                    "priceCurrency": "USD",
-                    "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
-                },
-                "author": { "@id": "https://integrationnode.com/shopify-odoo/#organization" },
-                "publisher": { "@id": "https://integrationnode.com/shopify-odoo/#organization" }
-            },
-            {
-                "@type": "Organization",
-                "@id": "https://integrationnode.com/shopify-odoo/#organization",
-                "name": "IntegrationNode",
-                "url": "https://integrationnode.com/shopify-odoo/",
-                "email": "odoointegrations.team@gmail.com",
-                "description": "Developer of productivity tools for Odoo ERP users"
-            },
-            {
-                "@type": "WebSite",
-                "@id": "https://integrationnode.com/shopify-odoo/#website",
-                "url": "https://integrationnode.com/shopify-odoo/",
-                "name": "Odoo–Shopify Order Check",
-                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
-                "publisher": { "@id": "https://integrationnode.com/shopify-odoo/#organization" },
-                "inLanguage": "en"
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://integrationnode.com/shopify-odoo/#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "What does Odoo–Shopify Order Check do?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Does it change anything in Odoo or Shopify?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Do I need to configure anything?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Why compare against the invoiced amount instead of the order?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "Is there a free trial?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
-                        }
-                    }
-                ]
-            },
-            {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    {
-                        "@type": "ListItem",
-                        "position": 1,
-                        "name": "Home",
-                        "item": "https://integrationnode.com/shopify-odoo/"
-                    }
-                ]
-            }
-        ]
-    }
-    </script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="./#features">Funkcje</a>
-                    <a href="pricing.html">Cennik</a>
-                    <a href="user-guide.html">Przewodnik</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_navbar" target="_blank" class="btn btn-sm btn-primary">Pobierz rozszerzenie</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Produkty</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="./">Integracja z Shopify</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/gmail-odoo/">Integracja z Gmailem</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">PL</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu"></div>
-                    </div>
-                </div>
-            </nav>
-        </div>
-    </header>
+<body data-pagina="index">
+<a class="saltar" href="#contenido">Przejdź do treści</a><header class="cabecera">
+<div class="barra-flotante mv-barra">
+<a class="barra-flotante__nombre" href="/shopify-odoo/pl/">Integracja z Shopify</a>
+<a href="/shopify-odoo/pl/pricing.html" class="boton boton--tinta boton--pequeno solo-escritorio">Cennik</a>
+<a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_floating" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Pobierz"><span class="boton__largo">Pobierz rozszerzenie</span></a>
+</div><nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/pl/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/gmail-odoo/pl/">Gmail</a><a class="nav-global__enlace solo-escritorio" href="/shopify-odoo/pl/" aria-current="page">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/pl/services/?src=shopify">Usługi</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="PL · Język: Polski" data-interaccion>PL<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/shopify-odoo/" hreflang="en" lang="en">English</a></li><li><a href="/shopify-odoo/es/" hreflang="es" lang="es">Español</a></li><li><a href="/shopify-odoo/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/shopify-odoo/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/shopify-odoo/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/shopify-odoo/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/shopify-odoo/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/shopify-odoo/pl/" hreflang="pl" lang="pl" aria-current="true">Polski<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Otwórz menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/pl/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Zamknij menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="https://integrationnode.com/gmail-odoo/pl/">Gmail</a></li><li><a href="/shopify-odoo/pl/" aria-current="page">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/pl/services/?src=shopify">Usługi</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="PL · Język: Polski"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Polski</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Wróć do menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Zamknij menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/shopify-odoo/" hreflang="en" lang="en">English</a></li><li><a href="/shopify-odoo/es/" hreflang="es" lang="es">Español</a></li><li><a href="/shopify-odoo/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/shopify-odoo/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/shopify-odoo/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/shopify-odoo/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/shopify-odoo/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/shopify-odoo/pl/" hreflang="pl" lang="pl" aria-current="true">Polski<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Integracja z Shopify"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/shopify-odoo/pl/">Integracja z Shopify</a>
+<a class="nav-producto__enlace solo-escritorio actual" href="/shopify-odoo/pl/#features" aria-current="page">Funkcje</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/pl/pricing.html">Cennik</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/pl/user-guide.html">Przewodnik</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/pl/blog.html">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Sekcje Odoo–Shopify Order Check" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/shopify-odoo/pl/#features" aria-current="page">Funkcje</a></li><li><a href="/shopify-odoo/pl/pricing.html">Cennik</a></li><li><a href="/shopify-odoo/pl/user-guide.html">Przewodnik</a></li><li><a href="/shopify-odoo/pl/blog.html">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Pobierz"><span class="boton__largo">Pobierz rozszerzenie</span></a>
+</div></nav>
+</header>
+<main id="contenido">
+<section class="hero">
+<h1 class="hero__titulo">Wykrywaj niezgodności zamówień Odoo–Shopify na pierwszy rzut oka</h1>
+<p class="hero__sub">Otwórz dowolne zamówienie i natychmiast sprawdź, czy Odoo i Shopify się zgadzają — pole po polu, z przejrzystym werdyktem i zestawieniem rozbieżności. Tylko do odczytu, bez konfiguracji.</p>
+<div class="acciones hero__acciones">
+<a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_hero" class="boton boton--relleno boton--normal" data-umbral-barra>Pobierz rozszerzenie</a>
+<a href="#features" class="enlace acciones__enlace">Dowiedz się więcej<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+</div>
+<div class="lineas lineas--apiladas hero__lineas">
+<p><span class="seg">Odoo 14 – 19+ · Community i Enterprise<span class="punto">&nbsp;·</span></span> <span class="seg">Online (*.odoo.com) · Odoo.sh</span></p><p><span class="seg">14-dniowy bezpłatny okres próbny<span class="punto">&nbsp;·</span></span> <span class="seg">Karta kredytowa nie jest wymagana</span></p>
 
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Wykrywaj niezgodności zamówień Odoo–Shopify na pierwszy rzut oka</h1>
-                <p class="subtitle">Otwórz dowolne zamówienie i natychmiast sprawdź, czy Odoo i Shopify się zgadzają — pole po polu, z przejrzystym werdyktem i zestawieniem rozbieżności. Tylko do odczytu, bez konfiguracji.</p>
-                <p class="hero-badge">Zero konfiguracji — automatycznie wykrywa instancję Odoo z sesji. Bez kluczy API, bez kodu.</p>
-                <div class="cta-buttons">
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_hero" target="_blank" class="btn btn-primary">Pobierz rozszerzenie</a>
-                    <a href="#features" class="btn btn-secondary">Dowiedz się więcej</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="browser-frame">
-                    <div class="browser-toolbar">
-                        <span class="browser-dot" style="background:#FF5F57"></span>
-                        <span class="browser-dot" style="background:#FEBC2E"></span>
-                        <span class="browser-dot" style="background:#28C840"></span>
-                        <span class="browser-address">yourcompany.odoo.com</span>
-                    </div>
-                    <img src="../assets/hero-screenshot.webp" alt="Odoo–Shopify Order Check — comparison panel showing the verdict and field-by-field breakdown for an order" loading="eager" fetchpriority="high" width="1920" height="992">
-                </div>
-            </div>
-        </div>
-    </header>
+</div>
+<div class="escenario mv-escenario escenario--shopify"><div class="escenario-shopify">
+<div class="escenario-shopify__pedido"><picture><source media="(max-width: 760px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><source type="image/avif" srcset="/shopify-odoo/img/sh-pedido-650.a682e6e0.avif 650w, /shopify-odoo/img/sh-pedido-1300.a682e6e0.avif 1300w" sizes="650px"><source type="image/webp" srcset="/shopify-odoo/img/sh-pedido-650.a682e6e0.webp 650w, /shopify-odoo/img/sh-pedido-1300.a682e6e0.webp 1300w" sizes="650px"><img class="escenario-shopify__img" src="/shopify-odoo/img/sh-pedido-650.a682e6e0.png" srcset="/shopify-odoo/img/sh-pedido-650.a682e6e0.png 650w, /shopify-odoo/img/sh-pedido-1300.a682e6e0.png 1300w" sizes="650px" width="650" height="576" alt="An Odoo sales order: customer, order lines and totals" decoding="async" fetchpriority="high"></picture></div>
+<div class="escenario-shopify__marco mv-panel-movil"><div class="escenario-shopify__panel mv-panel"><picture><source type="image/avif" srcset="/shopify-odoo/img/sh-panel-320.2bd99670.avif 320w, /shopify-odoo/img/sh-panel-460.2bd99670.avif 460w, /shopify-odoo/img/sh-panel-640.2bd99670.avif 640w, /shopify-odoo/img/sh-panel-920.2bd99670.avif 920w" sizes="(max-width: 760px) 320px, 460px"><source type="image/webp" srcset="/shopify-odoo/img/sh-panel-320.2bd99670.webp 320w, /shopify-odoo/img/sh-panel-460.2bd99670.webp 460w, /shopify-odoo/img/sh-panel-640.2bd99670.webp 640w, /shopify-odoo/img/sh-panel-920.2bd99670.webp 920w" sizes="(max-width: 760px) 320px, 460px"><img src="/shopify-odoo/img/sh-panel-320.2bd99670.png" srcset="/shopify-odoo/img/sh-panel-320.2bd99670.png 320w, /shopify-odoo/img/sh-panel-460.2bd99670.png 460w, /shopify-odoo/img/sh-panel-640.2bd99670.png 640w, /shopify-odoo/img/sh-panel-920.2bd99670.png 920w" sizes="(max-width: 760px) 320px, 460px" width="460" height="625" alt="The Odoo ⇄ Shopify panel over the order: amounts, billing and delivery in Shopify and in Odoo, with one line flagged as a discrepancy" decoding="async" fetchpriority="high"></picture><div class="escenario-shopify__cubre mv-cubre" aria-hidden="true"></div></div></div>
+</div></div>
+</section>
+<section class="seccion funciones" id="features">
+<h2 class="titulo-seccion titulo-seccion--izq mv-t">Kluczowe funkcje</h2>
+<div class="tiles">
+<div class="tile tile--ancha mv-b"><div class="tile__texto"><h3 class="tile__h3 tile__h3--grande">Natychmiastowy werdykt zamówienia</h3><p>Otwórz zamówienie w Odoo lub Shopify, a panel pojawia się z globalnym werdyktem — zgodność lub niezgodność — zanim skończysz czytać stronę.</p></div>
+<picture><source type="image/avif" srcset="/shopify-odoo/img/sh-shopify-360.e65f524f.avif 360w, /shopify-odoo/img/sh-shopify-720.e65f524f.avif 720w" sizes="360px"><source type="image/webp" srcset="/shopify-odoo/img/sh-shopify-360.e65f524f.webp 360w, /shopify-odoo/img/sh-shopify-720.e65f524f.webp 720w" sizes="360px"><img class="captura mv-c mv-d2" src="/shopify-odoo/img/sh-shopify-360.e65f524f.png" srcset="/shopify-odoo/img/sh-shopify-360.e65f524f.png 360w, /shopify-odoo/img/sh-shopify-720.e65f524f.png 720w" sizes="360px" width="360" height="351" alt="The comparison panel opened from a Shopify order: amounts, billing and status, with each Odoo value checked" loading="lazy" decoding="async"></picture></div>
+<div class="tile mv-b"><h3 class="tile__h3">Zestawienie pole po polu</h3><p>Kwoty łączne, podatki, ilości, pozycje i adresy porównywane obok siebie, z każdą rozbieżnością wyraźnie wskazaną i wyjaśnioną.</p>
+<div class="tile__img"><picture><source type="image/avif" srcset="/shopify-odoo/img/sh-desglose-360.dc1e9db5.avif 360w, /shopify-odoo/img/sh-desglose-720.dc1e9db5.avif 720w" sizes="360px"><source type="image/webp" srcset="/shopify-odoo/img/sh-desglose-360.dc1e9db5.webp 360w, /shopify-odoo/img/sh-desglose-720.dc1e9db5.webp 720w" sizes="360px"><img class="captura mv-c mv-d2" src="/shopify-odoo/img/sh-desglose-360.dc1e9db5.png" srcset="/shopify-odoo/img/sh-desglose-360.dc1e9db5.png 360w, /shopify-odoo/img/sh-desglose-720.dc1e9db5.png 720w" sizes="360px" width="360" height="207" alt="Billing and delivery line by line in Shopify and in Odoo; the last delivery line does not match" loading="lazy" decoding="async"></picture></div></div><div class="tile mv-b mv-d1"><h3 class="tile__h3">Werdykt oparty na tym, co zostało zafakturowane</h3><p>Porównuje bieżące zamówienie Shopify z kwotą netto zafakturowaną w Odoo (faktury minus zwroty) — nie z zamrożonym zamówieniem sprzedaży — więc częściowe faktury i zwroty nie wywołują fałszywych alarmów.</p>
+<div class="tile__img"><picture><source type="image/avif" srcset="/shopify-odoo/img/sh-facturado-360.02608819.avif 360w, /shopify-odoo/img/sh-facturado-720.02608819.avif 720w" sizes="360px"><source type="image/webp" srcset="/shopify-odoo/img/sh-facturado-360.02608819.webp 360w, /shopify-odoo/img/sh-facturado-720.02608819.webp 720w" sizes="360px"><img class="captura mv-c mv-d2" src="/shopify-odoo/img/sh-facturado-360.02608819.png" srcset="/shopify-odoo/img/sh-facturado-360.02608819.png 360w, /shopify-odoo/img/sh-facturado-720.02608819.png 720w" sizes="360px" width="360" height="163" alt="The “This order was invoiced” notice and the Shopify amounts next to what was invoiced in Odoo" loading="lazy" decoding="async"></picture></div></div>
+</div>
+<div class="tiles__columnas mv-b"><div class="tiles__col"><h3>Zwroty w kontekście</h3><p>Zwroty pieniędzy, zwroty towaru i edycje zamówień są wyświetlane jako kontekst, nigdy nie liczone jako rozbieżności. Widzisz, dlaczego liczby się różnią, nie tylko że tak jest.</p></div><div class="tiles__col"><h3>Zero konfiguracji</h3><p>Automatycznie wykrywa instancję Odoo i bazę danych z aktywnej sesji. Bez instancji do rejestrowania, bez kluczy API, bez strony opcji.</p></div></div>
+</section>
+<section class="seccion seccion--gris" id="pasos"><div class="contenedor">
+<h2 class="titulo-seccion titulo-seccion--izq mv-t">Jak to działa</h2>
+<p class="pasos__sub mv-t mv-d1">Gotowe w niecałą minutę — bez kodu, bez klucza API, bez konfiguracji</p>
+<ol class="pasos-columnas"><li class="mv-t"><span class="pasos__num" aria-hidden="true">1</span><div><h3>Zainstaluj</h3><p>Dodaj rozszerzenie z Chrome Web Store jednym kliknięciem</p></div></li><li class="mv-t mv-d1"><span class="pasos__num" aria-hidden="true">2</span><div><h3>Otwórz zamówienie</h3><p>Otwórz dowolne zamówienie w Odoo lub Shopify. Jesteś już zalogowany, więc nie ma nic do konfigurowania.</p></div></li><li class="mv-t mv-d2"><span class="pasos__num" aria-hidden="true">3</span><div><h3>Odczytaj werdykt</h3><p>Panel pojawia się z werdyktem zgodności/niezgodności i zestawieniem pole po polu</p></div></li></ol>
+<div class="pasos-columnas__pie mv-t mv-d3"><a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_howitworks" class="boton boton--relleno boton--normal">Rozpocznij bezpłatny okres próbny</a><p>Używa istniejącej sesji Odoo do automatycznego wykrywania instancji. Jeśli kiedykolwiek wygaśnie, rozszerzenie poprosi Cię tylko o ponowne zalogowanie do Odoo — nic więcej do zarządzania.</p></div>
+</div></section>
+<section class="seccion seccion--negra seccion--centrada"><div class="contenedor contenedor--texto">
+<h2 class="titulo-seccion negro__titulo mv-t">Tylko do odczytu i bezpieczne</h2>
+<p class="texto-grande negro__texto mv-t mv-d1">Rozszerzenie nigdy niczego nie tworzy, nie edytuje ani nie usuwa w Odoo ani Shopify. Tylko odczytuje — bezpieczne do uruchomienia na produkcji od pierwszego dnia.</p>
+<p class="negro__enlace mv-t mv-d2"><a href="/shopify-odoo/pl/privacy.html" class="enlace enlace--sobre-negro">Polityka prywatności<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+</div></section>
+<section class="seccion seccion--gris tramos tramos--periodo tramos--fijo" id="precios"><div class="contenedor contenedor--precios">
+<h2 class="titulo-seccion titulo-seccion--centro">Przejrzysty cennik</h2><p class="tramos__subtitulo">Zacznij od 14-dniowego bezpłatnego okresu próbnego. Karta kredytowa nie jest wymagana.</p>
 
-    <!-- Compatibility Bar -->
-    <section class="compatibility">
-        <div class="container">
-            <p class="compatibility-title">Działa z</p>
-            <div class="compatibility-badges">
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">verified</span>
-                    <span>Odoo 14 – 19+</span>
-                </span>
-                <span class="compat-divider"></span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">groups</span>
-                    <span>Community</span>
-                </span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">workspace_premium</span>
-                    <span>Enterprise</span>
-                </span>
-                <span class="compat-divider"></span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">language</span>
-                    <span><span>Online</span> <span class="compat-note">(*.odoo.com)</span></span>
-                </span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">cloud</span>
-                    <span>Odoo.sh</span>
-                </span>
-                <span class="compat-badge">
-                    <span class="material-symbols-outlined">dns</span>
-                    <span>+ Shopify</span>
-                </span>
-            </div>
-        </div>
-    </section>
+<div class="tramos__tarjeta mv-b"><div role="table" aria-label="Przejrzysty cennik">
+<div class="tramos__fila tramos__fila--cabeza" role="row"><span role="columnheader"><span class="sr-only">Plan</span></span><span role="columnheader">Zakres</span><span role="columnheader">Miesięcznie</span></div>
+<div class="tramos__fila" role="row">
+<div class="tramos__nombre" role="rowheader"><h3 class="tramos__h3">Starter</h3><p class="tramos__descripcion">Dla jednego sklepu Shopify na jednej instancji Odoo</p></div>
+<p class="tramos__alcance" role="cell">1 instancja Odoo + 1 sklep Shopify</p>
+<div class="tramos__precio" role="cell"><div class="cifra-fila"><span class="tramos__importe"><b class="tramos__cifra tramos__cifra--grande">$19<span class="tramos__unidad"> /miesiąc</span></b></span></div></div>
+</div><div class="tramos__fila tramos__fila--destacada" role="row">
+<div class="tramos__nombre" role="rowheader"><h3 class="tramos__h3">Growth<span class="tramos__insignia">Najpopularniejszy</span></h3><p class="tramos__descripcion">Dla kilku sklepów Shopify na jednej instancji Odoo</p></div>
+<p class="tramos__alcance" role="cell">1 instancja Odoo + nieograniczone sklepy Shopify</p>
+<div class="tramos__precio" role="cell"><div class="cifra-fila"><span class="tramos__importe"><b class="tramos__cifra tramos__cifra--grande">$39<span class="tramos__unidad"> /miesiąc</span></b></span></div></div>
+</div><div class="tramos__fila" role="row">
+<div class="tramos__nombre" role="rowheader"><h3 class="tramos__h3">Agency</h3><p class="tramos__descripcion">Dla partnerów i agencji obsługujących wielu klientów</p></div>
+<p class="tramos__alcance" role="cell">Nieograniczone instancje Odoo + sklepy Shopify</p>
+<div class="tramos__precio" role="cell"><div class="cifra-fila"><span class="tramos__importe"><b class="tramos__cifra tramos__cifra--grande">$79<span class="tramos__unidad"> /miesiąc</span></b></span></div></div>
+</div>
+</div>
 
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <div class="container">
-            <h2>Kluczowe funkcje</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">person</span>
-                    </div>
-                    <h3>Natychmiastowy werdykt zamówienia</h3>
-                    <p>Otwórz zamówienie w Odoo lub Shopify, a panel pojawia się z globalnym werdyktem — zgodność lub niezgodność — zanim skończysz czytać stronę.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">dashboard</span>
-                    </div>
-                    <h3>Zestawienie pole po polu</h3>
-                    <p>Kwoty łączne, podatki, ilości, pozycje i adresy porównywane obok siebie, z każdą rozbieżnością wyraźnie wskazaną i wyjaśnioną.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">mail</span>
-                    </div>
-                    <h3>Werdykt oparty na tym, co zostało zafakturowane</h3>
-                    <p>Porównuje bieżące zamówienie Shopify z kwotą netto zafakturowaną w Odoo (faktury minus zwroty) — nie z zamrożonym zamówieniem sprzedaży — więc częściowe faktury i zwroty nie wywołują fałszywych alarmów.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">sync</span>
-                    </div>
-                    <h3>Zwroty w kontekście</h3>
-                    <p>Zwroty pieniędzy, zwroty towaru i edycje zamówień są wyświetlane jako kontekst, nigdy nie liczone jako rozbieżności. Widzisz, dlaczego liczby się różnią, nie tylko że tak jest.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">business</span>
-                    </div>
-                    <h3>Zero konfiguracji</h3>
-                    <p>Automatycznie wykrywa instancję Odoo i bazę danych z aktywnej sesji. Bez instancji do rejestrowania, bez kluczy API, bez strony opcji.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <span class="material-symbols-outlined">bolt</span>
-                    </div>
-                    <h3>Tylko do odczytu i bezpieczne</h3>
-                    <p>Rozszerzenie nigdy niczego nie tworzy, nie edytuje ani nie usuwa w Odoo ani Shopify. Tylko odczytuje — bezpieczne do uruchomienia na produkcji od pierwszego dnia.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<div class="tramos__pie"><a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_pricing" class="boton boton--relleno boton--normal boton--nowrap">Rozpocznij bezpłatny okres próbny</a></div>
+</div>
+<p class="tramos__nota-tarjeta">Każdy plan odblokowuje pełne rozszerzenie i obejmuje cały zespół — bez limitu na użytkownika. Plany różnią się tylko zakresem: iloma instancjami Odoo i sklepami Shopify są objęte.</p>
 
-    <!-- Interactive Demos Section -->
-    <!-- TODO(009): "See It In Action" demos hidden in v1 (no real media yet — see T014).
-         Restore with real comparator screen recordings; demo copy lives in the "demos" locale keys. -->
 
-    <!-- How It Works -->
-    <section class="how-it-works">
-        <div class="container">
-            <h2>Jak to działa</h2>
-            <p class="section-subtitle">Gotowe w niecałą minutę — bez kodu, bez klucza API, bez konfiguracji</p>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <div class="step-icon">
-                        <span class="material-symbols-outlined">download</span>
-                    </div>
-                    <h3>Zainstaluj</h3>
-                    <p>Dodaj rozszerzenie z Chrome Web Store jednym kliknięciem</p>
-                </div>
-                <div class="step-connector">
-                    <span class="material-symbols-outlined">arrow_forward</span>
-                </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <div class="step-icon">
-                        <span class="material-symbols-outlined">link</span>
-                    </div>
-                    <h3>Otwórz zamówienie</h3>
-                    <p>Otwórz dowolne zamówienie w Odoo lub Shopify. Jesteś już zalogowany, więc nie ma nic do konfigurowania.</p>
-                </div>
-                <div class="step-connector">
-                    <span class="material-symbols-outlined">arrow_forward</span>
-                </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <div class="step-icon">
-                        <span class="material-symbols-outlined">inbox</span>
-                    </div>
-                    <h3>Odczytaj werdykt</h3>
-                    <p>Panel pojawia się z werdyktem zgodności/niezgodności i zestawieniem pole po polu</p>
-                </div>
-            </div>
-            <div class="steps-cta">
-                <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_howitworks" target="_blank" class="btn btn-primary">Rozpocznij bezpłatny okres próbny</a>
-            </div>
-            <p class="how-it-works-note">Używa istniejącej sesji Odoo do automatycznego wykrywania instancji. Jeśli kiedykolwiek wygaśnie, rozszerzenie poprosi Cię tylko o ponowne zalogowanie do Odoo — nic więcej do zarządzania.</p>
-        </div>
-    </section>
 
-    <!-- Social Proof -->
-    <section class="social-proof">
-        <div class="container">
-            <p class="social-proof-headline">Zbudowane dla zespołów prowadzących Odoo i Shopify razem przez konektor</p>
-            <!-- TODO(009): mostrar stats de la Chrome Web Store cuando exista la ficha del comparador (research R6).
-                 Reactivar el bloque .social-proof-stats y el workflow de cws-stats.json con el extension ID propio. -->
-        </div>
-    </section>
+<p class="tramos__frase mv-t mv-d2">Pytania dotyczące planów? <a href="/shopify-odoo/pl/pricing.html">Zobacz cennik</a> lub <a href="mailto:odoointegrations.team@gmail.com">skontaktuj się z nami</a></p>
+</div></section>
+<section class="seccion seccion--gris"><div class="contenedor contenedor--texto">
+<h2 class="titulo-seccion titulo-seccion--centro mv-t">Często zadawane pytania</h2>
+<div class="faq mv-b">
+<details class="faq__item"><summary><h3 class="faq__q">Co robi Odoo–Shopify Order Check?</h3><svg class="mas" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v10M7 12h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary><p>Gdy otwierasz zamówienie w Odoo lub Shopify, rozszerzenie porównuje oba systemy pole po polu — kwoty łączne, podatki, ilości, pozycje i adresy — i wyświetla globalny werdykt zgodności lub niezgodności z zestawieniem rozbieżności.</p></details><details class="faq__item"><summary><h3 class="faq__q">Czy zmienia cokolwiek w Odoo lub Shopify?</h3><svg class="mas" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v10M7 12h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary><p>Nie. Rozszerzenie jest ściśle tylko do odczytu. Nigdy nie tworzy, nie edytuje ani nie usuwa danych w żadnym systemie — tylko odczytuje, więc jest bezpieczne do uruchomienia na produkcji.</p></details><details class="faq__item"><summary><h3 class="faq__q">Czy muszę coś konfigurować?</h3><svg class="mas" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v10M7 12h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary><p>Nie. Rozszerzenie automatycznie wykrywa Twoją instancję Odoo i bazę danych z aktywnej sesji. Nie ma instancji do rejestrowania, kluczy API ani strony opcji.</p></details><details class="faq__item"><summary><h3 class="faq__q">Czy jest bezpłatny okres próbny?</h3><svg class="mas" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v10M7 12h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary><p>Tak. Każda instalacja zawiera 14-dniowy bezpłatny okres próbny z pełną funkcjonalnością. Po okresie próbnym dostępne są plany Starter, Growth i Agency — każdy obejmuje cały zespół i jest określony liczbą instancji Odoo i sklepów Shopify, które zawiera.</p></details><details class="faq__item"><summary><h3 class="faq__q">Czy dane moich zamówień opuszczają moją przeglądarkę?</h3><svg class="mas" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v10M7 12h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary><p>Nie ma backendu. Rozszerzenie odczytuje Odoo i Shopify bezpośrednio z Twojej przeglądarki, aby zbudować porównanie, a wyuczone mapowanie sklepu na instancję jest przechowywane lokalnie na Twoim urządzeniu.</p></details><details class="faq__item"><summary><h3 class="faq__q">Jak mogę anulować?</h3><svg class="mas" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7v10M7 12h10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary><p>Otwórz ustawienia, wybierz Zarządzaj subskrypcją i anuluj z hostowanego portalu klienta Polar. Rozszerzenie jedynie tam odsyła; nigdy nie przechowuje danych płatniczych.</p></details>
+</div>
+</div></section>
+<section class="seccion seccion--centrada">
+<h2 class="titulo-seccion mv-t">Gotowy przestać gonić za niezgodnościami zamówień?</h2>
+<p class="subtitulo-seccion mv-t">Rozpocznij 14-dniowy bezpłatny okres próbny i zobacz Odoo i Shopify obok siebie. Wybierz Starter, Growth lub Agency, gdy będziesz gotów.</p>
+<div class="acciones cierre__acciones mv-t mv-d1"><a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_cta" class="boton boton--relleno boton--normal">Rozpocznij bezpłatny okres próbny</a><a href="/shopify-odoo/pl/pricing.html" class="enlace acciones__enlace">Zobacz cennik<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
 
-    <!-- TODO(009): testimonials section removed in v1 — do not reuse reviews from the sibling product.
-         Reintroduce with real Odoo-Shopify comparator reviews (Chrome Web Store) once available. -->
 
-    <!-- Pricing Section -->
-    <section class="pricing">
-        <div class="container">
-            <h2>Przejrzysty cennik</h2>
-            <p class="section-subtitle">Zacznij od 14-dniowego bezpłatnego okresu próbnego. Karta kredytowa nie jest wymagana.</p>
-            <!-- Billing period switch -->
-            <div class="billing-toggle" role="group" aria-label="Billing period">
-                <button type="button" class="billing-option active" data-billing="monthly" aria-pressed="true">Miesięcznie</button>
-                <button type="button" class="billing-option" data-billing="annual" aria-pressed="false">Rocznie</button>
-                <span class="two-months-free" hidden>2 miesiące gratis</span>
-            </div>
-            <div class="pricing-grid pricing-grid-3">
-                <div class="pricing-card">
-                    <h3>Starter</h3>
-                    <div class="price"><span class="amount" data-monthly="$19" data-annual="$190">$19</span><span class="period period-month">/miesiąc</span><span class="period period-year" hidden>/rok</span></div>
-                    <ul class="features-list">
-                        <li>1 instancja Odoo + 1 sklep Shopify</li>
-                        <li>Dla całej firmy — obejmuje cały zespół</li>
-                        <li>Porównanie zamówień pole po polu</li>
-                        <li>Werdykt oparty na kwocie netto zafakturowanej</li>
-                        <li>Autodetekcja instancji bez konfiguracji</li>
-                        <li>Tylko do odczytu — bezpieczne na produkcji</li>
-                    </ul>
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_pricing_starter" target="_blank" class="btn btn-outline">Rozpocznij bezpłatny okres próbny</a>
-                </div>
-                <div class="pricing-card featured">
-                    <div class="badge">Najpopularniejszy</div>
-                    <h3>Growth</h3>
-                    <div class="price"><span class="amount" data-monthly="$39" data-annual="$390">$39</span><span class="period period-month">/miesiąc</span><span class="period period-year" hidden>/rok</span></div>
-                    <ul class="features-list">
-                        <li>1 instancja Odoo + nieograniczone sklepy Shopify</li>
-                        <li>Dla całej firmy — obejmuje cały zespół</li>
-                        <li>Porównanie zamówień pole po polu</li>
-                        <li>Werdykt oparty na kwocie netto zafakturowanej</li>
-                        <li>Zwroty, reklamacje i edycje widoczne w kontekście</li>
-                        <li>Autodetekcja instancji bez konfiguracji</li>
-                        <li>Tylko do odczytu — bezpieczne na produkcji</li>
-                    </ul>
-                    <a href="pricing.html#full-comparison" class="see-full-comparison">Zobacz pełne porównanie →</a>
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_pricing_growth" target="_blank" class="btn btn-primary">Rozpocznij bezpłatny okres próbny</a>
-                </div>
-                <div class="pricing-card">
-                    <h3>Agency</h3>
-                    <div class="price"><span class="amount" data-monthly="$79" data-annual="$790">$79</span><span class="period period-month">/miesiąc</span><span class="period period-year" hidden>/rok</span></div>
-                    <ul class="features-list">
-                        <li>Nieograniczone instancje Odoo + sklepy Shopify</li>
-                        <li>Stworzony dla partnerów i agencji</li>
-                        <li>Dla całej firmy — obejmuje cały zespół</li>
-                        <li>Porównanie zamówień pole po polu</li>
-                        <li>Werdykt oparty na kwocie netto zafakturowanej</li>
-                        <li>Tylko do odczytu — bezpieczne na produkcji</li>
-                    </ul>
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=home_pricing_agency" target="_blank" class="btn btn-outline">Rozpocznij bezpłatny okres próbny</a>
-                </div>
-            </div>
-            <div class="pricing-footer">
-                <p><span>Pytania dotyczące planów?</span> <a href="pricing.html">Zobacz cennik</a> <span>lub</span> <a href="mailto:odoointegrations.team@gmail.com">skontaktuj się z nami</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Odoo–Shopify Order Check</h4>
-                    <p><span>Stworzone przez</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Zasoby</h4>
-                    <ul>
-                        <li><a href="./">Strona główna</a></li>
-                        <li><a href="pricing.html">Cennik</a></li>
-                        <li><a href="user-guide.html">Przewodnik użytkownika</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="changelog.html">Historia zmian</a></li>
-                        <li><a href="privacy.html">Polityka prywatności</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Wsparcie</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Więcej integracji</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Integracja z Gmailem</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Integracja z Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                        <li><a href="https://integrationnode.com/services/?src=shopify">Usługi doradcze</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Informacje prawne</h4>
-                    <p class="small-text">Niezwiązane z Odoo S.A. ani Shopify Inc.</p>
-                    <p class="small-text">Odoo jest znakiem towarowym Odoo S.A.; Shopify jest znakiem towarowym Shopify Inc.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2026 IntegrationNode. Wszelkie prawa zastrzeżone.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Demo Lightbox -->
-    <div id="demo-lightbox" class="demo-lightbox" aria-hidden="true" role="dialog" aria-modal="true">
-        <div class="demo-lightbox-backdrop"></div>
-        <div class="demo-lightbox-content">
-            <video class="demo-lightbox-image" controls loop muted playsinline></video>
-        </div>
-    </div>
-
-    <!-- Demo Carousel Script -->
-    <script src="../carousel.js"></script>
-
-    <!-- Language Switcher Script -->
-    <script>
-    (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
-    <!-- Social Proof -->
-    <script src="../social-proof.js"></script>
-    <!-- Monthly/annual billing toggle -->
-    <script src="../pricing-toggle.js"></script>
-    <!-- Scroll Animations -->
-    <script>
-    (function() {
-        var steps = document.querySelector('.steps');
-        if (!steps) return;
-        new IntersectionObserver(function(entries) {
-            entries.forEach(function(e) {
-                if (e.isIntersecting) { e.target.classList.add('in-view'); }
-            });
-        }, { threshold: 0.3 }).observe(steps);
-    })();
-    </script>
+</section>
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca pie__marca--lineas"><div class="pie__nombre">IntegrationNode</div><p>Stworzone przez OdooIntegrations Team</p><p>Niezwiązane z Odoo S.A. ani Shopify Inc. Odoo jest znakiem towarowym Odoo S.A.; Shopify jest znakiem towarowym Shopify Inc.</p></div>
+<div class="pie__col"><span class="pie__titulo">Produkty</span>
+<a href="https://integrationnode.com/gmail-odoo/pl/">Integracja z Gmailem</a><a href="/shopify-odoo/pl/">Integracja z Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (lista oczekujących)</a></div><div class="pie__col"><span class="pie__titulo">Shopify</span>
+<a href="/shopify-odoo/pl/pricing.html">Cennik</a><a href="/shopify-odoo/pl/user-guide.html">Przewodnik użytkownika</a><a href="/shopify-odoo/pl/blog.html">Blog</a><a href="/shopify-odoo/pl/changelog.html">Historia zmian</a><a href="/shopify-odoo/pl/privacy.html">Polityka prywatności</a><a href="mailto:odoointegrations.team@gmail.com">Wsparcie</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="https://integrationnode.com/pl/services/?src=shopify">Usługi doradcze</a></div>
+</div><p class="pie__copy">© 2026 IntegrationNode. Wszelkie prawa zastrzeżone.</p></footer>
 </body>
 </html>

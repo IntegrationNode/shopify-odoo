@@ -1,0 +1,446 @@
+{
+  "ruta": "blog.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Praxisnotizen für Teams, die Shopify auf Odoo betreiben: Bestellabgleich, abgerechnet statt bestellt, Erstattungen, Geschenkkarten und das Verhalten der Konnektoren.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/de/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Praktische Anleitungen zum Abgleich von Shopify-Bestellungen mit Odoo: was man vergleicht, was nie übereinstimmt und warum.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/de/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Praktische Anleitungen zum Abgleich von Shopify-Bestellungen mit Odoo: was man vergleicht, was nie übereinstimmt und warum.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/de/",
+        "/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/de/changelog.html",
+        "/shopify-odoo/de/pricing.html",
+        "/shopify-odoo/de/privacy.html",
+        "/shopify-odoo/de/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "en": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Field notes for teams running Shopify on Odoo: order reconciliation, invoiced vs ordered amounts, refunds, gift cards and connector behaviour.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Practical guides on reconciling Shopify orders with Odoo: what to compare, what never matches, and why.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Practical guides on reconciling Shopify orders with Odoo: what to compare, what never matches, and why.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/changelog.html",
+        "/shopify-odoo/pricing.html",
+        "/shopify-odoo/privacy.html",
+        "/shopify-odoo/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "es": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Notas de campo para equipos que llevan Shopify sobre Odoo: conciliación de pedidos, facturado frente a pedido, reembolsos, tarjetas regalo y comportamiento de los conectores.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/es/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Guías prácticas para conciliar pedidos de Shopify con Odoo: qué comparar, qué nunca cuadra y por qué.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/es/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guías prácticas para conciliar pedidos de Shopify con Odoo: qué comparar, qué nunca cuadra y por qué.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/es/",
+        "/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/es/changelog.html",
+        "/shopify-odoo/es/pricing.html",
+        "/shopify-odoo/es/privacy.html",
+        "/shopify-odoo/es/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "fr": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Notes de terrain pour les équipes qui font tourner Shopify sur Odoo : rapprochement des commandes, facturé contre commandé, remboursements, cartes cadeaux et comportement des connecteurs.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Guides pratiques pour rapprocher les commandes Shopify d'Odoo : quoi comparer, ce qui ne correspond jamais, et pourquoi.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/fr/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guides pratiques pour rapprocher les commandes Shopify d'Odoo : quoi comparer, ce qui ne correspond jamais, et pourquoi.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/fr/",
+        "/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/fr/changelog.html",
+        "/shopify-odoo/fr/pricing.html",
+        "/shopify-odoo/fr/privacy.html",
+        "/shopify-odoo/fr/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "it": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Appunti sul campo per i team che gestiscono Shopify su Odoo: riconciliazione degli ordini, fatturato contro ordinato, rimborsi, gift card e comportamento dei connettori.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/it/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Guide pratiche per riconciliare gli ordini Shopify con Odoo: cosa confrontare, cosa non coincide mai e perché.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/it/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guide pratiche per riconciliare gli ordini Shopify con Odoo: cosa confrontare, cosa non coincide mai e perché.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/it/",
+        "/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/it/changelog.html",
+        "/shopify-odoo/it/pricing.html",
+        "/shopify-odoo/it/privacy.html",
+        "/shopify-odoo/it/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "nl": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Praktijknotities voor teams die Shopify op Odoo draaien: orders afstemmen, gefactureerd versus besteld, terugbetalingen, cadeaubonnen en het gedrag van connectors.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Praktische gidsen om Shopify-orders af te stemmen met Odoo: wat je vergelijkt, wat nooit klopt en waarom.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/nl/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Praktische gidsen om Shopify-orders af te stemmen met Odoo: wat je vergelijkt, wat nooit klopt en waarom.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/nl/",
+        "/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/nl/changelog.html",
+        "/shopify-odoo/nl/pricing.html",
+        "/shopify-odoo/nl/privacy.html",
+        "/shopify-odoo/nl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pl": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Notatki z praktyki dla zespołów prowadzących Shopify na Odoo: uzgadnianie zamówień, zafakturowane kontra zamówione, zwroty, karty podarunkowe i zachowanie konektorów.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Praktyczne przewodniki po uzgadnianiu zamówień Shopify z Odoo: co porównywać, co nigdy się nie zgadza i dlaczego.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pl/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Praktyczne przewodniki po uzgadnianiu zamówień Shopify z Odoo: co porównywać, co nigdy się nie zgadza i dlaczego.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pl/",
+        "/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/pl/changelog.html",
+        "/shopify-odoo/pl/pricing.html",
+        "/shopify-odoo/pl/privacy.html",
+        "/shopify-odoo/pl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pt": {
+      "head": {
+        "titulo": "Blog - Odoo–Shopify Order Check",
+        "descripcion": "Notas de campo para equipas que gerem a Shopify sobre Odoo: reconciliação de encomendas, faturado versus encomendado, reembolsos, cartões-presente e comportamento dos conectores.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog.html"
+        },
+        "og": {
+          "og:description": "Guias práticos para reconciliar encomendas da Shopify com o Odoo: o que comparar, o que nunca coincide e porquê.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Blog - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pt/blog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guias práticos para reconciliar encomendas da Shopify com o Odoo: o que comparar, o que nunca coincide e porquê.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Blog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": []
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pt/",
+        "/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "/shopify-odoo/pt/changelog.html",
+        "/shopify-odoo/pt/pricing.html",
+        "/shopify-odoo/pt/privacy.html",
+        "/shopify-odoo/pt/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/blog_index/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    }
+  },
+  "destinosNuevos": [
+    "/outlook-odoo/?src=menu",
+    "/outlook-odoo/?src=home"
+  ],
+  "destinosRetirados": [],
+  "cambiosBuscados": {
+    "ga4": "GA4 del dominio (G-0YPS5MV3D6) en lugar del identificador de ejemplo (decisión de Laciel, 13-dic; FR-013)",
+    "ahrefs": "sin Ahrefs, que nunca tuvo clave (decisión de Laciel, 13-dic)",
+    "verificacion": "sin TODO_SEARCH_CONSOLE, que nunca tuvo valor (research R2)"
+  }
+}

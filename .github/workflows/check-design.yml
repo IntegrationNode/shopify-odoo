@@ -1,0 +1,74 @@
+# Arnés de diseño de la web de Shopify (spec 037; el de @integrationnode/ui, `integrationnode-arnes`): `npm test` y
+# `npm run check:design` en cada subida y en cada propuesta de cambio. Corre en la imagen de Playwright, la misma que en
+# local, para que las capturas no dependan de las fuentes de la máquina. No publica nada ni frena el despliegue de
+# GitHub Pages: deja el commit en rojo y el informe como artefacto.
+name: check-design
+
+on:
+  push:
+    branches: ['**']
+    tags-ignore: ['**']
+    paths-ignore:
+      - assets/data/cws-stats.json
+  pull_request:
+    paths-ignore:
+      - assets/data/cws-stats.json
+  workflow_dispatch:
+    inputs:
+      aprobar:
+        description: 'Plan B (research R5): aprobar en GitHub. Ruta (p. ej. index.html) o --todas; las capturas quedan como artefacto'
+        required: true
+
+concurrency:
+  group: check-design-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container:
+      image: mcr.microsoft.com/playwright:v1.65.2-noble
+      options: --user 1001
+    env:
+      ARNES_EN_CONTENEDOR: '1'
+      GITHUB_EVENT_BEFORE: ${{ github.event.before }}
+      GITHUB_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      HOME: /tmp/arnes
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: npm ci --no-audit --no-fund
+      # Las invariantes de la web (spec 037): el inventario de main, las claves en 8 idiomas, el historial.
+      - name: Pruebas de la web
+        if: github.event_name != 'workflow_dispatch'
+        run: npm test
+      - name: Comprobar el diseño
+        if: github.event_name != 'workflow_dispatch'
+        run: npm run check:design
+      - name: Aprobar en GitHub (plan B)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          APROBAR: ${{ inputs.aprobar }}
+        run: |
+          if [ "$APROBAR" = "--todas" ]; then npm run check:design -- aprobar --todas; else npm run check:design -- aprobar "$APROBAR"; fi
+      - name: Informe
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe-check-design
+          path: |
+            .arnes/informe/
+            .arnes/resultados/
+          retention-days: 14
+      - name: Referencias aprobadas en GitHub
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: referencias-aprobadas
+          path: .arnes/referencias/
+          retention-days: 7

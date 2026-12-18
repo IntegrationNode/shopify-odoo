@@ -304,11 +304,14 @@
       "submit": "Send",
       "success": "Thanks — we have it. We'll get back to you shortly.",
       "error": "Something went wrong sending your message. Please email us directly at",
-      "connectorHint": "Example: a custom module our integrator built; the Shopify order id sits in x_shopify_ref…"
+      "connectorHint": "Example: a custom module our integrator built; the Shopify order id sits in x_shopify_ref…",
+      "nameError": "Enter your name.",
+      "emailError": "Enter a valid email, like name@company.com.",
+      "connectorError": "Tell us which connector you use.",
+      "sending": "Sending…"
     }
   },
   "nav": {
-    "logo": "Odoo–Shopify Order Check",
     "features": "Features",
     "pricing": "Pricing",
     "userGuide": "User Guide",
@@ -318,14 +321,25 @@
     "productsLabel": "Products",
     "productGmail": "Gmail Integration",
     "productShopify": "Shopify Integration",
-    "currentLang": "EN"
+    "currentLang": "EN",
+    "installShort": "Get",
+    "sections": "Sections of Odoo–Shopify Order Check",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "menuBack": "Back to menu",
+    "menu": "Menu",
+    "langLabel": "Language: {lang}",
+    "skipToContent": "Skip to content",
+    "services": "Services",
+    "outlook": "Outlook"
   },
   "hero": {
     "title": "Catch Odoo–Shopify order mismatches at a glance",
     "subtitle": "Open any order and instantly see whether Odoo and Shopify agree — field by field, with a clear verdict and a discrepancy breakdown. Read-only, no setup.",
     "badge": "Zero config — auto-detects your Odoo instance from your session. No API keys, no code.",
     "getExtension": "Get Extension",
-    "learnMore": "Learn More"
+    "learnMore": "Learn More",
+    "noCard": "No credit card to begin"
   },
   "compatibility": {
     "title": "Works with",
@@ -335,7 +349,8 @@
     "online": "Online",
     "onlineNote": "(*.odoo.com)",
     "odooSh": "Odoo.sh",
-    "selfHosted": "+ Shopify"
+    "selfHosted": "+ Shopify",
+    "editions": "Community and Enterprise"
   },
   "features": {
     "title": "Key Features",
@@ -362,40 +377,6 @@
     "fast": {
       "title": "Read-only & safe",
       "description": "The extension never creates, edits or deletes anything in Odoo or Shopify. It only reads — safe to run on production from day one."
-    }
-  },
-  "demos": {
-    "title": "See It In Action",
-    "subtitle": "Hover over each demo to see the extension in action",
-    "search": {
-      "title": "Instant verdict",
-      "description": "The comparison panel appears automatically when you open an order, with a global match/mismatch verdict.",
-      "badge": "Core"
-    },
-    "createContact": {
-      "title": "Discrepancy breakdown",
-      "description": "Expand any order to see totals, taxes, quantities and line items compared field by field.",
-      "badge": "Core"
-    },
-    "companyTabs": {
-      "title": "Invoiced vs current",
-      "description": "See Shopify's current order next to Odoo's net invoiced amount, so partial invoices never look like errors.",
-      "badge": "Core"
-    },
-    "recentActivities": {
-      "title": "Refund & return context",
-      "description": "Refunds and returns are surfaced as context next to the line they affect — not as false discrepancies.",
-      "badge": "Core"
-    },
-    "switchContacts": {
-      "title": "Cancelled order detection",
-      "description": "Cancelled orders are detected and flagged with a clear banner instead of a confusing mismatch.",
-      "badge": "Core"
-    },
-    "setup": {
-      "title": "Zero-config autodetection",
-      "description": "Connects using your active Odoo session — the instance and database are detected for you.",
-      "badge": "Quick Start"
     }
   },
   "pricing": {
@@ -506,7 +487,9 @@
       "odooInstances": "Odoo instances covered",
       "shopifyStores": "Shopify stores covered",
       "companyWide": "Company-wide (covers your whole team)",
-      "unlimited": "Unlimited"
+      "unlimited": "Unlimited",
+      "included": "Included",
+      "notIncluded": "Not included"
     },
     "cta": {
       "title": "Ready to stop chasing order mismatches?",
@@ -515,7 +498,12 @@
       "upgrade": "Compare plans"
     },
     "perMonth": "/month",
-    "perYear": "/year"
+    "perYear": "/year",
+    "planLabel": "Plan",
+    "billingLegend": "Billing period",
+    "announceMonthly": "Monthly prices",
+    "announceAnnual": "Annual prices, 2 months free",
+    "previousPrice": "Previous price"
   },
   "privacyPage": {
     "title": "Privacy Policy",
@@ -671,6 +659,12 @@
       "title": "Legal Disclaimer",
       "desc1": "Odoo–Shopify Order Check is an independent extension and is not affiliated with, endorsed by, or sponsored by Odoo S.A. or Shopify Inc.",
       "desc2": "Odoo is a trademark of Odoo S.A.; Shopify is a trademark of Shopify Inc."
+    },
+    "website": {
+      "title": "This website",
+      "intro": "This website (integrationnode.com/shopify-odoo/) uses Google Analytics 4 to count visits: which pages are viewed, the country and city they come from, the device and browser, and the page or link that brought the visitor here. Google Analytics sets its own cookies to tell visits apart; it does not receive your name or email address.",
+      "extension": "The Extension does not use Google Analytics and sends nothing to it, and the uninstall page does not load it.",
+      "optOut": "To opt out, block cookies for this site in your browser or install Google’s opt-out add-on:"
     }
   },
   "changelogPage": {
@@ -788,21 +782,7 @@
     "sessionNote": "Uses your existing Odoo session to detect the instance automatically. If it ever expires, the extension just asks you to sign back into Odoo — nothing else to manage."
   },
   "socialProof": {
-    "headline": "Built for teams running Odoo and Shopify together through a connector",
-    "usersLabel": "users",
-    "countriesLabel": "countries"
-  },
-  "testimonials": {
-    "title": "What users are saying",
-    "subtitle": "Real feedback from teams using Odoo Integration for Gmail every day.",
-    "items": {
-      "perryCaplan": {
-        "quote": "Solves so much in our email-heavy workflow.",
-        "author": "Perry Caplan",
-        "source": "Chrome Web Store review",
-        "date": "Apr 24, 2026"
-      }
-    }
+    "headline": "Built for teams running Odoo and Shopify together through a connector"
   },
   "blogArticle": {
     "backToBlog": "Back to blog",
@@ -946,7 +926,6 @@
     "pricing": "Pricing",
     "userGuide": "User Guide",
     "changelog": "Changelog",
-    "comparison": "Comparison",
     "blog": "Blog",
     "privacy": "Privacy Policy",
     "support": "Support",
@@ -955,6 +934,12 @@
     "odooTrademark": "Odoo is a trademark of Odoo S.A.; Shopify is a trademark of Shopify Inc.",
     "moreIntegrations": "More integrations",
     "consultingServices": "Consulting services",
-    "copyright": "2026 IntegrationNode. All rights reserved."
+    "copyright": "2026 IntegrationNode. All rights reserved.",
+    "outlookWaitlist": "Outlook (waitlist)"
+  },
+  "lectura": {
+    "nota": "Note",
+    "aviso": "Warning",
+    "visor": "Enlarged screenshot"
   }
 }

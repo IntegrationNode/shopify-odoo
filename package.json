@@ -1,14 +1,23 @@
 {
   "name": "odoo-shopify-docs",
-  "version": "1.0.0",
-  "description": "Marketing & documentation website for the Odoo–Shopify order comparator Chrome extension",
+  "version": "2.0.0",
+  "description": "Marketing & documentation website for the Odoo–Shopify Order Check Chrome extension, built with @integrationnode/ui",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
-    "build:i18n": "static-i18n -l en -i en -i es -i fr -i de -i it -i pt -i nl -i pl -o dist --localesPath locales src",
-    "build": "npm run build:i18n && node scripts/patch-schemas.js && node scripts/generate-sitemap.js && cp -r dist/* .",
-    "watch": "static-i18n -l en -i en -i es -i fr -i de -i it -i pt -i nl -i pl -o dist src --watch",
-    "optimize:assets": "bash scripts/optimize-assets.sh"
+    "build": "node construir.js",
+    "dev": "node construir.js --dev",
+    "test": "node --test test/*.test.js",
+    "check:design": "integrationnode-arnes"
+  },
+  "dependencies": {
+    "@integrationnode/ui": "file:.paquete/integrationnode-ui-1.3.0.tgz"
   },
   "devDependencies": {
-    "static-i18n": "^0.2.10"
+    "@playwright/test": "1.65.2",
+    "axe-core": "4.14.1",
+    "parse5": "^7.3.0"
   }
 }

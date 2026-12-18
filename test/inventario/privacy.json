@@ -1,0 +1,591 @@
+{
+  "ruta": "privacy.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Datenschutzrichtlinie – Odoo–Shopify Order Check",
+        "descripcion": "Datenschutzrichtlinie für Odoo–Shopify Order Check. Nur lesende Chrome-Erweiterung – erfahren Sie, welche Auftragsdaten gelesen werden, was auf Ihrem Gerät verbleibt, welche Berechtigungen angefordert werden und welche Datenschutzrechte Sie haben.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Wie die nur lesende Erweiterung Odoo–Shopify Order Check mit Ihren Daten umgeht. Es werden keine Auftragsdaten an den Entwickler oder Dritte übermittelt.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Datenschutzrichtlinie – Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Wie wir mit Ihren Daten umgehen und welche Datenschutzrechte Sie haben. Nur lesend – keine Auftragsdaten verlassen Odoo oder Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Datenschutzrichtlinie – Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/de/",
+        "/shopify-odoo/de/blog.html",
+        "/shopify-odoo/de/changelog.html",
+        "/shopify-odoo/de/pricing.html",
+        "/shopify-odoo/de/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "en": {
+      "head": {
+        "titulo": "Privacy Policy - Odoo–Shopify Order Check",
+        "descripcion": "Privacy Policy for Odoo–Shopify Order Check. Read-only Chrome extension — learn what order data we read, what stays on your device, what permissions we request, and your privacy rights.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "How the read-only Odoo–Shopify Order Check extension handles your data. No order data is sent to the developer or any third party.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Privacy Policy - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "How we handle your data and your privacy rights. Read-only, no order data leaves your Odoo and Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Privacy Policy - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/blog.html",
+        "/shopify-odoo/changelog.html",
+        "/shopify-odoo/pricing.html",
+        "/shopify-odoo/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "es": {
+      "head": {
+        "titulo": "Política de Privacidad - Odoo–Shopify Order Check",
+        "descripcion": "Política de Privacidad de Odoo–Shopify Order Check. Extensión de Chrome de solo lectura — descubre qué datos de pedidos leemos, qué permanece en tu dispositivo, qué permisos solicitamos y tus derechos de privacidad.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Cómo la extensión de solo lectura Odoo–Shopify Order Check gestiona tus datos. Ningún dato de pedido se envía al desarrollador ni a terceros.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Política de Privacidad - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Cómo gestionamos tus datos y tus derechos de privacidad. Solo lectura: ningún dato de pedido sale de tu Odoo y Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Política de Privacidad - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/es/",
+        "/shopify-odoo/es/blog.html",
+        "/shopify-odoo/es/changelog.html",
+        "/shopify-odoo/es/pricing.html",
+        "/shopify-odoo/es/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "fr": {
+      "head": {
+        "titulo": "Politique de confidentialité - Odoo–Shopify Order Check",
+        "descripcion": "Politique de confidentialité de Odoo–Shopify Order Check. Extension Chrome en lecture seule — découvrez quelles données de commande nous lisons, ce qui reste sur votre appareil, les autorisations que nous demandons et vos droits en matière de confidentialité.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Comment l'extension en lecture seule Odoo–Shopify Order Check traite vos données. Aucune donnée de commande n'est envoyée au développeur ni à un tiers.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Politique de confidentialité - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Comment nous traitons vos données et vos droits en matière de confidentialité. En lecture seule, aucune donnée de commande ne quitte votre Odoo et Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Politique de confidentialité - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/fr/",
+        "/shopify-odoo/fr/blog.html",
+        "/shopify-odoo/fr/changelog.html",
+        "/shopify-odoo/fr/pricing.html",
+        "/shopify-odoo/fr/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "it": {
+      "head": {
+        "titulo": "Informativa sulla Privacy - Odoo–Shopify Order Check",
+        "descripcion": "Informativa sulla Privacy di Odoo–Shopify Order Check. Estensione Chrome in sola lettura — scopri quali dati degli ordini leggiamo, cosa rimane sul tuo dispositivo, quali permessi richiediamo e i tuoi diritti sulla privacy.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Come l'estensione Odoo–Shopify Order Check in sola lettura gestisce i tuoi dati. Nessun dato degli ordini viene inviato allo sviluppatore o a terze parti.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Informativa sulla Privacy - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Come gestiamo i tuoi dati e i tuoi diritti sulla privacy. In sola lettura, nessun dato degli ordini lascia Odoo e Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Informativa sulla Privacy - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/it/",
+        "/shopify-odoo/it/blog.html",
+        "/shopify-odoo/it/changelog.html",
+        "/shopify-odoo/it/pricing.html",
+        "/shopify-odoo/it/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "nl": {
+      "head": {
+        "titulo": "Privacybeleid - Odoo–Shopify Order Check",
+        "descripcion": "Privacybeleid voor Odoo–Shopify Order Check. Alleen-lezen Chrome-extensie — lees welke ordergegevens we raadplegen, wat op je apparaat blijft, welke machtigingen we vragen en wat je privacyrechten zijn.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Hoe de alleen-lezen extensie Odoo–Shopify Order Check met je gegevens omgaat. Er worden geen ordergegevens naar de ontwikkelaar of derden gestuurd.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Privacybeleid - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Hoe we met je gegevens omgaan en wat je privacyrechten zijn. Alleen-lezen, geen ordergegevens verlaten je Odoo en Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Privacybeleid - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/nl/",
+        "/shopify-odoo/nl/blog.html",
+        "/shopify-odoo/nl/changelog.html",
+        "/shopify-odoo/nl/pricing.html",
+        "/shopify-odoo/nl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pl": {
+      "head": {
+        "titulo": "Polityka prywatności - Odoo–Shopify Order Check",
+        "descripcion": "Polityka prywatności Odoo–Shopify Order Check. Rozszerzenie Chrome tylko do odczytu — dowiedz się, jakie dane zamówień odczytujemy, co pozostaje na Twoim urządzeniu, jakich uprawnień żądamy i jakie masz prawa do prywatności.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Jak rozszerzenie Odoo–Shopify Order Check tylko do odczytu obsługuje Twoje dane. Żadne dane zamówień nie są wysyłane do dewelopera ani żadnej strony trzeciej.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Polityka prywatności - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Jak obsługujemy Twoje dane i jakie masz prawa do prywatności. Tylko do odczytu — żadne dane zamówień nie opuszczają Twojego Odoo ani Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Polityka prywatności - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pl/",
+        "/shopify-odoo/pl/blog.html",
+        "/shopify-odoo/pl/changelog.html",
+        "/shopify-odoo/pl/pricing.html",
+        "/shopify-odoo/pl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pt": {
+      "head": {
+        "titulo": "Política de Privacidade - Odoo–Shopify Order Check",
+        "descripcion": "Política de Privacidade do Odoo–Shopify Order Check. Extensão Chrome só de leitura — saiba que dados de pedidos lemos, o que fica no seu dispositivo, que permissões solicitamos e os seus direitos de privacidade.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/privacy.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+          "en": "https://integrationnode.com/shopify-odoo/privacy.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "og": {
+          "og:description": "Como a extensão só de leitura Odoo–Shopify Order Check trata os seus dados. Nenhum dado de pedidos é enviado ao programador nem a terceiros.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Política de Privacidade - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/privacy.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Como tratamos os seus dados e os seus direitos de privacidade. Só de leitura — nenhum dado de pedidos sai do seu Odoo e Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Política de Privacidade - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Privacy Policy - Odoo–Shopify Order Check",
+            "description": "Privacy Policy for the Odoo–Shopify Order Check Chrome extension. Read-only, no order data sent to the developer or any third party.",
+            "url": "https://integrationnode.com/shopify-odoo/privacy.html",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "email": "odoointegrations.team@gmail.com",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pt/",
+        "/shopify-odoo/pt/blog.html",
+        "/shopify-odoo/pt/changelog.html",
+        "/shopify-odoo/pt/pricing.html",
+        "/shopify-odoo/pt/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/privacy_navbar",
+        "polar.sh/legal/privacy",
+        "posthog.com/privacy"
+      ],
+      "formularios": [],
+      "anclas": []
+    }
+  },
+  "destinosNuevos": [
+    "/outlook-odoo/?src=menu",
+    "/outlook-odoo/?src=home",
+    "tools.google.com/dlpage/gaoptout"
+  ],
+  "destinosRetirados": [],
+  "cambiosBuscados": {
+    "ga4": "GA4 del dominio (G-0YPS5MV3D6) en lugar del identificador de ejemplo (decisión de Laciel, 13-dic; FR-013)",
+    "ahrefs": "sin Ahrefs, que nunca tuvo clave (decisión de Laciel, 13-dic)",
+    "verificacion": "sin TODO_SEARCH_CONSOLE, que nunca tuvo valor (research R2)",
+    "canonical": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    },
+    "og.og:url": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    }
+  }
+}

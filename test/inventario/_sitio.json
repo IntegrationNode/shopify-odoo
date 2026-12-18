@@ -1,0 +1,902 @@
+{
+  "ref": "23f8648",
+  "paginas": 56,
+  "sitemap": [
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/de/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/de/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/de/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/es/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/es/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/es/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/fr/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/fr/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/fr/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/it/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/it/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/it/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/nl/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/nl/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/nl/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pl/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pl/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pl/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pt/",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/",
+        "en https://integrationnode.com/shopify-odoo/",
+        "es https://integrationnode.com/shopify-odoo/es/",
+        "fr https://integrationnode.com/shopify-odoo/fr/",
+        "it https://integrationnode.com/shopify-odoo/it/",
+        "nl https://integrationnode.com/shopify-odoo/nl/",
+        "pl https://integrationnode.com/shopify-odoo/pl/",
+        "pt https://integrationnode.com/shopify-odoo/pt/",
+        "x-default https://integrationnode.com/shopify-odoo/"
+      ],
+      "prioridad": "1.0",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pt/blog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog.html",
+        "en https://integrationnode.com/shopify-odoo/blog.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog.html"
+      ],
+      "prioridad": "0.6",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "en https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "es https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "it https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "x-default https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+      ],
+      "prioridad": "0.7",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/changelog.html",
+        "en https://integrationnode.com/shopify-odoo/changelog.html",
+        "es https://integrationnode.com/shopify-odoo/es/changelog.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/changelog.html",
+        "it https://integrationnode.com/shopify-odoo/it/changelog.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/changelog.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/changelog.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/changelog.html",
+        "x-default https://integrationnode.com/shopify-odoo/changelog.html"
+      ],
+      "prioridad": "0.5",
+      "frecuencia": "weekly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/pricing.html",
+        "en https://integrationnode.com/shopify-odoo/pricing.html",
+        "es https://integrationnode.com/shopify-odoo/es/pricing.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/pricing.html",
+        "it https://integrationnode.com/shopify-odoo/it/pricing.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/pricing.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/pricing.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/pricing.html",
+        "x-default https://integrationnode.com/shopify-odoo/pricing.html"
+      ],
+      "prioridad": "0.9",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pt/privacy.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/privacy.html",
+        "en https://integrationnode.com/shopify-odoo/privacy.html",
+        "es https://integrationnode.com/shopify-odoo/es/privacy.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/privacy.html",
+        "it https://integrationnode.com/shopify-odoo/it/privacy.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/privacy.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/privacy.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/privacy.html",
+        "x-default https://integrationnode.com/shopify-odoo/privacy.html"
+      ],
+      "prioridad": "0.3",
+      "frecuencia": "yearly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    },
+    {
+      "loc": "https://integrationnode.com/shopify-odoo/user-guide.html",
+      "alternos": [
+        "de https://integrationnode.com/shopify-odoo/de/user-guide.html",
+        "en https://integrationnode.com/shopify-odoo/user-guide.html",
+        "es https://integrationnode.com/shopify-odoo/es/user-guide.html",
+        "fr https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+        "it https://integrationnode.com/shopify-odoo/it/user-guide.html",
+        "nl https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+        "pl https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+        "pt https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+        "x-default https://integrationnode.com/shopify-odoo/user-guide.html"
+      ],
+      "prioridad": "0.8",
+      "frecuencia": "monthly"
+    }
+  ]
+}

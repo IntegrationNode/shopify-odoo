@@ -1,0 +1,606 @@
+{
+  "ruta": "changelog.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Versionshistorie – Odoo–Shopify Order Check",
+        "descripcion": "Versionshistorie der Odoo–Shopify Order Check Chrome-Erweiterung. Verfolgen Sie neue Funktionen, Verbesserungen und Fehlerbehebungen.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Versionshistorie und Updates für Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Versionshistorie – Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Versionshistorie und Updates für Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Versionshistorie – Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/de/",
+        "/shopify-odoo/de/blog.html",
+        "/shopify-odoo/de/pricing.html",
+        "/shopify-odoo/de/privacy.html",
+        "/shopify-odoo/de/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "en": {
+      "head": {
+        "titulo": "Changelog - Odoo–Shopify Order Check",
+        "descripcion": "Release history for the Odoo–Shopify Order Check Chrome extension. Track new features, improvements, and fixes.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Release history and updates for Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Changelog - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Release history and updates for Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Changelog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/blog.html",
+        "/shopify-odoo/pricing.html",
+        "/shopify-odoo/privacy.html",
+        "/shopify-odoo/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "es": {
+      "head": {
+        "titulo": "Historial de cambios - Odoo–Shopify Order Check",
+        "descripcion": "Historial de versiones de la extensión de Chrome Odoo–Shopify Order Check. Sigue las nuevas funciones, mejoras y correcciones.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Historial de versiones y actualizaciones de Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Historial de cambios - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Historial de versiones y actualizaciones de Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Historial de cambios - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/es/",
+        "/shopify-odoo/es/blog.html",
+        "/shopify-odoo/es/pricing.html",
+        "/shopify-odoo/es/privacy.html",
+        "/shopify-odoo/es/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "fr": {
+      "head": {
+        "titulo": "Journal des modifications - Odoo–Shopify Order Check",
+        "descripcion": "Historique des versions de l'extension Chrome Odoo–Shopify Order Check. Suivez les nouvelles fonctionnalités, améliorations et corrections.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Historique des versions et mises à jour de Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Journal des modifications - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Historique des versions et mises à jour de Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Journal des modifications - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/fr/",
+        "/shopify-odoo/fr/blog.html",
+        "/shopify-odoo/fr/pricing.html",
+        "/shopify-odoo/fr/privacy.html",
+        "/shopify-odoo/fr/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "it": {
+      "head": {
+        "titulo": "Changelog - Odoo–Shopify Order Check",
+        "descripcion": "Cronologia dei rilasci dell'estensione Chrome Odoo–Shopify Order Check. Segui nuove funzionalità, miglioramenti e correzioni.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Cronologia dei rilasci e aggiornamenti di Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Changelog - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Cronologia dei rilasci e aggiornamenti di Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Changelog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/it/",
+        "/shopify-odoo/it/blog.html",
+        "/shopify-odoo/it/pricing.html",
+        "/shopify-odoo/it/privacy.html",
+        "/shopify-odoo/it/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "nl": {
+      "head": {
+        "titulo": "Wijzigingslogboek - Odoo–Shopify Order Check",
+        "descripcion": "Releasegeschiedenis van de Odoo–Shopify Order Check Chrome-extensie. Volg nieuwe functies, verbeteringen en bugfixes.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Releasegeschiedenis en updates voor Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Wijzigingslogboek - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Releasegeschiedenis en updates voor Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Wijzigingslogboek - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/nl/",
+        "/shopify-odoo/nl/blog.html",
+        "/shopify-odoo/nl/pricing.html",
+        "/shopify-odoo/nl/privacy.html",
+        "/shopify-odoo/nl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pl": {
+      "head": {
+        "titulo": "Historia zmian - Odoo–Shopify Order Check",
+        "descripcion": "Historia wydań rozszerzenia Chrome Odoo–Shopify Order Check. Śledź nowe funkcje, ulepszenia i poprawki.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Historia wydań i aktualizacje Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Historia zmian - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Historia wydań i aktualizacje Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Historia zmian - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pl/",
+        "/shopify-odoo/pl/blog.html",
+        "/shopify-odoo/pl/pricing.html",
+        "/shopify-odoo/pl/privacy.html",
+        "/shopify-odoo/pl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pt": {
+      "head": {
+        "titulo": "Changelog - Odoo–Shopify Order Check",
+        "descripcion": "Histórico de versões da extensão Chrome Odoo–Shopify Order Check. Acompanhe novas funcionalidades, melhorias e correções.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/changelog.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/changelog.html",
+          "en": "https://integrationnode.com/shopify-odoo/changelog.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/changelog.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/changelog.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/changelog.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/changelog.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/changelog.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/changelog.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "og": {
+          "og:description": "Histórico de versões e atualizações do Odoo–Shopify Order Check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Changelog - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/changelog.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Histórico de versões e atualizações do Odoo–Shopify Order Check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Changelog - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Changelog — Odoo–Shopify Order Check",
+            "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
+            "url": "https://integrationnode.com/shopify-odoo/changelog.html",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Odoo–Shopify Order Check",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "url": "https://integrationnode.com/shopify-odoo/"
+            }
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pt/",
+        "/shopify-odoo/pt/blog.html",
+        "/shopify-odoo/pt/pricing.html",
+        "/shopify-odoo/pt/privacy.html",
+        "/shopify-odoo/pt/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/changelog_navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    }
+  },
+  "destinosNuevos": [
+    "/outlook-odoo/?src=menu",
+    "/outlook-odoo/?src=home"
+  ],
+  "destinosRetirados": [],
+  "cambiosBuscados": {
+    "ga4": "GA4 del dominio (G-0YPS5MV3D6) en lugar del identificador de ejemplo (decisión de Laciel, 13-dic; FR-013)",
+    "ahrefs": "sin Ahrefs, que nunca tuvo clave (decisión de Laciel, 13-dic)",
+    "verificacion": "sin TODO_SEARCH_CONSOLE, que nunca tuvo valor (research R2)",
+    "canonical": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    },
+    "og.og:url": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    }
+  }
+}

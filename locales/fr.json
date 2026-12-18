@@ -304,11 +304,14 @@
       "submit": "Envoyer",
       "success": "Merci — c'est bien reçu. Nous revenons vers vous rapidement.",
       "error": "L'envoi de votre message a échoué. Écrivez-nous directement à",
-      "connectorHint": "Exemple : un module sur mesure réalisé par notre intégrateur ; l'identifiant de commande Shopify se trouve dans x_shopify_ref…"
+      "connectorHint": "Exemple : un module sur mesure réalisé par notre intégrateur ; l'identifiant de commande Shopify se trouve dans x_shopify_ref…",
+      "nameError": "Indiquez votre nom.",
+      "emailError": "Indiquez une adresse e-mail valide, par exemple nom@entreprise.com.",
+      "connectorError": "Dites-nous quel connecteur vous utilisez.",
+      "sending": "Envoi…"
     }
   },
   "nav": {
-    "logo": "Odoo–Shopify Order Check",
     "features": "Fonctionnalités",
     "pricing": "Tarifs",
     "userGuide": "Guide d'utilisation",
@@ -318,14 +321,25 @@
     "productsLabel": "Produits",
     "productGmail": "Intégration Gmail",
     "productShopify": "Intégration Shopify",
-    "currentLang": "FR"
+    "currentLang": "FR",
+    "installShort": "Obtenir",
+    "sections": "Sections d’Odoo–Shopify Order Check",
+    "menuOpen": "Ouvrir le menu",
+    "menuClose": "Fermer le menu",
+    "menuBack": "Retour au menu",
+    "menu": "Menu",
+    "langLabel": "Langue : {lang}",
+    "skipToContent": "Aller au contenu",
+    "services": "Services",
+    "outlook": "Outlook"
   },
   "hero": {
     "title": "Détectez les divergences de commandes Odoo–Shopify en un coup d'œil",
     "subtitle": "Ouvrez n'importe quelle commande et voyez instantanément si Odoo et Shopify sont d'accord — champ par champ, avec un verdict clair et un détail des écarts. En lecture seule, sans configuration.",
     "badge": "Zéro configuration — détecte automatiquement votre instance Odoo depuis votre session. Aucune clé API, aucun code.",
     "getExtension": "Obtenir l'extension",
-    "learnMore": "En savoir plus"
+    "learnMore": "En savoir plus",
+    "noCard": "Aucune carte bancaire pour commencer"
   },
   "compatibility": {
     "title": "Compatible avec",
@@ -335,7 +349,8 @@
     "online": "Online",
     "onlineNote": "(*.odoo.com)",
     "odooSh": "Odoo.sh",
-    "selfHosted": "+ Shopify"
+    "selfHosted": "+ Shopify",
+    "editions": "Community et Enterprise"
   },
   "features": {
     "title": "Fonctionnalités clés",
@@ -362,40 +377,6 @@
     "fast": {
       "title": "En lecture seule et sûre",
       "description": "L'extension ne crée, ne modifie ni ne supprime jamais quoi que ce soit dans Odoo ou Shopify. Elle ne fait que lire — sûre à utiliser en production dès le premier jour."
-    }
-  },
-  "demos": {
-    "title": "Voir en action",
-    "subtitle": "Survolez chaque démo pour voir l'extension en action",
-    "search": {
-      "title": "Verdict instantané",
-      "description": "Le panneau de comparaison apparaît automatiquement lorsque vous ouvrez une commande, avec un verdict global de correspondance/divergence.",
-      "badge": "Essentiel"
-    },
-    "createContact": {
-      "title": "Détail des écarts",
-      "description": "Développez n'importe quelle commande pour voir les totaux, taxes, quantités et lignes de commande comparés champ par champ.",
-      "badge": "Essentiel"
-    },
-    "companyTabs": {
-      "title": "Facturé vs actuel",
-      "description": "Voyez la commande actuelle de Shopify à côté du montant net facturé dans Odoo, pour que les factures partielles ne ressemblent jamais à des erreurs.",
-      "badge": "Essentiel"
-    },
-    "recentActivities": {
-      "title": "Contexte remboursements et retours",
-      "description": "Les remboursements et retours sont affichés en contexte à côté de la ligne concernée — pas comme de faux écarts.",
-      "badge": "Essentiel"
-    },
-    "switchContacts": {
-      "title": "Détection des commandes annulées",
-      "description": "Les commandes annulées sont détectées et signalées par une bannière claire au lieu d'une divergence déroutante.",
-      "badge": "Essentiel"
-    },
-    "setup": {
-      "title": "Détection automatique zéro configuration",
-      "description": "Se connecte en utilisant votre session Odoo active — l'instance et la base de données sont détectées pour vous.",
-      "badge": "Démarrage rapide"
     }
   },
   "pricing": {
@@ -470,7 +451,9 @@
       "odooInstances": "Instances Odoo couvertes",
       "shopifyStores": "Boutiques Shopify couvertes",
       "companyWide": "Pour toute l’entreprise (couvre toute votre équipe)",
-      "unlimited": "Illimité"
+      "unlimited": "Illimité",
+      "included": "Inclus",
+      "notIncluded": "Non inclus"
     },
     "cta": {
       "title": "Prêt à arrêter de courir après les divergences de commandes ?",
@@ -515,7 +498,12 @@
       "feature3": "Pour toute l’entreprise, dans toute votre équipe",
       "feature4": "La même comparaison en lecture seule et sans configuration",
       "cta": "Démarrer l'essai gratuit"
-    }
+    },
+    "planLabel": "Formule",
+    "billingLegend": "Période de facturation",
+    "announceMonthly": "Prix mensuels",
+    "announceAnnual": "Prix annuels, 2 mois offerts",
+    "previousPrice": "Prix précédent"
   },
   "privacyPage": {
     "title": "Politique de confidentialité",
@@ -671,6 +659,12 @@
       "title": "Avertissement juridique",
       "desc1": "Odoo–Shopify Order Check est une extension indépendante et n'est pas affiliée à, approuvée par ou parrainée par Odoo S.A. ou Shopify Inc.",
       "desc2": "Odoo est une marque déposée de Odoo S.A. ; Shopify est une marque déposée de Shopify Inc."
+    },
+    "website": {
+      "title": "Ce site web",
+      "intro": "Ce site web (integrationnode.com/shopify-odoo/) utilise Google Analytics 4 pour compter les visites : les pages consultées, le pays et la ville d’origine, l’appareil et le navigateur, et la page ou le lien qui a amené le visiteur ici. Google Analytics dépose ses propres cookies pour distinguer les visites ; il ne reçoit ni votre nom ni votre adresse e-mail.",
+      "extension": "L’Extension n’utilise pas Google Analytics et ne lui envoie rien, et la page de désinstallation ne le charge pas.",
+      "optOut": "Pour vous y opposer, bloquez les cookies de ce site dans votre navigateur ou installez le module de désactivation de Google :"
     }
   },
   "changelogPage": {
@@ -788,21 +782,7 @@
     "sessionNote": "Utilise votre session Odoo existante pour détecter l'instance automatiquement. Si elle expire, l'extension vous demande simplement de vous reconnecter à Odoo — rien d'autre à gérer."
   },
   "socialProof": {
-    "headline": "Conçu pour les équipes qui utilisent Odoo et Shopify ensemble via un connecteur",
-    "usersLabel": "utilisateurs",
-    "countriesLabel": "pays"
-  },
-  "testimonials": {
-    "title": "Ce que disent les utilisateurs",
-    "subtitle": "Retours d'expérience d'équipes utilisant Odoo Integration for Gmail au quotidien.",
-    "items": {
-      "perryCaplan": {
-        "quote": "Résout tellement de problèmes dans notre flux de travail centré sur les e-mails.",
-        "author": "Perry Caplan",
-        "source": "Avis sur le Chrome Web Store",
-        "date": "Apr 24, 2026"
-      }
-    }
+    "headline": "Conçu pour les équipes qui utilisent Odoo et Shopify ensemble via un connecteur"
   },
   "blogArticle": {
     "backToBlog": "Retour au blog",
@@ -946,7 +926,6 @@
     "pricing": "Tarifs",
     "userGuide": "Guide d'utilisation",
     "changelog": "Journal des modifications",
-    "comparison": "Comparaison",
     "blog": "Blog",
     "privacy": "Politique de confidentialité",
     "support": "Support",
@@ -955,6 +934,12 @@
     "odooTrademark": "Odoo est une marque déposée de Odoo S.A. ; Shopify est une marque déposée de Shopify Inc.",
     "moreIntegrations": "Plus d'intégrations",
     "consultingServices": "Services de conseil",
-    "copyright": "2026 IntegrationNode. Tous droits réservés."
+    "copyright": "2026 IntegrationNode. Tous droits réservés.",
+    "outlookWaitlist": "Outlook (liste d'attente)"
+  },
+  "lectura": {
+    "nota": "Remarque",
+    "aviso": "Attention",
+    "visor": "Capture d'écran agrandie"
   }
 }

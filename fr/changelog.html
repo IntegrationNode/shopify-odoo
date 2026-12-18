@@ -1,575 +1,119 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal des modifications - Odoo–Shopify Order Check</title>
+<meta name="description" content="Historique des versions de l&#39;extension Chrome Odoo–Shopify Order Check. Suivez les nouvelles fonctionnalités, améliorations et corrections.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/shopify-odoo/fr/changelog.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/shopify-odoo/changelog.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/shopify-odoo/es/changelog.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/shopify-odoo/fr/changelog.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/shopify-odoo/de/changelog.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/shopify-odoo/it/changelog.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/shopify-odoo/pt/changelog.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/shopify-odoo/nl/changelog.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/shopify-odoo/pl/changelog.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/shopify-odoo/changelog.html">
+<meta property="og:type" content="article"><meta property="og:url" content="https://integrationnode.com/shopify-odoo/fr/changelog.html"><meta property="og:title" content="Journal des modifications - Odoo–Shopify Order Check"><meta property="og:description" content="Historique des versions et mises à jour de Odoo–Shopify Order Check."><meta property="og:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo–Shopify Order Check">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Journal des modifications - Odoo–Shopify Order Check"><meta name="twitter:description" content="Historique des versions et mises à jour de Odoo–Shopify Order Check."><meta name="twitter:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
 
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="TODO_AHREFS_KEY" async></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Changelog — Odoo–Shopify Order Check","description":"Release history for the Odoo–Shopify Order Check Chrome extension.","url":"https://integrationnode.com/shopify-odoo/changelog.html","isPartOf":{"@type":"WebSite","name":"Odoo–Shopify Order Check","url":"https://integrationnode.com/shopify-odoo/"},"publisher":{"@type":"Organization","name":"IntegrationNode","url":"https://integrationnode.com/shopify-odoo/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../favicon.png">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Historique des versions de l'extension Chrome Odoo–Shopify Order Check. Suivez les nouvelles fonctionnalités, améliorations et corrections.">
-    <meta name="robots" content="index, follow">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/shopify-odoo/changelog.html">
+<link rel="stylesheet" href="/shopify-odoo/assets/ui/sitio.564e67ce.css">
+<link rel="preload" href="/shopify-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/shopify-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/shopify-odoo/assets/ui/interaccion.b773a50f.js"></script>
 
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/shopify-odoo/changelog.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/shopify-odoo/es/changelog.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/shopify-odoo/fr/changelog.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/shopify-odoo/de/changelog.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/shopify-odoo/it/changelog.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/shopify-odoo/pt/changelog.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/shopify-odoo/nl/changelog.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/shopify-odoo/pl/changelog.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/shopify-odoo/changelog.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://integrationnode.com/shopify-odoo/changelog.html">
-    <meta property="og:title" content="Journal des modifications - Odoo–Shopify Order Check">
-    <meta property="og:description" content="Historique des versions et mises à jour de Odoo–Shopify Order Check.">
-    <meta property="og:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo–Shopify Order Check">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Journal des modifications - Odoo–Shopify Order Check">
-    <meta name="twitter:description" content="Historique des versions et mises à jour de Odoo–Shopify Order Check.">
-    <meta name="twitter:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
-
-    <title>Journal des modifications - Odoo–Shopify Order Check</title>
-
-    <!-- Schema.org JSON-LD -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Changelog — Odoo–Shopify Order Check",
-        "description": "Release history for the Odoo–Shopify Order Check Chrome extension.",
-        "url": "https://integrationnode.com/shopify-odoo/changelog.html",
-        "isPartOf": {
-            "@type": "WebSite",
-            "name": "Odoo–Shopify Order Check",
-            "url": "https://integrationnode.com/shopify-odoo/"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "IntegrationNode",
-            "url": "https://integrationnode.com/shopify-odoo/"
-        }
-    }
-    </script>
-
-    <link rel="icon" type="image/png" href="../favicon.png">
-    <link rel="stylesheet" href="../fonts/outlined.css">
-    <link rel="stylesheet" href="../style.css">
-    <style>
-        .changelog-page {
-            padding: var(--spacing-xl) 0;
-            background: var(--color-bg);
-            min-height: 70vh;
-        }
-
-        .changelog-header {
-            text-align: center;
-            margin-bottom: var(--spacing-lg);
-        }
-
-        .changelog-header h1 {
-            margin-bottom: var(--spacing-xs);
-        }
-
-        .changelog-header p {
-            color: var(--color-text-light);
-            font-size: 1.125rem;
-        }
-
-        .release-list {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .release {
-            background: white;
-            border-radius: var(--radius-lg);
-            padding: var(--spacing-md);
-            margin-bottom: var(--spacing-md);
-            border: 1px solid var(--color-border);
-            box-shadow: var(--shadow-sm);
-            transition: all var(--transition-base);
-        }
-
-        .release:hover {
-            box-shadow: var(--shadow-lg);
-            transform: translateY(-2px);
-        }
-
-        .release-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: var(--spacing-sm);
-            padding-bottom: var(--spacing-sm);
-            border-bottom: 2px solid var(--color-border);
-        }
-
-        .version-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--color-primary);
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: var(--radius-md);
-            font-weight: 600;
-            font-size: 1.125rem;
-        }
-
-        .version-badge .material-symbols-outlined {
-            font-size: 20px;
-            font-variation-settings:
-                'FILL' 1,
-                'wght' 400,
-                'GRAD' 0,
-                'opsz' 20;
-        }
-
-        .release-date {
-            color: var(--color-text-light);
-            font-size: 0.875rem;
-            font-weight: 500;
-        }
-
-        .release-content h3 {
-            color: var(--color-primary);
-            font-size: 1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-top: var(--spacing-sm);
-            margin-bottom: var(--spacing-xs);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .release-content h3 .material-symbols-outlined {
-            font-size: 20px;
-            font-variation-settings:
-                'FILL' 1,
-                'wght' 400,
-                'GRAD' 0,
-                'opsz' 20;
-        }
-
-        .release-content ul {
-            margin-left: 1.5rem;
-            margin-bottom: var(--spacing-sm);
-        }
-
-        .release-content li {
-            margin-bottom: 0.5rem;
-            color: var(--color-text);
-            line-height: 1.6;
-        }
-
-        .release-content li strong {
-            color: var(--color-text);
-        }
-
-        .badge-new {
-            display: inline-block;
-            background: var(--color-badge);
-            color: var(--color-badge-text);
-            padding: 0.125rem 0.5rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            margin-left: 0.5rem;
-            text-transform: uppercase;
-        }
-
-        .badge-fixed {
-            display: inline-block;
-            background: #DCFCE7;
-            color: #166534;
-            padding: 0.125rem 0.5rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            margin-left: 0.5rem;
-            text-transform: uppercase;
-        }
-
-        .badge-improved {
-            display: inline-block;
-            background: #FEF3C7;
-            color: #92400E;
-            padding: 0.125rem 0.5rem;
-            border-radius: 8px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            margin-left: 0.5rem;
-            text-transform: uppercase;
-        }
-
-        .subscription-notice {
-            background: var(--color-bg-highlight);
-            border-left: 4px solid var(--color-primary);
-            padding: var(--spacing-sm);
-            border-radius: var(--radius-sm);
-            margin-top: var(--spacing-xs);
-            font-size: 0.875rem;
-            color: var(--color-text-light);
-        }
-
-        .subscription-notice strong {
-            color: var(--color-primary);
-        }
-
-        @media (max-width: 768px) {
-            .release-header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: var(--spacing-xs);
-            }
-
-            .changelog-header h1 {
-                font-size: 2rem;
-            }
-        }
-    </style>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="./#features">Fonctionnalités</a>
-                    <a href="pricing.html">Tarifs</a>
-                    <a href="user-guide.html">Guide d'utilisation</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="changelog.html" class="active">Journal des modifications</a>
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_navbar" target="_blank" class="btn btn-sm btn-primary">Obtenir l'extension</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Produits</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="./">Intégration Shopify</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/gmail-odoo/">Intégration Gmail</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">FR</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu"></div>
-                    </div>
-                </div>
-            </nav>
-        </div>
-    </header>
+<body data-pagina="changelog">
+<a class="saltar" href="#contenido">Aller au contenu</a><header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/fr/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/gmail-odoo/fr/">Gmail</a><a class="nav-global__enlace solo-escritorio" href="/shopify-odoo/fr/" aria-current="page">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/fr/services/?src=shopify">Services</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="FR · Langue : Français" data-interaccion>FR<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/shopify-odoo/changelog.html" hreflang="en" lang="en">English</a></li><li><a href="/shopify-odoo/es/changelog.html" hreflang="es" lang="es">Español</a></li><li><a href="/shopify-odoo/fr/changelog.html" hreflang="fr" lang="fr" aria-current="true">Français<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/shopify-odoo/de/changelog.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/shopify-odoo/it/changelog.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/shopify-odoo/pt/changelog.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/shopify-odoo/nl/changelog.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/shopify-odoo/pl/changelog.html" hreflang="pl" lang="pl">Polski</a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Ouvrir le menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/fr/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="https://integrationnode.com/gmail-odoo/fr/">Gmail</a></li><li><a href="/shopify-odoo/fr/" aria-current="page">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/fr/services/?src=shopify">Services</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="FR · Langue : Français"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Français</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Retour au menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/shopify-odoo/changelog.html" hreflang="en" lang="en">English</a></li><li><a href="/shopify-odoo/es/changelog.html" hreflang="es" lang="es">Español</a></li><li><a href="/shopify-odoo/fr/changelog.html" hreflang="fr" lang="fr" aria-current="true">Français<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li><li><a href="/shopify-odoo/de/changelog.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/shopify-odoo/it/changelog.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/shopify-odoo/pt/changelog.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/shopify-odoo/nl/changelog.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/shopify-odoo/pl/changelog.html" hreflang="pl" lang="pl">Polski</a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Intégration Shopify"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/shopify-odoo/fr/">Intégration Shopify</a>
+<a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/fr/#features">Fonctionnalités</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/fr/pricing.html">Tarifs</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/fr/user-guide.html">Guide d&#39;utilisation</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/fr/blog.html">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Sections d’Odoo–Shopify Order Check" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/shopify-odoo/fr/#features">Fonctionnalités</a></li><li><a href="/shopify-odoo/fr/pricing.html">Tarifs</a></li><li><a href="/shopify-odoo/fr/user-guide.html">Guide d&#39;utilisation</a></li><li><a href="/shopify-odoo/fr/blog.html">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Obtenir"><span class="boton__largo">Obtenir l&#39;extension</span></a>
+</div></nav>
+</header>
+<main id="contenido"><article class="lectura-articulo">
 
-    <!-- Changelog Content -->
-    <section class="changelog-page">
-        <div class="container">
-            <div class="changelog-header">
-                <h1>Historique des versions</h1>
-                <p>Suivez les nouvelles fonctionnalités, améliorations et corrections dans chaque version</p>
-            </div>
+<h1 class="lectura-articulo__titulo">Historique des versions</h1>
 
-            <div class="release-list">
-                <!-- Version 1.3.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 1.3.1
-                        </div>
-                        <div class="release-date">28 novembre 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">verified</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Une panne d'Odoo ne ressemble plus à une session fermée</strong> - <span>Quand Odoo répondait par une page d'erreur du serveur (pendant une maintenance ou une mise à jour, par exemple), le panneau indiquait que votre session avait expiré. Il indique désormais que le système est injoignable : vous savez qu'il faut réessayer plus tard au lieu de vous reconnecter.</span></li>
-                        </ul>
-                    </div>
-                </div>
+<div class="prosa lectura-articulo__prosa"><p class="entradilla">Suivez les nouvelles fonctionnalités, améliorations et corrections dans chaque version</p>
+<section class="version" id="v1-3-1">
+<h2>Version 1.3.1</h2>
+<p class="fecha-version">28 novembre 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Une panne d&#39;Odoo ne ressemble plus à une session fermée</strong>. Quand Odoo répondait par une page d&#39;erreur du serveur (pendant une maintenance ou une mise à jour, par exemple), le panneau indiquait que votre session avait expiré. Il indique désormais que le système est injoignable : vous savez qu&#39;il faut réessayer plus tard au lieu de vous reconnecter.</li></ul>
+</section><section class="version" id="v1-3-0">
+<h2>Version 1.3.0</h2>
+<p class="fecha-version">26 novembre 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>S&#39;ouvre depuis n&#39;importe quel menu qui affiche la commande</strong>. Le panneau n&#39;apparaissait que lorsque vous ouvriez la commande depuis Ventes › Devis. Dans Odoo 18 et 19, il apparaît désormais aussi depuis Bons de commande, le menu du connecteur Shopify, À facturer et l&#39;onglet Ventes du client.</li></ul><h3>Améliorations</h3>
+<ul><li><strong>Le panneau suit ce qui est à l&#39;écran</strong>. Lorsque vous ouvrez la facture d&#39;une commande ou son client, le panneau s&#39;efface au lieu de rester sur un enregistrement qui n&#39;est pas la commande. Revenez à la commande et il réapparaît.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Les commandes de plus de 60 jours n&#39;affichent plus « Not synced »</strong>. Si votre connecteur Shopify ne peut lire que les commandes des 60 derniers jours, les commandes plus anciennes affichaient « Not synced » même lorsqu&#39;elles étaient correctement liées. Le panneau explique désormais pourquoi il ne peut pas les comparer et comment y remédier.</li></ul>
+</section><section class="version" id="v1-2-1">
+<h2>Version 1.2.1</h2>
+<p class="fecha-version">13 novembre 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Retrouvez votre clé de licence</strong>. Vous avez perdu votre clé après une réinstallation ou un changement d’ordinateur ? « Manage subscription », sous le champ de la clé, ouvre votre portail client Polar, où votre clé vous attend.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Corrigez une faute de frappe dans la clé sans recharger</strong>. Après une clé non valide, le champ et le bouton Activate restaient bloqués sur « Activating… » jusqu’au rechargement de la page. Vous pouvez maintenant corriger la clé et réessayer tout de suite.</li><li><strong>Un message clair après la mise à jour de l’extension</strong>. Quand l’extension se mettait à jour avec un panneau ouvert, le panneau se figeait et ses boutons ne répondaient plus. Il vous invite désormais à recharger la page et garde la comparaison à l’écran jusque-là.</li><li><strong>Fini le « Comparing… » sans fin</strong>. Si Odoo ou Shopify ne répond plus, le panneau l’indique au bout de 15 secondes au lieu de charger indéfiniment.</li></ul>
+</section><section class="version" id="v1-2-0">
+<h2>Version 1.2.0</h2>
+<p class="fecha-version">8 octobre 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Compatible avec davantage de connecteurs Shopify</strong>. Si votre Odoo utilise un connecteur Shopify que l&#39;extension ne connaît pas encore, elle déduit désormais comment le lire à partir de la configuration même d&#39;Odoo, et le vérifie auprès de Shopify avant toute comparaison. Les paramètres indiquent si le connecteur de chaque instance est Supported ou Inferred.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Des messages clairs au lieu de « Error querying Odoo »</strong>. Dans les bases Odoo sans le connecteur d&#39;Emipro, ouvrir une commande affichait une erreur générique, comme si Odoo était indisponible. L&#39;extension indique désormais ce qu&#39;elle a trouvé : un connecteur Shopify qu&#39;elle ne sait pas encore lire (avec un lien pour nous dire lequel vous utilisez) ou un utilisateur Odoo sans accès à l&#39;intégration.</li><li><strong>Fini le panneau qui clignote</strong>. Le panneau n&#39;apparaît plus que lorsqu&#39;il y a une commande à comparer ou une action à mener. Les devis qui ne proviennent pas de Shopify et les bases Odoo sans intégration Shopify ne l&#39;affichent plus.</li></ul>
+</section><section class="version" id="v1-1-1">
+<h2>Version 1.1.1</h2>
+<p class="fecha-version">15 juillet 2026</p>
+<h3>Corrections de bugs</h3>
+<ul><li><strong>Les colonnes Ordered et Refunded affichent toujours les données Shopify</strong>. Les lignes qui n&#39;existent que dans Odoo (comme les paiements par carte cadeau) affichent désormais « — » au lieu de quantités empruntées au connecteur.</li><li><strong>Plus de lignes fantômes dans la vérification de livraison</strong>. Les lignes de service présentes uniquement dans Odoo qui ne génèrent jamais de bon de livraison (comme les paiements par carte cadeau) n&#39;apparaissent plus dans le bloc livraison.</li></ul>
+</section><section class="version" id="v1-1-0">
+<h2>Version 1.1.0</h2>
+<p class="fecha-version">3 juillet 2026</p>
+<h3>Nouvelles fonctionnalités</h3>
+<ul><li><strong>Voyez sur quoi repose le verdict</strong>. Le panneau indique désormais si la comparaison utilise les montants facturés ou la commande d&#39;origine, afin que les verdicts provisoires soient clairement signalés.</li></ul><h3>Corrections de bugs</h3>
+<ul><li><strong>Les ventes de cartes cadeaux sont correctement appariées</strong>. L&#39;achat d&#39;une carte cadeau n&#39;affiche plus deux lignes discordantes pour une seule carte et ne dégrade plus le verdict.</li><li><strong>Plus de fausse discordance de livraison sur les articles numériques</strong>. Les lignes ne nécessitant pas d&#39;expédition (cartes cadeaux numériques, services) sont exclues du contrôle de livraison.</li></ul>
+</section><section class="version" id="v1-0-0">
+<h2>Version 1.0.0</h2>
+<p class="fecha-version">Version initiale</p>
+<h3>Version initiale</h3>
+<ul><li><strong>Comparaison champ par champ</strong>. Comparez n&#39;importe quelle commande entre Odoo et Shopify, champ par champ, là où vous travaillez.</li><li><strong>Verdict global</strong>. Un verdict clair de correspondance ou de divergence pour l&#39;ensemble de la commande en un coup d&#39;œil.</li><li><strong>Montant net facturé</strong>. Le verdict est basé sur le montant net facturé dans Odoo (factures moins remboursements), pour que les factures partielles et les remboursements ne ressemblent pas à des erreurs.</li><li><strong>Détail des écarts</strong>. Différences détaillées sur les totaux, taxes, quantités, lignes de commande et adresses.</li><li><strong>Contexte des modifications</strong>. Les remboursements, retours et modifications de commande sont affichés en contexte, avec détection des commandes annulées.</li><li><strong>Détection automatique zéro configuration</strong>. L&#39;instance et la base de données Odoo sont détectées automatiquement depuis votre session active — rien à enregistrer.</li><li><strong>Accueil des paramètres</strong>. Un popup icône et un engranage dans le panneau vous permettent d&#39;activer une licence, d&#39;acheter, de gérer votre abonnement et de consulter les diagnostics en lecture seule.</li></ul><h3>Essai et licences</h3>
+<ul><li><strong>Essai gratuit de 14 jours</strong>. Chaque installation inclut un essai gratuit de 14 jours avec toutes les fonctionnalités.</li><li><strong>Plans Starter, Growth et Agency</strong>. Après l’essai, choisissez Starter, Growth ou Agency : des plans pour toute l’entreprise définis par instance Odoo et boutiques Shopify, sous licence via Polar.</li></ul>
+</section>
+<div class="nota" role="note" aria-label="Remarque"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div><p><strong>Prochainement :</strong> D&#39;autres connecteurs et axes de comparaison supplémentaires sont prévus. Cette page sera mise à jour à chaque version.</p></div></div></div>
+</article>
+<section class="salida-lectura"><div class="salida-lectura__caja salida-lectura__caja--estrecha">
+<h2 class="salida-lectura__titulo">Prêt à vérifier vos commandes ?</h2>
+<p class="salida-lectura__texto">Installez l&#39;extension et démarrez votre essai gratuit de 14 jours.</p>
+<div class="salida-lectura__acciones"><a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_cta" class="boton boton--relleno boton--normal">Installer l&#39;extension</a><a href="/shopify-odoo/fr/pricing.html" class="enlace acciones__enlace">Voir les tarifs<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+</div></section>
 
-                <!-- Version 1.3.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 1.3.0
-                        </div>
-                        <div class="release-date">26 novembre 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">bolt</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>S'ouvre depuis n'importe quel menu qui affiche la commande</strong> - <span>Le panneau n'apparaissait que lorsque vous ouvriez la commande depuis Ventes › Devis. Dans Odoo 18 et 19, il apparaît désormais aussi depuis Bons de commande, le menu du connecteur Shopify, À facturer et l'onglet Ventes du client.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">settings</span> <span>Améliorations</span></h3>
-                        <ul>
-                            <li><strong>Le panneau suit ce qui est à l'écran</strong> - <span>Lorsque vous ouvrez la facture d'une commande ou son client, le panneau s'efface au lieu de rester sur un enregistrement qui n'est pas la commande. Revenez à la commande et il réapparaît.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">verified</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Les commandes de plus de 60 jours n'affichent plus « Not synced »</strong> - <span>Si votre connecteur Shopify ne peut lire que les commandes des 60 derniers jours, les commandes plus anciennes affichaient « Not synced » même lorsqu'elles étaient correctement liées. Le panneau explique désormais pourquoi il ne peut pas les comparer et comment y remédier.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.2.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 1.2.1
-                        </div>
-                        <div class="release-date">13 novembre 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">bolt</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Retrouvez votre clé de licence</strong> - <span>Vous avez perdu votre clé après une réinstallation ou un changement d’ordinateur ? « Manage subscription », sous le champ de la clé, ouvre votre portail client Polar, où votre clé vous attend.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">verified</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Corrigez une faute de frappe dans la clé sans recharger</strong> - <span>Après une clé non valide, le champ et le bouton Activate restaient bloqués sur « Activating… » jusqu’au rechargement de la page. Vous pouvez maintenant corriger la clé et réessayer tout de suite.</span></li>
-                            <li><strong>Un message clair après la mise à jour de l’extension</strong> - <span>Quand l’extension se mettait à jour avec un panneau ouvert, le panneau se figeait et ses boutons ne répondaient plus. Il vous invite désormais à recharger la page et garde la comparaison à l’écran jusque-là.</span></li>
-                            <li><strong>Fini le « Comparing… » sans fin</strong> - <span>Si Odoo ou Shopify ne répond plus, le panneau l’indique au bout de 15 secondes au lieu de charger indéfiniment.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.2.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 1.2.0
-                        </div>
-                        <div class="release-date">8 octobre 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">bolt</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Compatible avec davantage de connecteurs Shopify</strong> - <span>Si votre Odoo utilise un connecteur Shopify que l'extension ne connaît pas encore, elle déduit désormais comment le lire à partir de la configuration même d'Odoo, et le vérifie auprès de Shopify avant toute comparaison. Les paramètres indiquent si le connecteur de chaque instance est Supported ou Inferred.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">verified</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Des messages clairs au lieu de « Error querying Odoo »</strong> - <span>Dans les bases Odoo sans le connecteur d'Emipro, ouvrir une commande affichait une erreur générique, comme si Odoo était indisponible. L'extension indique désormais ce qu'elle a trouvé : un connecteur Shopify qu'elle ne sait pas encore lire (avec un lien pour nous dire lequel vous utilisez) ou un utilisateur Odoo sans accès à l'intégration.</span></li>
-                            <li><strong>Fini le panneau qui clignote</strong> - <span>Le panneau n'apparaît plus que lorsqu'il y a une commande à comparer ou une action à mener. Les devis qui ne proviennent pas de Shopify et les bases Odoo sans intégration Shopify ne l'affichent plus.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.1.1 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 1.1.1
-                        </div>
-                        <div class="release-date">15 juillet 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">verified</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Les colonnes Ordered et Refunded affichent toujours les données Shopify</strong> - <span>Les lignes qui n'existent que dans Odoo (comme les paiements par carte cadeau) affichent désormais « — » au lieu de quantités empruntées au connecteur.</span></li>
-                            <li><strong>Plus de lignes fantômes dans la vérification de livraison</strong> - <span>Les lignes de service présentes uniquement dans Odoo qui ne génèrent jamais de bon de livraison (comme les paiements par carte cadeau) n'apparaissent plus dans le bloc livraison.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.1.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 1.1.0
-                        </div>
-                        <div class="release-date">3 juillet 2026</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">bolt</span> <span>Nouvelles fonctionnalités</span></h3>
-                        <ul>
-                            <li><strong>Voyez sur quoi repose le verdict</strong> - <span>Le panneau indique désormais si la comparaison utilise les montants facturés ou la commande d'origine, afin que les verdicts provisoires soient clairement signalés.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">verified</span> <span>Corrections de bugs</span></h3>
-                        <ul>
-                            <li><strong>Les ventes de cartes cadeaux sont correctement appariées</strong> - <span>L'achat d'une carte cadeau n'affiche plus deux lignes discordantes pour une seule carte et ne dégrade plus le verdict.</span></li>
-                            <li><strong>Plus de fausse discordance de livraison sur les articles numériques</strong> - <span>Les lignes ne nécessitant pas d'expédition (cartes cadeaux numériques, services) sont exclues du contrôle de livraison.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Version 1.0.0 -->
-                <div class="release">
-                    <div class="release-header">
-                        <div class="version-badge">
-                            <span class="material-symbols-outlined">rocket_launch</span>
-                            <span>Version</span> 1.0.0
-                        </div>
-                        <div class="release-date">Version initiale</div>
-                    </div>
-                    <div class="release-content">
-                        <h3><span class="material-symbols-outlined">celebration</span> <span>Version initiale</span></h3>
-                        <ul>
-                            <li><strong>Comparaison champ par champ</strong> - <span>Comparez n'importe quelle commande entre Odoo et Shopify, champ par champ, là où vous travaillez.</span></li>
-                            <li><strong>Verdict global</strong> - <span>Un verdict clair de correspondance ou de divergence pour l'ensemble de la commande en un coup d'œil.</span></li>
-                            <li><strong>Montant net facturé</strong> - <span>Le verdict est basé sur le montant net facturé dans Odoo (factures moins remboursements), pour que les factures partielles et les remboursements ne ressemblent pas à des erreurs.</span></li>
-                            <li><strong>Détail des écarts</strong> - <span>Différences détaillées sur les totaux, taxes, quantités, lignes de commande et adresses.</span></li>
-                            <li><strong>Contexte des modifications</strong> - <span>Les remboursements, retours et modifications de commande sont affichés en contexte, avec détection des commandes annulées.</span></li>
-                            <li><strong>Détection automatique zéro configuration</strong> - <span>L'instance et la base de données Odoo sont détectées automatiquement depuis votre session active — rien à enregistrer.</span></li>
-                            <li><strong>Accueil des paramètres</strong> - <span>Un popup icône et un engranage dans le panneau vous permettent d'activer une licence, d'acheter, de gérer votre abonnement et de consulter les diagnostics en lecture seule.</span></li>
-                        </ul>
-                        <h3><span class="material-symbols-outlined">workspace_premium</span> <span>Essai et licences</span></h3>
-                        <ul>
-                            <li><strong>Essai gratuit de 14 jours</strong> - <span>Chaque installation inclut un essai gratuit de 14 jours avec toutes les fonctionnalités.</span></li>
-                            <li><strong>Plans Starter, Growth et Agency</strong> - <span>Après l’essai, choisissez Starter, Growth ou Agency : des plans pour toute l’entreprise définis par instance Odoo et boutiques Shopify, sous licence via Polar.</span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Coming soon -->
-                <div class="subscription-notice">
-                    <strong>Prochainement :</strong> <span>D'autres connecteurs et axes de comparaison supplémentaires sont prévus. Cette page sera mise à jour à chaque version.</span>
-                </div>
-            </div>
-
-            <!-- CTA Section -->
-            <div class="pricing-cta" style="margin-top: var(--spacing-xl); border-radius: var(--radius-lg);">
-                <div class="container">
-                    <h2>Prêt à vérifier vos commandes ?</h2>
-                    <p>Installez l'extension et démarrez votre essai gratuit de 14 jours.</p>
-                    <div class="cta-buttons">
-                        <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=landing&amp;utm_medium=web&amp;utm_campaign=site&amp;utm_content=changelog_cta" target="_blank" class="btn btn-primary btn-lg">Installer l'extension</a>
-                        <a href="pricing.html" class="btn btn-secondary btn-lg">Voir les tarifs</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Odoo–Shopify Order Check</h4>
-                    <p><span>Développé par</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Ressources</h4>
-                    <ul>
-                        <li><a href="./">Accueil</a></li>
-                        <li><a href="pricing.html">Tarifs</a></li>
-                        <li><a href="user-guide.html">Guide d'utilisation</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="changelog.html">Journal des modifications</a></li>
-                        <li><a href="privacy.html">Politique de confidentialité</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Support</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Plus d'intégrations</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Intégration Gmail</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Intégration Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                        <li><a href="https://integrationnode.com/services/?src=shopify">Services de conseil</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Mentions légales</h4>
-                    <p class="small-text">Non affilié à Odoo S.A. ni à Shopify Inc.</p>
-                    <p class="small-text">Odoo est une marque déposée de Odoo S.A. ; Shopify est une marque déposée de Shopify Inc.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2026 IntegrationNode. Tous droits réservés.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Language Switcher Script -->
-    <script>
-    (function() {
-        // Configuration: Add new languages here
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var page = path.split('/').pop() || 'index.html';
-        if (page === '') page = 'index.html';
-
-        // Detect current language
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.includes('/' + LANGUAGES[i].path)) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        // Build menu
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            link.href = currentLang.path ? '../' + lang.path + page : lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
-
-        // Toggle dropdown
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        // Close on click outside
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca pie__marca--lineas"><div class="pie__nombre">IntegrationNode</div><p>Développé par OdooIntegrations Team</p><p>Non affilié à Odoo S.A. ni à Shopify Inc. Odoo est une marque déposée de Odoo S.A. ; Shopify est une marque déposée de Shopify Inc.</p></div>
+<div class="pie__col"><span class="pie__titulo">Produits</span>
+<a href="https://integrationnode.com/gmail-odoo/fr/">Intégration Gmail</a><a href="/shopify-odoo/fr/">Intégration Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (liste d&#39;attente)</a></div><div class="pie__col"><span class="pie__titulo">Shopify</span>
+<a href="/shopify-odoo/fr/pricing.html">Tarifs</a><a href="/shopify-odoo/fr/user-guide.html">Guide d&#39;utilisation</a><a href="/shopify-odoo/fr/blog.html">Blog</a><a href="/shopify-odoo/fr/changelog.html">Journal des modifications</a><a href="/shopify-odoo/fr/privacy.html">Politique de confidentialité</a><a href="mailto:odoointegrations.team@gmail.com">Support</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="https://integrationnode.com/fr/services/?src=shopify">Services de conseil</a></div>
+</div><p class="pie__copy">© 2026 IntegrationNode. Tous droits réservés.</p></footer>
 </body>
 </html>

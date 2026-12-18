@@ -1,0 +1,1469 @@
+{
+  "ruta": "index.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check – Vergleichen Sie jeden Auftrag zwischen Odoo und Shopify Feld für Feld, erhalten Sie sofort ein Urteil und eine übersichtliche Aufstellung aller Abweichungen. Nur lesende Chrome-Erweiterung.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Erkennen Sie Auftragsabweichungen zwischen Odoo und Shopify, bevor sie Sie Geld kosten. Feldgenaue Analyse, ein Urteil auf Basis des Fakturierten und eine Abweichungsübersicht – nur lesend.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Feldgenaue Auftragsanalyse zwischen Odoo und Shopify mit sofortigem Urteil und Abweichungsübersicht. Nur lesend.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/de/blog.html",
+        "/shopify-odoo/de/changelog.html",
+        "/shopify-odoo/de/pricing.html",
+        "/shopify-odoo/de/privacy.html",
+        "/shopify-odoo/de/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check - Compare any order between Odoo and Shopify field by field, get an instant verdict and a clear discrepancy breakdown. Read-only Chrome extension.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Catch order mismatches between Odoo and Shopify before they cost you. Field-by-field comparison, a verdict based on what's invoiced, and a discrepancy breakdown — read-only.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Field-by-field order comparison between Odoo and Shopify, with an instant verdict and discrepancy breakdown. Read-only.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/blog.html",
+        "/shopify-odoo/changelog.html",
+        "/shopify-odoo/pricing.html",
+        "/shopify-odoo/privacy.html",
+        "/shopify-odoo/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check - Compara cualquier pedido entre Odoo y Shopify campo a campo, obtén un veredicto instantáneo y un desglose claro de discrepancias. Extensión de Chrome de solo lectura.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Detecta discrepancias entre pedidos de Odoo y Shopify antes de que te cuesten dinero. Comparación campo a campo, veredicto basado en lo facturado y desglose de discrepancias — solo lectura.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Comparación de pedidos campo a campo entre Odoo y Shopify, con veredicto instantáneo y desglose de discrepancias. Solo lectura.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/es/blog.html",
+        "/shopify-odoo/es/changelog.html",
+        "/shopify-odoo/es/pricing.html",
+        "/shopify-odoo/es/privacy.html",
+        "/shopify-odoo/es/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check - Comparez n'importe quelle commande entre Odoo et Shopify champ par champ, obtenez un verdict instantané et un aperçu détaillé des écarts. Extension Chrome en lecture seule.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Détectez les divergences de commandes entre Odoo et Shopify avant qu'elles ne vous coûtent cher. Comparaison champ par champ, verdict basé sur le montant facturé et aperçu des écarts — en lecture seule.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Comparaison de commandes champ par champ entre Odoo et Shopify, avec un verdict instantané et un aperçu des écarts. En lecture seule.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/fr/blog.html",
+        "/shopify-odoo/fr/changelog.html",
+        "/shopify-odoo/fr/pricing.html",
+        "/shopify-odoo/fr/privacy.html",
+        "/shopify-odoo/fr/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check - Confronta qualsiasi ordine tra Odoo e Shopify campo per campo, ottieni un verdetto immediato e un riepilogo chiaro delle discrepanze. Estensione Chrome in sola lettura.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Individua le discrepanze tra gli ordini di Odoo e Shopify prima che ti costino. Confronto campo per campo, verdetto basato sul fatturato e riepilogo delle discrepanze — in sola lettura.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Confronto ordini campo per campo tra Odoo e Shopify, con verdetto immediato e riepilogo delle discrepanze. In sola lettura.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/it/blog.html",
+        "/shopify-odoo/it/changelog.html",
+        "/shopify-odoo/it/pricing.html",
+        "/shopify-odoo/it/privacy.html",
+        "/shopify-odoo/it/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check - Vergelijk elk order veld voor veld tussen Odoo en Shopify, krijg direct een verdicto en een duidelijk overzicht van afwijkingen. Alleen-lezen Chrome-extensie.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Onderschep order-discrepanties tussen Odoo en Shopify voordat ze je geld kosten. Veld-voor-veld vergelijking, een verdicto op basis van het gefactureerde bedrag en een afwijkingenlijst — alleen-lezen.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Veld-voor-veld ordervergelijking tussen Odoo en Shopify, met een direct verdicto en afwijkingsoverzicht. Alleen-lezen.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/nl/blog.html",
+        "/shopify-odoo/nl/changelog.html",
+        "/shopify-odoo/nl/pricing.html",
+        "/shopify-odoo/nl/privacy.html",
+        "/shopify-odoo/nl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check - Porównaj dowolne zamówienie między Odoo a Shopify pole po polu, uzyskaj natychmiastowy werdykt i przejrzysty podgląd rozbieżności. Rozszerzenie Chrome tylko do odczytu.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Wykrywaj niezgodności zamówień między Odoo a Shopify, zanim będą Cię kosztować. Porównanie pole po polu, werdykt oparty na tym, co zostało zafakturowane, i zestawienie rozbieżności — tylko do odczytu.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Porównanie zamówień pole po polu między Odoo a Shopify, z natychmiastowym werdyktem i zestawieniem rozbieżności. Tylko do odczytu.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pl/blog.html",
+        "/shopify-odoo/pl/changelog.html",
+        "/shopify-odoo/pl/pricing.html",
+        "/shopify-odoo/pl/privacy.html",
+        "/shopify-odoo/pl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check - Compare qualquer pedido entre o Odoo e o Shopify campo a campo, obtenha um veredicto imediato e um resumo claro das discrepâncias. Extensão Chrome só de leitura.",
+        "robots": "index, follow",
+        "verificacion": "TODO_SEARCH_CONSOLE",
+        "canonical": "https://integrationnode.com/shopify-odoo/",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/",
+          "en": "https://integrationnode.com/shopify-odoo/",
+          "es": "https://integrationnode.com/shopify-odoo/es/",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/",
+          "it": "https://integrationnode.com/shopify-odoo/it/",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/",
+          "x-default": "https://integrationnode.com/shopify-odoo/"
+        },
+        "og": {
+          "og:description": "Detete divergências de pedidos entre o Odoo e o Shopify antes que lhe custem dinheiro. Comparação campo a campo, veredicto baseado no faturado e resumo de discrepâncias — só de leitura.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Comparação de pedidos campo a campo entre o Odoo e o Shopify, com veredicto imediato e resumo de discrepâncias. Só de leitura.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "SoftwareApplication",
+                "@id": "https://integrationnode.com/shopify-odoo/#software",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "applicationCategory": "BusinessApplication",
+                "applicationSubCategory": "E-commerce Integration",
+                "operatingSystem": "Chrome Browser",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "downloadUrl": "https://integrationnode.com/shopify-odoo/",
+                "installUrl": "https://integrationnode.com/shopify-odoo/",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "screenshot": "https://integrationnode.com/shopify-odoo/assets/hero-screenshot.png",
+                "featureList": [
+                  "Field-by-field order comparison between Odoo and Shopify",
+                  "Global match/mismatch verdict",
+                  "Verdict based on the net invoiced amount (invoices minus refunds)",
+                  "Discrepancy breakdown: totals, taxes, quantities, line items, addresses",
+                  "Refunds, returns and order edits shown in context",
+                  "Cancelled order detection",
+                  "Zero-config Odoo instance autodetection",
+                  "Read-only — never writes to Odoo or Shopify"
+                ],
+                "offers": {
+                  "@type": "Offer",
+                  "name": "14-day free trial",
+                  "price": "0",
+                  "priceCurrency": "USD",
+                  "description": "Full functionality for 14 days. Paid Starter, Growth and Agency plans available after the trial."
+                },
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                }
+              },
+              {
+                "@type": "Organization",
+                "@id": "https://integrationnode.com/shopify-odoo/#organization",
+                "name": "IntegrationNode",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "email": "odoointegrations.team@gmail.com",
+                "description": "Developer of productivity tools for Odoo ERP users"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://integrationnode.com/shopify-odoo/#website",
+                "url": "https://integrationnode.com/shopify-odoo/",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Official website for the Odoo–Shopify Order Check Chrome extension",
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "inLanguage": "en"
+              },
+              {
+                "@type": "FAQPage",
+                "@id": "https://integrationnode.com/shopify-odoo/#faq",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What does Odoo–Shopify Order Check do?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When you open an order in Odoo or Shopify, the extension compares both systems field by field — totals, taxes, quantities, line items and addresses — and shows a global match/mismatch verdict with a breakdown of any discrepancies."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does it change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only. It never creates, edits or deletes data in Odoo or Shopify — it only reads, so it is safe to run on production."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Do I need to configure anything?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No setup is required. The extension auto-detects your Odoo instance and database from your active session. There are no instances to register, no API keys and no options page."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Why compare against the invoiced amount instead of the order?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "When an order is invoiced, the connector freezes the sale order, so comparing the original order produces false positives. The extension compares Shopify's current order against Odoo's net invoiced amount (invoices minus refunds), so partial invoices and refunds don't look like errors."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality. After the trial, the Starter, Growth and Agency plans are available — each covers your whole team and is scoped by how many Odoo instances and Shopify stores it includes."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pt/blog.html",
+        "/shopify-odoo/pt/changelog.html",
+        "/shopify-odoo/pt/pricing.html",
+        "/shopify-odoo/pt/privacy.html",
+        "/shopify-odoo/pt/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_hero",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_howitworks",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "features"
+      ]
+    }
+  },
+  "destinosNuevos": [
+    "/outlook-odoo/?src=menu",
+    "/outlook-odoo/?src=home",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_floating",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_cta"
+  ],
+  "destinosRetirados": [
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_starter",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_growth",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/home_pricing_agency"
+  ],
+  "cambiosBuscados": {
+    "ga4": "GA4 del dominio (G-0YPS5MV3D6) en lugar del identificador de ejemplo (decisión de Laciel, 13-dic; FR-013)",
+    "ahrefs": "sin Ahrefs, que nunca tuvo clave (decisión de Laciel, 13-dic)",
+    "verificacion": "sin TODO_SEARCH_CONSOLE, que nunca tuvo valor (research R2)",
+    "canonical": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    },
+    "og.og:url": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    }
+  }
+}

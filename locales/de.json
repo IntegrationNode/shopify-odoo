@@ -304,11 +304,14 @@
       "submit": "Senden",
       "success": "Danke — angekommen. Wir melden uns in Kürze.",
       "error": "Beim Senden deiner Nachricht ist etwas schiefgegangen. Schreib uns direkt an",
-      "connectorHint": "Beispiel: ein eigenes Modul unseres Integrators; die Shopify-Bestell-ID steht in x_shopify_ref…"
+      "connectorHint": "Beispiel: ein eigenes Modul unseres Integrators; die Shopify-Bestell-ID steht in x_shopify_ref…",
+      "nameError": "Geben Sie Ihren Namen ein.",
+      "emailError": "Geben Sie eine gültige E-Mail-Adresse ein, z. B. name@firma.de.",
+      "connectorError": "Geben Sie an, welchen Connector Sie verwenden.",
+      "sending": "Wird gesendet…"
     }
   },
   "nav": {
-    "logo": "Odoo–Shopify Order Check",
     "features": "Funktionen",
     "pricing": "Preise",
     "userGuide": "Benutzerhandbuch",
@@ -318,14 +321,25 @@
     "productsLabel": "Produkte",
     "productGmail": "Gmail-Integration",
     "productShopify": "Shopify-Integration",
-    "currentLang": "DE"
+    "currentLang": "DE",
+    "installShort": "Holen",
+    "sections": "Bereiche von Odoo–Shopify Order Check",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen",
+    "menuBack": "Zurück zum Menü",
+    "menu": "Menü",
+    "langLabel": "Sprache: {lang}",
+    "skipToContent": "Zum Inhalt springen",
+    "services": "Dienstleistungen",
+    "outlook": "Outlook"
   },
   "hero": {
     "title": "Odoo–Shopify-Auftragsabweichungen auf einen Blick erkennen",
     "subtitle": "Öffnen Sie einen beliebigen Auftrag und sehen Sie sofort, ob Odoo und Shopify übereinstimmen – Feld für Feld, mit einem klaren Urteil und einer Abweichungsübersicht. Nur lesend, kein Setup.",
     "badge": "Keine Konfiguration – erkennt Ihre Odoo-Instanz automatisch aus Ihrer Sitzung. Kein API-Schlüssel, kein Code.",
     "getExtension": "Erweiterung holen",
-    "learnMore": "Mehr erfahren"
+    "learnMore": "Mehr erfahren",
+    "noCard": "Keine Kreditkarte erforderlich"
   },
   "compatibility": {
     "title": "Kompatibel mit",
@@ -335,7 +349,8 @@
     "online": "Online",
     "onlineNote": "(*.odoo.com)",
     "odooSh": "Odoo.sh",
-    "selfHosted": "+ Shopify"
+    "selfHosted": "+ Shopify",
+    "editions": "Community und Enterprise"
   },
   "features": {
     "title": "Hauptfunktionen",
@@ -362,40 +377,6 @@
     "fast": {
       "title": "Nur lesend & sicher",
       "description": "Die Erweiterung erstellt, bearbeitet oder löscht niemals etwas in Odoo oder Shopify. Sie liest nur – von Tag eins an sicher auf Produktivsystemen."
-    }
-  },
-  "demos": {
-    "title": "In Aktion sehen",
-    "subtitle": "Fahren Sie mit der Maus über jede Demo, um die Erweiterung in Aktion zu erleben",
-    "search": {
-      "title": "Sofortiges Urteil",
-      "description": "Das Vergleichspanel erscheint automatisch, wenn Sie einen Auftrag öffnen, mit einem globalen Übereinstimmungs-/Abweichungsurteil.",
-      "badge": "Kernfunktion"
-    },
-    "createContact": {
-      "title": "Abweichungsübersicht",
-      "description": "Erweitern Sie jeden Auftrag, um Gesamtbeträge, Steuern, Mengen und Positionen Feld für Feld verglichen zu sehen.",
-      "badge": "Kernfunktion"
-    },
-    "companyTabs": {
-      "title": "Fakturiert vs. aktuell",
-      "description": "Sehen Sie den aktuellen Shopify-Auftrag neben Odoos netto fakturiertem Betrag, damit Teilrechnungen nie wie Fehler aussehen.",
-      "badge": "Kernfunktion"
-    },
-    "recentActivities": {
-      "title": "Kontext zu Rückerstattungen & Retouren",
-      "description": "Rückerstattungen und Retouren werden als Kontext neben der betroffenen Position angezeigt – nicht als falsche Abweichungen.",
-      "badge": "Kernfunktion"
-    },
-    "switchContacts": {
-      "title": "Erkennung stornierter Aufträge",
-      "description": "Stornierte Aufträge werden erkannt und mit einem deutlichen Banner gekennzeichnet, anstatt eine verwirrende Abweichung anzuzeigen.",
-      "badge": "Kernfunktion"
-    },
-    "setup": {
-      "title": "Automatische Erkennung ohne Konfiguration",
-      "description": "Verbindet sich über Ihre aktive Odoo-Sitzung – Instanz und Datenbank werden automatisch erkannt.",
-      "badge": "Schnellstart"
     }
   },
   "pricing": {
@@ -470,7 +451,9 @@
       "odooInstances": "Abgedeckte Odoo-Instanzen",
       "shopifyStores": "Abgedeckte Shopify-Shops",
       "companyWide": "Unternehmensweit (deckt Ihr gesamtes Team ab)",
-      "unlimited": "Unbegrenzt"
+      "unlimited": "Unbegrenzt",
+      "included": "Enthalten",
+      "notIncluded": "Nicht enthalten"
     },
     "cta": {
       "title": "Bereit, Auftragsabweichungen ein für alle Mal hinter sich zu lassen?",
@@ -515,7 +498,12 @@
       "feature3": "Unternehmensweit über Ihr gesamtes Team",
       "feature4": "Derselbe nur lesende, konfigurationsfreie Vergleich",
       "cta": "Kostenlos testen"
-    }
+    },
+    "planLabel": "Tarif",
+    "billingLegend": "Abrechnungszeitraum",
+    "announceMonthly": "Monatliche Preise",
+    "announceAnnual": "Jährliche Preise, 2 Monate gratis",
+    "previousPrice": "Bisheriger Preis"
   },
   "privacyPage": {
     "title": "Datenschutzrichtlinie",
@@ -671,6 +659,12 @@
       "title": "Rechtlicher Hinweis",
       "desc1": "Odoo–Shopify Order Check ist eine unabhängige Erweiterung und steht in keiner Verbindung mit Odoo S.A. oder Shopify Inc. und wird von diesen weder gebilligt noch gesponsert.",
       "desc2": "Odoo ist eine Marke von Odoo S.A.; Shopify ist eine Marke von Shopify Inc."
+    },
+    "website": {
+      "title": "Diese Website",
+      "intro": "Diese Website (integrationnode.com/shopify-odoo/) verwendet Google Analytics 4, um Besuche zu zählen: welche Seiten aufgerufen werden, aus welchem Land und welcher Stadt, mit welchem Gerät und Browser und über welche Seite oder welchen Link die Besucher hierher kommen. Google Analytics setzt eigene Cookies, um Besuche voneinander zu unterscheiden; Ihren Namen oder Ihre E-Mail-Adresse erhält es nicht.",
+      "extension": "Die Erweiterung verwendet Google Analytics nicht und sendet nichts dorthin, und die Deinstallationsseite lädt es nicht.",
+      "optOut": "Wenn Sie nicht gezählt werden möchten, blockieren Sie die Cookies dieser Website in Ihrem Browser oder installieren Sie das Deaktivierungs-Add-on von Google:"
     }
   },
   "changelogPage": {
@@ -788,21 +782,7 @@
     "sessionNote": "Nutzt Ihre vorhandene Odoo-Sitzung zur automatischen Erkennung der Instanz. Falls diese abläuft, fordert die Erweiterung Sie einfach auf, sich erneut bei Odoo anzumelden – sonst gibt es nichts zu verwalten."
   },
   "socialProof": {
-    "headline": "Entwickelt für Teams, die Odoo und Shopify gemeinsam über einen Connector betreiben",
-    "usersLabel": "Nutzer",
-    "countriesLabel": "Länder"
-  },
-  "testimonials": {
-    "title": "Was Nutzer sagen",
-    "subtitle": "Echtes Feedback von Teams, die Odoo Integration für Gmail täglich einsetzen.",
-    "items": {
-      "perryCaplan": {
-        "quote": "Löst so vieles in unserem E-Mail-lastigen Workflow.",
-        "author": "Perry Caplan",
-        "source": "Chrome Web Store-Bewertung",
-        "date": "24. Apr. 2026"
-      }
-    }
+    "headline": "Entwickelt für Teams, die Odoo und Shopify gemeinsam über einen Connector betreiben"
   },
   "blogArticle": {
     "backToBlog": "Zurück zum Blog",
@@ -946,7 +926,6 @@
     "pricing": "Preise",
     "userGuide": "Benutzerhandbuch",
     "changelog": "Versionshistorie",
-    "comparison": "Vergleich",
     "blog": "Blog",
     "privacy": "Datenschutzrichtlinie",
     "support": "Support",
@@ -955,6 +934,12 @@
     "odooTrademark": "Odoo ist eine Marke von Odoo S.A.; Shopify ist eine Marke von Shopify Inc.",
     "moreIntegrations": "Weitere Integrationen",
     "consultingServices": "Beratungsleistungen",
-    "copyright": "2026 IntegrationNode. Alle Rechte vorbehalten."
+    "copyright": "2026 IntegrationNode. Alle Rechte vorbehalten.",
+    "outlookWaitlist": "Outlook (Warteliste)"
+  },
+  "lectura": {
+    "nota": "Hinweis",
+    "aviso": "Achtung",
+    "visor": "Vergrößerter Screenshot"
   }
 }

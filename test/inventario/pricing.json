@@ -1,0 +1,1443 @@
+{
+  "ruta": "pricing.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Preise – Odoo–Shopify Order Check",
+        "descripcion": "Preise für Odoo–Shopify Order Check – Starten Sie mit einer 14-tägigen kostenlosen Testphase und wählen Sie dann Starter, Growth oder Agency. Die Pläne richten sich nach Odoo-Instanz und Shopify-Shops, unternehmensweit ohne Limit pro Nutzer. Feldgenauer Auftragsvergleich, nur lesend.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "14 Tage kostenlos testen, dann Starter, Growth oder Agency — nach Odoo-Instanz und Shopify-Shops, unternehmensweit. Feldgenauer Auftragsvergleich zwischen Odoo und Shopify — nur lesend.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Preise – Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "14 Tage kostenlos testen, dann Starter, Growth oder Agency — unternehmensweite Pläne nach Odoo-Instanz und Shopify-Shops. Nur lesender Auftragsvergleich.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Preise – Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/de/",
+        "/shopify-odoo/de/blog.html",
+        "/shopify-odoo/de/changelog.html",
+        "/shopify-odoo/de/privacy.html",
+        "/shopify-odoo/de/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "Pricing - Odoo–Shopify Order Check",
+        "descripcion": "Odoo–Shopify Order Check pricing - Start with a 14-day free trial, then pick Starter, Growth or Agency. Plans are scoped by Odoo instance and Shopify stores, company-wide with no per-user limit. Read-only field-by-field order comparison.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "14-day free trial, then Starter, Growth or Agency — scoped by Odoo instance and Shopify stores, company-wide. Field-by-field order comparison between Odoo and Shopify — read-only.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Pricing - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "14-day free trial, then Starter, Growth or Agency — company-wide plans scoped by Odoo instance and Shopify stores. Read-only order comparison between Odoo and Shopify.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Pricing - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/blog.html",
+        "/shopify-odoo/changelog.html",
+        "/shopify-odoo/privacy.html",
+        "/shopify-odoo/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Precios - Odoo–Shopify Order Check",
+        "descripcion": "Precios de Odoo–Shopify Order Check: empieza con una prueba gratuita de 14 días y luego elige Starter, Growth o Agency. Los planes se delimitan por instancia de Odoo y tiendas Shopify, para toda la empresa y sin límite por usuario. Comparación de pedidos campo a campo, solo lectura.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Prueba gratuita de 14 días y luego Starter, Growth o Agency: delimitados por instancia de Odoo y tiendas Shopify, para toda la empresa. Comparación de pedidos campo a campo entre Odoo y Shopify, solo lectura.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Precios - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Prueba gratuita de 14 días y luego Starter, Growth o Agency: planes para toda la empresa delimitados por instancia de Odoo y tiendas Shopify. Comparación de pedidos solo lectura.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Precios - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/es/",
+        "/shopify-odoo/es/blog.html",
+        "/shopify-odoo/es/changelog.html",
+        "/shopify-odoo/es/privacy.html",
+        "/shopify-odoo/es/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Tarifs - Odoo–Shopify Order Check",
+        "descripcion": "Tarifs d’Odoo–Shopify Order Check : démarrez avec un essai gratuit de 14 jours, puis choisissez Starter, Growth ou Agency. Les plans sont définis par instance Odoo et boutiques Shopify, pour toute l’entreprise et sans limite par utilisateur. Comparaison de commandes champ par champ, en lecture seule.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Essai gratuit de 14 jours, puis Starter, Growth ou Agency — définis par instance Odoo et boutiques Shopify, pour toute l’entreprise. Comparaison de commandes champ par champ entre Odoo et Shopify, en lecture seule.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Tarifs - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Essai gratuit de 14 jours, puis Starter, Growth ou Agency — des plans pour toute l’entreprise définis par instance Odoo et boutiques Shopify. Comparaison de commandes en lecture seule.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Tarifs - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/fr/",
+        "/shopify-odoo/fr/blog.html",
+        "/shopify-odoo/fr/changelog.html",
+        "/shopify-odoo/fr/privacy.html",
+        "/shopify-odoo/fr/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Prezzi - Odoo–Shopify Order Check",
+        "descripcion": "Prezzi di Odoo–Shopify Order Check: inizia con una prova gratuita di 14 giorni, poi scegli Starter, Growth o Agency. I piani sono definiti per istanza Odoo e negozi Shopify, per tutta l’azienda e senza limite per utente. Confronto degli ordini campo per campo, sola lettura.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Prova gratuita di 14 giorni, poi Starter, Growth o Agency — definiti per istanza Odoo e negozi Shopify, per tutta l’azienda. Confronto degli ordini campo per campo tra Odoo e Shopify — sola lettura.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Prezzi - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Prova gratuita di 14 giorni, poi Starter, Growth o Agency — piani per tutta l’azienda definiti per istanza Odoo e negozi Shopify. Confronto degli ordini in sola lettura.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Prezzi - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/it/",
+        "/shopify-odoo/it/blog.html",
+        "/shopify-odoo/it/changelog.html",
+        "/shopify-odoo/it/privacy.html",
+        "/shopify-odoo/it/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Prijzen - Odoo–Shopify Order Check",
+        "descripcion": "Prijzen van Odoo–Shopify Order Check — begin met een gratis proefperiode van 14 dagen en kies daarna Starter, Growth of Agency. Abonnementen worden bepaald per Odoo-instantie en Shopify-winkels, bedrijfsbreed zonder limiet per gebruiker. Veld-voor-veld ordervergelijking, alleen-lezen.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "14 dagen gratis proberen, daarna Starter, Growth of Agency — bepaald per Odoo-instantie en Shopify-winkels, bedrijfsbreed. Veld-voor-veld ordervergelijking tussen Odoo en Shopify — alleen-lezen.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Prijzen - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "14 dagen gratis proberen, daarna Starter, Growth of Agency — bedrijfsbrede abonnementen bepaald per Odoo-instantie en Shopify-winkels. Alleen-lezen ordervergelijking.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Prijzen - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/nl/",
+        "/shopify-odoo/nl/blog.html",
+        "/shopify-odoo/nl/changelog.html",
+        "/shopify-odoo/nl/privacy.html",
+        "/shopify-odoo/nl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Cennik - Odoo–Shopify Order Check",
+        "descripcion": "Cennik Odoo–Shopify Order Check — zacznij od 14-dniowego bezpłatnego okresu próbnego, a następnie wybierz Starter, Growth lub Agency. Plany są określone według instancji Odoo i sklepów Shopify, dla całej firmy i bez limitu na użytkownika. Porównanie zamówień pole po polu, tylko do odczytu.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "14-dniowy bezpłatny okres próbny, a następnie Starter, Growth lub Agency — określone według instancji Odoo i sklepów Shopify, dla całej firmy. Porównanie zamówień pole po polu między Odoo a Shopify — tylko do odczytu.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Cennik - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "14-dniowy bezpłatny okres próbny, a następnie Starter, Growth lub Agency — plany dla całej firmy określone według instancji Odoo i sklepów Shopify. Porównanie zamówień tylko do odczytu.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Cennik - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pl/",
+        "/shopify-odoo/pl/blog.html",
+        "/shopify-odoo/pl/changelog.html",
+        "/shopify-odoo/pl/privacy.html",
+        "/shopify-odoo/pl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Preços - Odoo–Shopify Order Check",
+        "descripcion": "Preços do Odoo–Shopify Order Check — comece com um período de teste gratuito de 14 dias e depois escolha Starter, Growth ou Agency. Os planos são definidos por instância Odoo e lojas Shopify, para toda a empresa e sem limite por utilizador. Comparação de pedidos campo a campo, só de leitura.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pricing.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/pricing.html",
+          "en": "https://integrationnode.com/shopify-odoo/pricing.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/pricing.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/pricing.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/pricing.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/pricing.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/pricing.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/pricing.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "og": {
+          "og:description": "Teste gratuito de 14 dias e depois Starter, Growth ou Agency — definidos por instância Odoo e lojas Shopify, para toda a empresa. Comparação de pedidos campo a campo entre Odoo e Shopify — só de leitura.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Preços - Odoo–Shopify Order Check",
+          "og:type": "website",
+          "og:url": "https://integrationnode.com/shopify-odoo/pricing.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Teste gratuito de 14 dias e depois Starter, Growth ou Agency — planos para toda a empresa definidos por instância Odoo e lojas Shopify. Comparação de pedidos só de leitura.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Preços - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Product",
+                "name": "Odoo–Shopify Order Check",
+                "description": "Read-only Chrome extension that compares any order between Odoo and Shopify field by field, with a global verdict based on the net invoiced amount and a clear discrepancy breakdown.",
+                "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+                "brand": {
+                  "@type": "Brand",
+                  "name": "IntegrationNode"
+                },
+                "offers": [
+                  {
+                    "@type": "Offer",
+                    "name": "14-day free trial",
+                    "price": "0",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Full functionality for 14 days. No credit card required to start."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Starter",
+                    "price": "19",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and 1 Shopify store, with no per-user limit. $19/month or $190/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Growth",
+                    "price": "39",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering 1 Odoo instance and unlimited Shopify stores. $39/month or $390/year."
+                  },
+                  {
+                    "@type": "Offer",
+                    "name": "Agency",
+                    "price": "79",
+                    "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock",
+                    "itemCondition": "https://schema.org/NewCondition",
+                    "description": "Company-wide plan covering unlimited Odoo instances and Shopify stores, with no scope restrictions. $79/month or $790/year."
+                  }
+                ]
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Is there a free trial?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Every install includes a 14-day free trial with full functionality and no credit card required to start."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Which plan should I choose: Starter, Growth or Agency?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "All three plans include the full extension — field-by-field order comparison, the verdict based on the net invoiced amount, refunds and returns shown in context, zero-config instance autodetection and read-only operation — and cover your whole team with no per-user limit. They differ only in scope: Starter covers 1 Odoo instance and 1 Shopify store, Growth covers 1 Odoo instance and unlimited Shopify stores, and Agency covers unlimited Odoo instances and Shopify stores."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How does activation work?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "After the trial you activate a paid license with a license key from Polar. There is no backend and no account to create inside the extension — you paste the key and the extension unlocks for your whole team."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I cancel or change my plan anytime?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes. Subscriptions, invoices and cancellation are all handled in Polar's hosted customer portal. You can cancel or change your plan at any time."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Does the extension change anything in Odoo or Shopify?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. The extension is strictly read-only on every plan. It only reads from Odoo and Shopify, so it is safe to run on production."
+                    }
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Pricing",
+                    "item": "https://integrationnode.com/shopify-odoo/pricing.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pt/",
+        "/shopify-odoo/pt/blog.html",
+        "/shopify-odoo/pt/changelog.html",
+        "/shopify-odoo/pt/privacy.html",
+        "/shopify-odoo/pt/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_free",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_cta_plus",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_navbar",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter"
+      ],
+      "formularios": [],
+      "anclas": [
+        "full-comparison"
+      ]
+    }
+  },
+  "destinosNuevos": [
+    "/outlook-odoo/?src=menu",
+    "/outlook-odoo/?src=home",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_plans"
+  ],
+  "destinosRetirados": [
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_starter",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_growth",
+    "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/pricing_agency"
+  ],
+  "cambiosBuscados": {
+    "ga4": "GA4 del dominio (G-0YPS5MV3D6) en lugar del identificador de ejemplo (decisión de Laciel, 13-dic; FR-013)",
+    "ahrefs": "sin Ahrefs, que nunca tuvo clave (decisión de Laciel, 13-dic)",
+    "verificacion": "sin TODO_SEARCH_CONSOLE, que nunca tuvo valor (research R2)",
+    "canonical": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    },
+    "og.og:url": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    }
+  }
+}

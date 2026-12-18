@@ -1,0 +1,10 @@
+{
+  "envios": [],
+  "destino": "/shopify-odoo/es/user-guide.html",
+  "estado": {
+    "error": false,
+    "gracias": false,
+    "botonActivo": true,
+    "correoConservado": false
+  }
+}

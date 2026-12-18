@@ -304,11 +304,14 @@
       "submit": "Invia",
       "success": "Grazie — ricevuto. Ti risponderemo a breve.",
       "error": "Qualcosa è andato storto nell'invio del messaggio. Scrivici direttamente a",
-      "connectorHint": "Esempio: un modulo su misura fatto dal nostro integratore; l'id dell'ordine Shopify sta in x_shopify_ref…"
+      "connectorHint": "Esempio: un modulo su misura fatto dal nostro integratore; l'id dell'ordine Shopify sta in x_shopify_ref…",
+      "nameError": "Scrivi il tuo nome.",
+      "emailError": "Scrivi un'email valida, ad esempio nome@azienda.com.",
+      "connectorError": "Dicci quale connettore usi.",
+      "sending": "Invio…"
     }
   },
   "nav": {
-    "logo": "Odoo–Shopify Order Check",
     "features": "Funzionalità",
     "pricing": "Prezzi",
     "userGuide": "Guida Utente",
@@ -318,14 +321,25 @@
     "productsLabel": "Prodotti",
     "productGmail": "Integrazione Gmail",
     "productShopify": "Integrazione Shopify",
-    "currentLang": "IT"
+    "currentLang": "IT",
+    "installShort": "Ottieni",
+    "sections": "Sezioni di Odoo–Shopify Order Check",
+    "menuOpen": "Apri menu",
+    "menuClose": "Chiudi menu",
+    "menuBack": "Torna al menu",
+    "menu": "Menu",
+    "langLabel": "Lingua: {lang}",
+    "skipToContent": "Vai al contenuto",
+    "services": "Servizi",
+    "outlook": "Outlook"
   },
   "hero": {
     "title": "Individua le discrepanze tra ordini Odoo–Shopify a colpo d'occhio",
     "subtitle": "Apri qualsiasi ordine e scopri immediatamente se Odoo e Shopify concordano — campo per campo, con un verdetto chiaro e un riepilogo delle discrepanze. In sola lettura, senza configurazione.",
     "badge": "Zero configurazione — rileva automaticamente la tua istanza Odoo dalla sessione. Nessuna chiave API, nessun codice.",
     "getExtension": "Ottieni l'Estensione",
-    "learnMore": "Scopri di Più"
+    "learnMore": "Scopri di Più",
+    "noCard": "Nessuna carta di credito per iniziare"
   },
   "compatibility": {
     "title": "Compatibile con",
@@ -335,7 +349,8 @@
     "online": "Online",
     "onlineNote": "(*.odoo.com)",
     "odooSh": "Odoo.sh",
-    "selfHosted": "+ Shopify"
+    "selfHosted": "+ Shopify",
+    "editions": "Community ed Enterprise"
   },
   "features": {
     "title": "Funzionalità Principali",
@@ -362,40 +377,6 @@
     "fast": {
       "title": "In sola lettura e sicura",
       "description": "L'estensione non crea, modifica o elimina mai nulla in Odoo o Shopify. Legge soltanto — sicura da usare in produzione fin dal primo giorno."
-    }
-  },
-  "demos": {
-    "title": "Guardala in Azione",
-    "subtitle": "Passa il mouse su ogni demo per vedere l'estensione in azione",
-    "search": {
-      "title": "Verdetto immediato",
-      "description": "Il pannello di confronto appare automaticamente quando apri un ordine, con un verdetto globale di corrispondenza/discrepanza.",
-      "badge": "Core"
-    },
-    "createContact": {
-      "title": "Riepilogo delle discrepanze",
-      "description": "Espandi qualsiasi ordine per vedere totali, imposte, quantità e righe confrontate campo per campo.",
-      "badge": "Core"
-    },
-    "companyTabs": {
-      "title": "Fatturato vs corrente",
-      "description": "Vedi l'ordine corrente di Shopify accanto all'importo netto fatturato di Odoo, così le fatture parziali non sembrano mai errori.",
-      "badge": "Core"
-    },
-    "recentActivities": {
-      "title": "Contesto rimborsi e resi",
-      "description": "Rimborsi e resi sono mostrati come contesto accanto alla riga che interessano — non come false discrepanze.",
-      "badge": "Core"
-    },
-    "switchContacts": {
-      "title": "Rilevamento ordini cancellati",
-      "description": "Gli ordini cancellati vengono rilevati e segnalati con un banner chiaro invece di una confusa discrepanza.",
-      "badge": "Core"
-    },
-    "setup": {
-      "title": "Rilevamento automatico zero-config",
-      "description": "Si connette usando la tua sessione Odoo attiva — l'istanza e il database vengono rilevati automaticamente.",
-      "badge": "Avvio Rapido"
     }
   },
   "pricing": {
@@ -470,7 +451,9 @@
       "odooInstances": "Istanze Odoo coperte",
       "shopifyStores": "Negozi Shopify coperti",
       "companyWide": "Per tutta l’azienda (copre tutto il tuo team)",
-      "unlimited": "Illimitati"
+      "unlimited": "Illimitati",
+      "included": "Incluso",
+      "notIncluded": "Non incluso"
     },
     "cta": {
       "title": "Pronto a smettere di inseguire le discrepanze degli ordini?",
@@ -515,7 +498,12 @@
       "feature3": "Per tutta l’azienda, in tutto il tuo team",
       "feature4": "Lo stesso confronto in sola lettura e senza configurazione",
       "cta": "Inizia la prova gratuita"
-    }
+    },
+    "planLabel": "Piano",
+    "billingLegend": "Periodo di fatturazione",
+    "announceMonthly": "Prezzi mensili",
+    "announceAnnual": "Prezzi annuali, 2 mesi gratis",
+    "previousPrice": "Prezzo precedente"
   },
   "privacyPage": {
     "title": "Informativa sulla Privacy",
@@ -671,6 +659,12 @@
       "title": "Disclaimer Legale",
       "desc1": "Odoo–Shopify Order Check è un'estensione indipendente e non è affiliata, approvata o sponsorizzata da Odoo S.A. o Shopify Inc.",
       "desc2": "Odoo è un marchio di Odoo S.A.; Shopify è un marchio di Shopify Inc."
+    },
+    "website": {
+      "title": "Questo sito web",
+      "intro": "Questo sito web (integrationnode.com/shopify-odoo/) usa Google Analytics 4 per contare le visite: quali pagine vengono viste, da quale paese e città, con quale dispositivo e browser, e quale pagina o link ha portato qui il visitatore. Google Analytics imposta i propri cookie per distinguere le visite; non riceve il tuo nome né il tuo indirizzo email.",
+      "extension": "L’Estensione non usa Google Analytics e non gli invia nulla, e la pagina di disinstallazione non lo carica.",
+      "optOut": "Per non essere conteggiato, blocca i cookie di questo sito nel browser o installa il componente aggiuntivo di disattivazione di Google:"
     }
   },
   "changelogPage": {
@@ -788,21 +782,7 @@
     "sessionNote": "Usa la tua sessione Odoo esistente per rilevare l'istanza automaticamente. Se scade, l'estensione ti chiede semplicemente di rientrare in Odoo — nient'altro da gestire."
   },
   "socialProof": {
-    "headline": "Creata per i team che gestiscono Odoo e Shopify insieme tramite un connettore",
-    "usersLabel": "utenti",
-    "countriesLabel": "paesi"
-  },
-  "testimonials": {
-    "title": "Cosa dicono gli utenti",
-    "subtitle": "Feedback reali da team che usano Odoo Integration for Gmail ogni giorno.",
-    "items": {
-      "perryCaplan": {
-        "quote": "Risolve tantissimo nel nostro flusso di lavoro ricco di email.",
-        "author": "Perry Caplan",
-        "source": "Recensione su Chrome Web Store",
-        "date": "24 apr 2026"
-      }
-    }
+    "headline": "Creata per i team che gestiscono Odoo e Shopify insieme tramite un connettore"
   },
   "blogArticle": {
     "backToBlog": "Torna al blog",
@@ -946,7 +926,6 @@
     "pricing": "Prezzi",
     "userGuide": "Guida Utente",
     "changelog": "Changelog",
-    "comparison": "Confronto",
     "blog": "Blog",
     "privacy": "Informativa sulla Privacy",
     "support": "Supporto",
@@ -955,6 +934,12 @@
     "odooTrademark": "Odoo è un marchio di Odoo S.A.; Shopify è un marchio di Shopify Inc.",
     "moreIntegrations": "Altre integrazioni",
     "consultingServices": "Servizi di consulenza",
-    "copyright": "2026 IntegrationNode. Tutti i diritti riservati."
+    "copyright": "2026 IntegrationNode. Tutti i diritti riservati.",
+    "outlookWaitlist": "Outlook (lista d'attesa)"
+  },
+  "lectura": {
+    "nota": "Nota",
+    "aviso": "Attenzione",
+    "visor": "Screenshot ingrandito"
   }
 }

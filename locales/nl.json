@@ -304,11 +304,14 @@
       "submit": "Versturen",
       "success": "Bedankt — we hebben het. We komen snel bij je terug.",
       "error": "Er ging iets mis bij het versturen van je bericht. Mail ons direct op",
-      "connectorHint": "Voorbeeld: een module op maat van onze integrator; het Shopify-order-id staat in x_shopify_ref…"
+      "connectorHint": "Voorbeeld: een module op maat van onze integrator; het Shopify-order-id staat in x_shopify_ref…",
+      "nameError": "Vul je naam in.",
+      "emailError": "Vul een geldig e-mailadres in, zoals naam@bedrijf.nl.",
+      "connectorError": "Vertel ons welke connector je gebruikt.",
+      "sending": "Verzenden…"
     }
   },
   "nav": {
-    "logo": "Odoo–Shopify Order Check",
     "features": "Functies",
     "pricing": "Prijzen",
     "userGuide": "Handleiding",
@@ -318,14 +321,25 @@
     "productsLabel": "Producten",
     "productGmail": "Gmail-integratie",
     "productShopify": "Shopify-integratie",
-    "currentLang": "NL"
+    "currentLang": "NL",
+    "installShort": "Downloaden",
+    "sections": "Onderdelen van Odoo–Shopify Order Check",
+    "menuOpen": "Menu openen",
+    "menuClose": "Menu sluiten",
+    "menuBack": "Terug naar het menu",
+    "menu": "Menu",
+    "langLabel": "Taal: {lang}",
+    "skipToContent": "Naar de inhoud",
+    "services": "Diensten",
+    "outlook": "Outlook"
   },
   "hero": {
     "title": "Onderschep Odoo–Shopify orderafwijkingen in één oogopslag",
     "subtitle": "Open een order en zie direct of Odoo en Shopify overeenstemmen — veld voor veld, met een duidelijk verdicto en een afwijkingsoverzicht. Alleen-lezen, geen installatie.",
     "badge": "Nul configuratie — detecteert automatisch je Odoo-instantie uit je sessie. Geen API-sleutels, geen code.",
     "getExtension": "Extensie downloaden",
-    "learnMore": "Meer informatie"
+    "learnMore": "Meer informatie",
+    "noCard": "Geen creditcard om te beginnen"
   },
   "compatibility": {
     "title": "Werkt met",
@@ -335,7 +349,8 @@
     "online": "Online",
     "onlineNote": "(*.odoo.com)",
     "odooSh": "Odoo.sh",
-    "selfHosted": "+ Shopify"
+    "selfHosted": "+ Shopify",
+    "editions": "Community en Enterprise"
   },
   "features": {
     "title": "Belangrijkste functies",
@@ -362,40 +377,6 @@
     "fast": {
       "title": "Alleen-lezen & veilig",
       "description": "De extensie maakt, bewerkt of verwijdert nooit iets in Odoo of Shopify. Ze leest alleen — veilig te gebruiken in productie vanaf dag één."
-    }
-  },
-  "demos": {
-    "title": "Zie het in actie",
-    "subtitle": "Beweeg over elke demo om de extensie in actie te zien",
-    "search": {
-      "title": "Direct verdicto",
-      "description": "Het vergelijkingspaneel verschijnt automatisch wanneer je een order opent, met een globaal overeenkomst-/afwijkingsverdicto.",
-      "badge": "Kern"
-    },
-    "createContact": {
-      "title": "Afwijkingsoverzicht",
-      "description": "Klap een order uit om totalen, btw, aantallen en orderregels veld voor veld vergeleken te zien.",
-      "badge": "Kern"
-    },
-    "companyTabs": {
-      "title": "Gefactureerd versus huidig",
-      "description": "Zie het huidige Shopify-order naast het netto gefactureerde bedrag van Odoo, zodat gedeeltelijke facturen er nooit als fouten uitzien.",
-      "badge": "Kern"
-    },
-    "recentActivities": {
-      "title": "Terugbetaling & retourcontext",
-      "description": "Terugbetalingen en retouren worden als context naast de betreffende regel getoond — niet als valse afwijkingen.",
-      "badge": "Kern"
-    },
-    "switchContacts": {
-      "title": "Detectie van geannuleerde orders",
-      "description": "Geannuleerde orders worden gedetecteerd en gemarkeerd met een duidelijke banner in plaats van een verwarrende afwijking.",
-      "badge": "Kern"
-    },
-    "setup": {
-      "title": "Nul-configuratie autodetectie",
-      "description": "Maakt verbinding via je actieve Odoo-sessie — de instantie en database worden voor je gedetecteerd.",
-      "badge": "Snel starten"
     }
   },
   "pricing": {
@@ -470,7 +451,9 @@
       "odooInstances": "Gedekte Odoo-instanties",
       "shopifyStores": "Gedekte Shopify-winkels",
       "companyWide": "Bedrijfsbreed (dekt uw hele team)",
-      "unlimited": "Onbeperkt"
+      "unlimited": "Onbeperkt",
+      "included": "Inbegrepen",
+      "notIncluded": "Niet inbegrepen"
     },
     "cta": {
       "title": "Klaar om te stoppen met orderafwijkingen najagen?",
@@ -515,7 +498,12 @@
       "feature3": "Bedrijfsbreed over uw hele team",
       "feature4": "Dezelfde alleen-lezen, configuratievrije vergelijking",
       "cta": "Gratis proefperiode starten"
-    }
+    },
+    "planLabel": "Abonnement",
+    "billingLegend": "Factuurperiode",
+    "announceMonthly": "Maandprijzen",
+    "announceAnnual": "Jaarprijzen, 2 maanden gratis",
+    "previousPrice": "Vorige prijs"
   },
   "privacyPage": {
     "title": "Privacybeleid",
@@ -671,6 +659,12 @@
       "title": "Juridische disclaimer",
       "desc1": "Odoo–Shopify Order Check is een onafhankelijke extensie en is niet gelieerd aan, goedgekeurd door of gesponsord door Odoo S.A. of Shopify Inc.",
       "desc2": "Odoo is een handelsmerk van Odoo S.A.; Shopify is een handelsmerk van Shopify Inc."
+    },
+    "website": {
+      "title": "Deze website",
+      "intro": "Deze website (integrationnode.com/shopify-odoo/) gebruikt Google Analytics 4 om bezoeken te tellen: welke pagina’s worden bekeken, uit welk land en welke stad, met welk apparaat en welke browser, en via welke pagina of link de bezoeker hier kwam. Google Analytics plaatst eigen cookies om bezoeken van elkaar te onderscheiden; het ontvangt je naam of e-mailadres niet.",
+      "extension": "De extensie gebruikt Google Analytics niet en stuurt er niets naartoe, en de verwijderpagina laadt het niet.",
+      "optOut": "Wil je niet geteld worden, blokkeer dan de cookies van deze site in je browser of installeer de opt-out-add-on van Google:"
     }
   },
   "changelogPage": {
@@ -788,21 +782,7 @@
     "sessionNote": "Gebruikt je bestaande Odoo-sessie om de instantie automatisch te detecteren. Als die verloopt, vraagt de extensie je gewoon opnieuw in te loggen bij Odoo — verder niets te beheren."
   },
   "socialProof": {
-    "headline": "Gebouwd voor teams die Odoo en Shopify samen gebruiken via een connector",
-    "usersLabel": "gebruikers",
-    "countriesLabel": "landen"
-  },
-  "testimonials": {
-    "title": "Wat gebruikers zeggen",
-    "subtitle": "Echte feedback van teams die Odoo Integration for Gmail dagelijks gebruiken.",
-    "items": {
-      "perryCaplan": {
-        "quote": "Lost zo veel op in onze e-mailintensieve workflow.",
-        "author": "Perry Caplan",
-        "source": "Review in Chrome Web Store",
-        "date": "24 apr. 2026"
-      }
-    }
+    "headline": "Gebouwd voor teams die Odoo en Shopify samen gebruiken via een connector"
   },
   "blogArticle": {
     "backToBlog": "Terug naar de blog",
@@ -946,7 +926,6 @@
     "pricing": "Prijzen",
     "userGuide": "Handleiding",
     "changelog": "Wijzigingslogboek",
-    "comparison": "Vergelijking",
     "blog": "Blog",
     "privacy": "Privacybeleid",
     "support": "Ondersteuning",
@@ -955,6 +934,12 @@
     "odooTrademark": "Odoo is een handelsmerk van Odoo S.A.; Shopify is een handelsmerk van Shopify Inc.",
     "moreIntegrations": "Meer integraties",
     "consultingServices": "Adviesdiensten",
-    "copyright": "2026 IntegrationNode. Alle rechten voorbehouden."
+    "copyright": "2026 IntegrationNode. Alle rechten voorbehouden.",
+    "outlookWaitlist": "Outlook (wachtlijst)"
+  },
+  "lectura": {
+    "nota": "Opmerking",
+    "aviso": "Let op",
+    "visor": "Vergrote schermafbeelding"
   }
 }

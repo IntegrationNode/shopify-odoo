@@ -1,0 +1,1382 @@
+{
+  "ruta": "user-guide.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Benutzerhandbuch – Odoo–Shopify Order Check",
+        "descripcion": "Vollständiges Benutzerhandbuch für Odoo–Shopify Order Check. Erfahren Sie, wie Sie die Erweiterung installieren, das Übereinstimmungs-/Abweichungsurteil lesen, warum das Urteil auf dem netto fakturierten Betrag basiert, wie Rückerstattungen und Stornierungen als Kontext angezeigt werden und wie Sie Ihr Abonnement verwalten.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Installieren Sie Odoo–Shopify Order Check und lesen Sie das Urteil mit Zuversicht: Abweichungsübersicht, fakturiert vs. aktuell, Rückerstattungen und Stornierungen als Kontext sowie Abonnementverwaltung.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Benutzerhandbuch – Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Vollständige Anleitung zur Installation und Nutzung von Odoo–Shopify Order Check: Urteil, Abweichungsübersicht, fakturiert vs. aktuell und Abonnement.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Benutzerhandbuch – Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/de/",
+        "/shopify-odoo/de/blog.html",
+        "/shopify-odoo/de/changelog.html",
+        "/shopify-odoo/de/pricing.html",
+        "/shopify-odoo/de/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    },
+    "en": {
+      "head": {
+        "titulo": "User Guide - Odoo–Shopify Order Check",
+        "descripcion": "Complete user guide for Odoo–Shopify Order Check. Learn how to install it, read the match/mismatch verdict and discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations show as context, and how to manage your subscription.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Install Odoo–Shopify Order Check and read its verdict with confidence: discrepancy breakdown, invoiced vs current, refunds and cancellations as context, and subscription management.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "User Guide - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Complete guide to install and use Odoo–Shopify Order Check: verdict, discrepancy breakdown, invoiced vs current, and subscription.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "User Guide - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/blog.html",
+        "/shopify-odoo/changelog.html",
+        "/shopify-odoo/pricing.html",
+        "/shopify-odoo/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    },
+    "es": {
+      "head": {
+        "titulo": "Guía de Usuario - Odoo–Shopify Order Check",
+        "descripcion": "Guía de usuario completa de Odoo–Shopify Order Check. Aprende a instalarlo, interpretar el veredicto de coincidencia o discrepancia y el desglose, por qué el veredicto usa el importe neto facturado, cómo los reembolsos y cancelaciones aparecen como contexto, y cómo gestionar tu suscripción.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Instala Odoo–Shopify Order Check e interpreta su veredicto con confianza: desglose de discrepancias, facturado vs. actual, reembolsos y cancelaciones como contexto, y gestión de suscripción.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Guía de Usuario - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guía completa para instalar y usar Odoo–Shopify Order Check: veredicto, desglose de discrepancias, facturado vs. actual y suscripción.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Guía de Usuario - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/es/",
+        "/shopify-odoo/es/blog.html",
+        "/shopify-odoo/es/changelog.html",
+        "/shopify-odoo/es/pricing.html",
+        "/shopify-odoo/es/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    },
+    "fr": {
+      "head": {
+        "titulo": "Guide d'utilisation - Odoo–Shopify Order Check",
+        "descripcion": "Guide d'utilisation complet de Odoo–Shopify Order Check. Apprenez à l'installer, à lire le verdict correspondance/divergence et le détail des écarts, pourquoi le verdict utilise le montant net facturé, comment les remboursements et annulations s'affichent en contexte, et comment gérer votre abonnement.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Installez Odoo–Shopify Order Check et lisez son verdict en toute confiance : détail des écarts, facturé vs actuel, remboursements et annulations en contexte, et gestion de l'abonnement.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Guide d'utilisation - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guide complet pour installer et utiliser Odoo–Shopify Order Check : verdict, détail des écarts, facturé vs actuel et abonnement.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Guide d'utilisation - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/fr/",
+        "/shopify-odoo/fr/blog.html",
+        "/shopify-odoo/fr/changelog.html",
+        "/shopify-odoo/fr/pricing.html",
+        "/shopify-odoo/fr/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    },
+    "it": {
+      "head": {
+        "titulo": "Guida Utente - Odoo–Shopify Order Check",
+        "descripcion": "Guida utente completa di Odoo–Shopify Order Check. Scopri come installarlo, leggere il verdetto di corrispondenza/discrepanza, perché il verdetto usa l'importo netto fatturato, come rimborsi e cancellazioni appaiono come contesto, e come gestire il tuo abbonamento.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Installa Odoo–Shopify Order Check e leggi il suo verdetto con sicurezza: riepilogo delle discrepanze, fatturato vs corrente, rimborsi e cancellazioni come contesto, e gestione dell'abbonamento.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Guida Utente - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guida completa per installare e usare Odoo–Shopify Order Check: verdetto, riepilogo delle discrepanze, fatturato vs corrente e abbonamento.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Guida Utente - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/it/",
+        "/shopify-odoo/it/blog.html",
+        "/shopify-odoo/it/changelog.html",
+        "/shopify-odoo/it/pricing.html",
+        "/shopify-odoo/it/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    },
+    "nl": {
+      "head": {
+        "titulo": "Gebruikershandleiding - Odoo–Shopify Order Check",
+        "descripcion": "Volledige gebruikershandleiding voor Odoo–Shopify Order Check. Leer hoe je de extensie installeert, het verdicto (overeenkomst/afwijking) leest, waarom het verdicto het netto gefactureerde bedrag gebruikt, hoe terugbetalingen en annuleringen als context worden getoond en hoe je je abonnement beheert.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Installeer Odoo–Shopify Order Check en lees het verdicto met vertrouwen: afwijkingsoverzicht, gefactureerd versus huidig, terugbetalingen en annuleringen als context, en abonnementsbeheer.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Gebruikershandleiding - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Volledige gids om Odoo–Shopify Order Check te installeren en gebruiken: verdicto, afwijkingsoverzicht, gefactureerd versus huidig en abonnement.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Gebruikershandleiding - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/nl/",
+        "/shopify-odoo/nl/blog.html",
+        "/shopify-odoo/nl/changelog.html",
+        "/shopify-odoo/nl/pricing.html",
+        "/shopify-odoo/nl/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    },
+    "pl": {
+      "head": {
+        "titulo": "Przewodnik użytkownika - Odoo–Shopify Order Check",
+        "descripcion": "Kompletny przewodnik użytkownika Odoo–Shopify Order Check. Dowiedz się, jak go zainstalować, odczytać werdykt zgodności/niezgodności i zestawienie rozbieżności, dlaczego werdykt opiera się na kwocie netto zafakturowanej, jak zwroty i anulowania są wyświetlane jako kontekst oraz jak zarządzać subskrypcją.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Zainstaluj Odoo–Shopify Order Check i odczytaj jego werdykt z pewnością: zestawienie rozbieżności, zafakturowane vs bieżące, zwroty i anulowania jako kontekst oraz zarządzanie subskrypcją.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Przewodnik użytkownika - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Kompletny przewodnik instalacji i używania Odoo–Shopify Order Check: werdykt, zestawienie rozbieżności, zafakturowane vs bieżące oraz subskrypcja.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Przewodnik użytkownika - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pl/",
+        "/shopify-odoo/pl/blog.html",
+        "/shopify-odoo/pl/changelog.html",
+        "/shopify-odoo/pl/pricing.html",
+        "/shopify-odoo/pl/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    },
+    "pt": {
+      "head": {
+        "titulo": "Guia do Utilizador - Odoo–Shopify Order Check",
+        "descripcion": "Guia completo do utilizador para o Odoo–Shopify Order Check. Saiba como instalar, ler o veredicto de correspondência/divergência e o resumo de discrepâncias, por que o veredicto usa o valor líquido faturado, como os reembolsos e cancelamentos aparecem como contexto, e como gerir a sua subscrição.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/user-guide.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/user-guide.html",
+          "en": "https://integrationnode.com/shopify-odoo/user-guide.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/user-guide.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/user-guide.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/user-guide.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/user-guide.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/user-guide.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/user-guide.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "og": {
+          "og:description": "Instale o Odoo–Shopify Order Check e leia o seu veredicto com confiança: resumo de discrepâncias, faturado vs. atual, reembolsos e cancelamentos como contexto, e gestão de subscrição.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Guia do Utilizador - Odoo–Shopify Order Check",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/user-guide.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Guia completo para instalar e utilizar o Odoo–Shopify Order Check: veredicto, resumo de discrepâncias, faturado vs. atual e subscrição.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Guia do Utilizador - Odoo–Shopify Order Check"
+        },
+        "article": {},
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "TechArticle",
+                "@id": "https://integrationnode.com/shopify-odoo/user-guide.html#article",
+                "headline": "Odoo–Shopify Order Check — Complete User Guide",
+                "description": "Step-by-step guide to install and use Odoo–Shopify Order Check. Learn how to read the verdict, the discrepancy breakdown, why the verdict uses the net invoiced amount, how refunds and cancellations are shown as context, and how to manage your subscription.",
+                "datePublished": "2025-11-22T00:00:00+00:00",
+                "dateModified": "2026-02-22T00:00:00+00:00",
+                "author": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "publisher": {
+                  "@id": "https://integrationnode.com/shopify-odoo/#organization"
+                },
+                "mainEntityOfPage": {
+                  "@type": "WebPage",
+                  "@id": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                },
+                "keywords": [
+                  "odoo shopify order comparison",
+                  "odoo shopify reconciliation",
+                  "shopify odoo extension guide",
+                  "compare odoo shopify orders"
+                ],
+                "articleSection": "Documentation",
+                "inLanguage": "en",
+                "proficiencyLevel": "Beginner"
+              },
+              {
+                "@type": "HowTo",
+                "name": "How to compare an order with Odoo–Shopify Order Check",
+                "description": "Quick start guide for the Odoo–Shopify Order Check Chrome extension",
+                "totalTime": "PT1M",
+                "estimatedCost": {
+                  "@type": "MonetaryAmount",
+                  "currency": "USD",
+                  "value": "0"
+                },
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "position": 1,
+                    "name": "Install the extension",
+                    "text": "Visit the Chrome Web Store and click 'Add to Chrome' to install Odoo–Shopify Order Check.",
+                    "url": "https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei"
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 2,
+                    "name": "Sign in to Odoo",
+                    "text": "Open your Odoo instance in the same browser and sign in. The extension detects your instance and database from your active session — no API key required."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 3,
+                    "name": "Open an order",
+                    "text": "Open any order in Odoo or Shopify. The extension auto-detects it and injects a comparison panel."
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "position": 4,
+                    "name": "Read the verdict",
+                    "text": "The panel shows a global match or mismatch verdict and a field-by-field breakdown of any discrepancies."
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://integrationnode.com/shopify-odoo/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "User Guide",
+                    "item": "https://integrationnode.com/shopify-odoo/user-guide.html"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pt/",
+        "/shopify-odoo/pt/blog.html",
+        "/shopify-odoo/pt/changelog.html",
+        "/shopify-odoo/pt/pricing.html",
+        "/shopify-odoo/pt/privacy.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei landing/web/site/userguide_navbar"
+      ],
+      "formularios": [
+        {
+          "action": "https://api.web3forms.com/submit",
+          "method": "post",
+          "campos": [
+            "access_key hidden=9741a17f-91d5-420a-85eb-4c4a988d83d9",
+            "botcheck checkbox=",
+            "connector textarea",
+            "email email",
+            "name text",
+            "redirect hidden=https://integrationnode.com/shopify-odoo/user-guide.html#report-connector",
+            "src hidden=user-guide",
+            "subject hidden=Connector report — Odoo-Shopify Order Check"
+          ]
+        }
+      ],
+      "anclas": [
+        "breakdown",
+        "context",
+        "faq",
+        "from-shopify",
+        "getting-started",
+        "installation",
+        "invoiced",
+        "report-connector",
+        "settings",
+        "subscription",
+        "troubleshooting",
+        "verdict"
+      ]
+    }
+  },
+  "destinosNuevos": [
+    "/outlook-odoo/?src=menu",
+    "/outlook-odoo/?src=home"
+  ],
+  "destinosRetirados": [],
+  "cambiosBuscados": {
+    "ga4": "GA4 del dominio (G-0YPS5MV3D6) en lugar del identificador de ejemplo (decisión de Laciel, 13-dic; FR-013)",
+    "ahrefs": "sin Ahrefs, que nunca tuvo clave (decisión de Laciel, 13-dic)",
+    "verificacion": "sin TODO_SEARCH_CONSOLE, que nunca tuvo valor (research R2)",
+    "canonical": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    },
+    "og.og:url": {
+      "idiomas": [
+        "es",
+        "fr",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "pl"
+      ],
+      "motivo": "cada página traducida es su propio canonical (research R1, R11.7)"
+    }
+  }
+}

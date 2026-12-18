@@ -1,0 +1,80 @@
+[
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.nav-global__in a.nav-global__marca",
+    "motivo": "marca de la barra global del diseño aprobado (spec 121); por debajo de 44 px, pero cumple WCAG 2.2 AA 2.5.8 (24 px) por la excepción de espaciado: un círculo de 24 px centrado en él no toca otro objetivo (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.nav-producto__in.nav-links a.nav-producto__nombre",
+    "motivo": "nombre del producto en su barra del diseño aprobado (spec 121); por debajo de 44 px, pero cumple WCAG 2.2 AA 2.5.8 (24 px) por la excepción de espaciado: un círculo de 24 px centrado en él no toca otro objetivo (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.nav-producto__in.nav-links a.boton.boton--relleno",
+    "motivo": "botón pequeño de la barra (28 px de alto, BarraA aprobada el 10-dic): pasa WCAG 2.2 AA 2.5.8 (24 px) (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "axe:link-name",
+    "elemento": "div.nav-producto__in.nav-links a.boton.boton--relleno",
+    "anchos": [
+      390
+    ],
+    "motivo": "falso positivo: en móvil el texto corto del botón va en ::after (data-corto) y axe no lee el contenido generado; Chrome sí lo da como nombre accesible (galería, comprobaciones/estados-faltan, spec 121) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.pie__col a",
+    "motivo": "enlaces del pie del diseño aprobado (spec 121); por debajo de 44 px, pero cumple WCAG 2.2 AA 2.5.8 (24 px) por la excepción de espaciado: un círculo de 24 px centrado en él no toca otro objetivo (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "ul.navegacion-rapida__lista li a",
+    "motivo": "entradas de «Navegación rápida» (LecturaGuiaMovil) del diseño aprobado (spec 121); por debajo de 44 px, pero cumple WCAG 2.2 AA 2.5.8 (24 px) por la excepción de espaciado: un círculo de 24 px centrado en él no toca otro objetivo (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "article.lectura-articulo a.enlace.lectura__volver",
+    "motivo": "«Volver al blog» (LecturaArticuloB): enlace de texto del diseño aprobado (spec 121), solo en su línea; WCAG 2.2 AA 2.5.8 (24 px) lo admite por la excepción de espaciado (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "p.lectura-fila__leer a.enlace",
+    "motivo": "«Leer el artículo» (LecturaBlogB): enlace de texto del diseño aprobado (spec 121), solo en su línea; WCAG 2.2 AA 2.5.8 (24 px) lo admite por la excepción de espaciado (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "p.negro__enlace.mv-t a.enlace.enlace--sobre-negro",
+    "motivo": "«Cómo tratamos tus datos» en el bloque negro: enlace de texto del diseño aprobado (spec 121), solo en su línea; WCAG 2.2 AA 2.5.8 (24 px) lo admite por la excepción de espaciado (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "fieldset.periodo label",
+    "motivo": "etiquetas del selector Mensual/Anual (36 px de alto, ficha 13 aprobada): pasan WCAG 2.2 AA 2.5.8 (24 px) (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "fieldset.periodo #planes-m",
+    "motivo": "radio oculto del selector (appearance: none, 1×1): el objetivo es su etiqueta, de 36 px (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "fieldset.periodo #planes-a",
+    "motivo": "radio oculto del selector (appearance: none, 1×1): el objetivo es su etiqueta, de 36 px (spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.formulario__campo label.formulario__etiqueta",
+    "motivo": "la etiqueta de «¿Qué podríamos mejorar?» (25 px de alto) es el título del campo: el objetivo es el área de texto de debajo, de más de 44 px; WCAG 2.2 AA 2.5.8 (24 px) se cumple (DesInicial, spec 123) Igual en la web de Shopify (spec 037), con las mismas piezas."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "div.prosa.lectura-articulo__prosa ul li a",
+    "motivo": "Enlaces de texto dentro de una lista de la prosa («Sigue leyendo» del artículo del blog de Shopify, spec 037): WCAG 2.2 AA 2.5.8 los exime por estar en una frase o lista de texto; la plantilla de lectura aprobada (LecturaArticuloB) los pinta así."
+  },
+  {
+    "comprobacion": "tactil",
+    "elemento": "p.planes__enlaces.tramos__enlaces a.enlace",
+    "motivo": "«Ver comparación completa» bajo los planes de Precios (ShopifyPrecios), como «p.planes__enlaces.mv-t a.enlace» en la web de Gmail: enlace de texto suelto de 20 px de alto; cumple WCAG 2.2 AA 2.5.8 (24 px) por la excepción de espaciado: no hay otro objetivo a menos de 24 px."
+  }
+]

@@ -1,450 +1,156 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumy w Odoo i Shopify się różnią? 8 przyczyn</title>
+<meta name="description" content="Shopify podaje jedną sumę, Odoo drugą. Osiem prawdziwych powodów różnicy — podatek, fakturowanie, zwroty, edycje, karty podarunkowe — i jak je rozróżnić.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html">
+<link rel="alternate" hreflang="en" href="https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"><link rel="alternate" hreflang="es" href="https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html"><link rel="alternate" hreflang="fr" href="https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html"><link rel="alternate" hreflang="de" href="https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html"><link rel="alternate" hreflang="it" href="https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html"><link rel="alternate" hreflang="pt" href="https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html"><link rel="alternate" hreflang="nl" href="https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html"><link rel="alternate" hreflang="pl" href="https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html">
+<link rel="alternate" hreflang="x-default" href="https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html">
+<meta property="og:type" content="article"><meta property="og:url" content="https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html"><meta property="og:title" content="Dlaczego sumy zamówień w Odoo i Shopify się nie zgadzają"><meta property="og:description" content="Osiem prawdziwych przyczyn rozbieżności kwot między Odoo a Shopify, każda z objawem, który ją zdradza, i dokładnym polem do sprawdzenia."><meta property="og:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png"><meta property="og:site_name" content="Odoo–Shopify Order Check">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Dlaczego sumy zamówień w Odoo i Shopify się nie zgadzają"><meta name="twitter:description" content="Osiem prawdziwych przyczyn rozbieżności kwot między Odoo a Shopify, każda z objawem, który ją zdradza, i dokładnym polem do sprawdzenia."><meta name="twitter:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
+<meta property="article:author" content="OdooIntegrations Team"><meta property="article:published_time" content="2026-08-25">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Odoo and Shopify order totals don't match: 8 real causes","description":"Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.","image":"https://integrationnode.com/shopify-odoo/assets/og-image.png","author":{"@type":"Organization","name":"OdooIntegrations Team"},"publisher":{"@type":"Organization","name":"IntegrationNode","logo":{"@type":"ImageObject","url":"https://integrationnode.com/shopify-odoo/favicon.png"}},"datePublished":"2026-08-25T00:00:00+00:00","dateModified":"2026-08-25T00:00:00+00:00","mainEntityOfPage":{"@type":"WebPage","@id":"https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Odoo–Shopify Order Check","item":"https://integrationnode.com/shopify-odoo/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://integrationnode.com/shopify-odoo/blog.html"},{"@type":"ListItem","position":3,"name":"Odoo and Shopify order totals don't match"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0YPS5MV3D6"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-0YPS5MV3D6');</script>
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../favicon.png">
 
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
-    <!-- Ahrefs Analytics -->
-    <script src="https://analytics.ahrefs.com/analytics.js" data-key="TODO_AHREFS_KEY" async></script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Shopify podaje jedną sumę, Odoo drugą. Osiem prawdziwych powodów różnicy — podatek, fakturowanie, zwroty, edycje, karty podarunkowe — i jak je rozróżnić.">
-    <meta name="robots" content="index, follow">
+<link rel="stylesheet" href="/shopify-odoo/assets/ui/sitio.564e67ce.css">
+<link rel="preload" href="/shopify-odoo/assets/ui/inter-latin.88a44ee5.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!(window.CSS&&CSS.supports('animation-trigger: --t play-forwards')&&CSS.supports('timeline-trigger: --t view()'))){var s=document.createElement('script');s.src="/shopify-odoo/assets/ui/movimiento.502fb3da.js";document.head.appendChild(s)}</script>
+<script defer src="/shopify-odoo/assets/ui/interaccion.b773a50f.js"></script>
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html">
-
-    <!-- Hreflang -->
-    <link rel="alternate" hreflang="en" href="https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="es" href="https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="fr" href="https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="de" href="https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="it" href="https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="pt" href="https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="nl" href="https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="pl" href="https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html">
-    <link rel="alternate" hreflang="x-default" href="https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html">
-    <meta property="og:title" content="Dlaczego sumy zamówień w Odoo i Shopify się nie zgadzają">
-    <meta property="og:description" content="Osiem prawdziwych przyczyn rozbieżności kwot między Odoo a Shopify, każda z objawem, który ją zdradza, i dokładnym polem do sprawdzenia.">
-    <meta property="og:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
-    <meta property="og:site_name" content="Odoo–Shopify Order Check">
-    <meta property="article:published_time" content="2026-08-25">
-    <meta property="article:author" content="OdooIntegrations Team">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dlaczego sumy zamówień w Odoo i Shopify się nie zgadzają">
-    <meta name="twitter:description" content="Osiem prawdziwych przyczyn rozbieżności kwot między Odoo a Shopify, każda z objawem, który ją zdradza, i dokładnym polem do sprawdzenia.">
-    <meta name="twitter:image" content="https://integrationnode.com/shopify-odoo/assets/og-image.png">
-
-    <title>Sumy w Odoo i Shopify się różnią? 8 przyczyn</title>
-    <link rel="icon" type="image/png" href="https://integrationnode.com/shopify-odoo/favicon.png">
-    <link rel="preload" as="font" type="font/woff2" href="https://integrationnode.com/shopify-odoo/fonts/material-symbols-outlined.woff2" crossorigin>
-    <link rel="stylesheet" href="https://integrationnode.com/shopify-odoo/fonts/outlined.css">
-    <link rel="stylesheet" href="https://integrationnode.com/shopify-odoo/style.css">
-
-    <!-- Schema.org Article -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Odoo and Shopify order totals don't match: 8 real causes",
-        "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
-        "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
-        "author": {
-            "@type": "Organization",
-            "name": "OdooIntegrations Team"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "IntegrationNode",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
-            }
-        },
-        "datePublished": "2026-08-25T00:00:00+00:00",
-        "dateModified": "2026-08-25T00:00:00+00:00",
-        "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
-        }
-    }
-    </script>
-
-    <!-- Schema.org Breadcrumb -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Odoo–Shopify Order Check", "item": "https://integrationnode.com/shopify-odoo/" },
-            { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://integrationnode.com/shopify-odoo/blog.html" },
-            { "@type": "ListItem", "position": 3, "name": "Odoo and Shopify order totals don't match" }
-        ]
-    }
-    </script>
 </head>
-<body>
-    <!-- Header with Navigation -->
-    <header class="pricing-header">
-        <div class="container">
-            <nav class="nav">
-                <a href="https://integrationnode.com/" class="logo">IntegrationNode</a>
-                <div class="nav-links">
-                    <a href="../#features">Funkcje</a>
-                    <a href="../pricing.html">Cennik</a>
-                    <a href="../user-guide.html">Przewodnik</a>
-                    <a href="../blog.html" class="active">Blog</a>
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=order-totals-mismatch&amp;utm_content=navbar" target="_blank" class="btn btn-sm btn-primary">Pobierz rozszerzenie</a>
-                    <div class="product-dropdown" id="product-dropdown">
-                        <button class="product-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">swap_horiz</span>
-                            <span>Produkty</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="product-menu" role="menu">
-                            <a class="product-item is-current" aria-current="true" href="../">Integracja z Shopify</a>
-                            <a class="product-item" role="menuitem" href="https://integrationnode.com/gmail-odoo/">Integracja z Gmailem</a>
-                        </div>
-                    </div>
-                    <div class="lang-dropdown" id="lang-dropdown">
-                        <button class="lang-toggle" aria-expanded="false" aria-haspopup="true">
-                            <span class="material-symbols-outlined">language</span>
-                            <span class="lang-current">PL</span>
-                            <span class="material-symbols-outlined arrow">expand_more</span>
-                        </button>
-                        <div class="lang-menu" role="menu"></div>
-                    </div>
-                </div>
-            </nav>
-        </div>
-    </header>
+<body data-pagina="blog/odoo-shopify-order-totals-dont-match">
+<a class="saltar" href="#contenido">Przejdź do treści</a><header class="cabecera">
+<nav class="nav-global" aria-label="IntegrationNode"><div class="nav-global__in">
+<a class="nav-global__marca" href="https://integrationnode.com/pl/">IntegrationNode</a>
+<a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/gmail-odoo/pl/">Gmail</a><a class="nav-global__enlace solo-escritorio" href="/shopify-odoo/pl/" aria-current="page">Shopify</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a><a class="nav-global__enlace solo-escritorio" href="https://integrationnode.com/pl/services/?src=shopify">Usługi</a>
+<button type="button" class="nav-global__enlace nav-global__idioma solo-escritorio" popovertarget="ui-idiomas" aria-label="PL · Język: Polski" data-interaccion>PL<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-idiomas" class="menu-idioma" popover><ul class="menu-idioma__lista"><li><a href="/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html" hreflang="en" lang="en">English</a></li><li><a href="/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html" hreflang="es" lang="es">Español</a></li><li><a href="/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html" hreflang="pl" lang="pl" aria-current="true">Polski<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li></ul></div>
+<button type="button" class="nav-global__menu solo-movil" commandfor="ui-menu" command="show-modal" aria-label="Otwórz menu" data-interaccion><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<dialog id="ui-menu" class="menu-global" aria-label="Menu">
+<div class="menu-global__capa" data-panel-contenido="menu">
+<div class="menu-global__cabeza"><a class="menu-global__marca" href="https://integrationnode.com/pl/">IntegrationNode</a><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Zamknij menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista"><li><a href="https://integrationnode.com/gmail-odoo/pl/">Gmail</a></li><li><a href="/shopify-odoo/pl/" aria-current="page">Shopify</a></li><li><a href="https://integrationnode.com/outlook-odoo/?src=menu">Outlook</a></li><li><a href="https://integrationnode.com/pl/services/?src=shopify">Usługi</a></li></ul>
+<div class="menu-global__idioma"><button type="button" data-panel="idiomas" aria-label="PL · Język: Polski"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.4 2.3 3.6 5 3.6 8s-1.2 5.7-3.6 8c-2.4-2.3-3.6-5-3.6-8s1.2-5.7 3.6-8z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Polski</span><svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</div>
+<div class="menu-global__capa" data-panel-contenido="idiomas" hidden>
+<div class="menu-global__cabeza"><button type="button" class="menu-global__boton menu-global__volver" data-panel="menu" aria-label="Wróć do menu"><svg width="12" height="18" viewBox="0 0 12 18" aria-hidden="true"><path d="M9 2.5L2.5 9 9 15.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button type="button" class="menu-global__boton menu-global__cerrar" commandfor="ui-menu" command="close" aria-label="Zamknij menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+<ul class="menu-global__lista menu-global__lista--idiomas"><li><a href="/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html" hreflang="en" lang="en">English</a></li><li><a href="/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html" hreflang="es" lang="es">Español</a></li><li><a href="/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html" hreflang="it" lang="it">Italiano</a></li><li><a href="/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html" hreflang="pl" lang="pl" aria-current="true">Polski<svg class="i-check" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li></ul>
+</div>
+</dialog>
+</div></nav><nav class="nav-producto" aria-label="Integracja z Shopify"><div class="nav-producto__in nav-links">
+<a class="nav-producto__nombre" href="/shopify-odoo/pl/">Integracja z Shopify</a>
+<a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/pl/#features">Funkcje</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/pl/pricing.html">Cennik</a><a class="nav-producto__enlace solo-escritorio" href="/shopify-odoo/pl/user-guide.html">Przewodnik</a><a class="nav-producto__enlace solo-escritorio actual" href="/shopify-odoo/pl/blog.html" aria-current="page">Blog</a>
+<button type="button" class="nav-producto__secciones solo-movil" popovertarget="ui-secciones" aria-label="Sekcje Odoo–Shopify Order Check" data-interaccion><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
+<div id="ui-secciones" class="menu-secciones" popover><ul><li><a href="/shopify-odoo/pl/#features">Funkcje</a></li><li><a href="/shopify-odoo/pl/pricing.html">Cennik</a></li><li><a href="/shopify-odoo/pl/user-guide.html">Przewodnik</a></li><li><a href="/shopify-odoo/pl/blog.html" aria-current="page">Blog</a></li></ul></div>
+<a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=order-totals-mismatch&amp;utm_content=navbar" class="boton boton--relleno boton--pequeno boton--nowrap btn-primary boton--corto" data-corto="Pobierz"><span class="boton__largo">Pobierz rozszerzenie</span></a>
+</div></nav>
+</header>
+<main id="contenido"><article class="lectura-articulo" data-interaccion>
+<a href="/shopify-odoo/pl/blog.html" class="enlace lectura__volver"><svg class="i-chev-izq" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M6.5 1.5L2 6l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Powrót do bloga</a>
+<h1 class="lectura-articulo__titulo">Sumy zamówień w Odoo i Shopify się nie zgadzają: 8 prawdziwych przyczyn</h1>
+<p class="lectura-articulo__meta">25 sierpnia 2026 · OdooIntegrations Team</p>
+<div class="prosa lectura-articulo__prosa">
+      <p>Shopify twierdzi, że zamówienie to 128,45. Zamówienie sprzedaży w Odoo pokazuje 106,16. Nikt niczego nie ruszał, konektor nie zgłasza błędów, a mimo to obie liczby są sprzeczne. W praktyce niemal każda rozbieżność kwot między Odoo a Shopify sprowadza się do jednej z ośmiu przyczyn — i każda zostawia inny ślad. Ten przewodnik omawia wszystkie osiem, podaje objaw, który zdradza każdą z nich, i wskazuje dokładne pole do sprawdzenia po obu stronach.</p>
+      <p>Dotyczy to każdego zamówienia Shopify żyjącego w Odoo, niezależnie od konektora, który je zaimportował: Shopify Odoo Connector od Emipro, Webkul, moduł OCA czy własny most. Nazwy pól poniżej pochodzą ze standardowych modeli Odoo oraz — tam, gdzie to istotne — z ustawień, które konektor zwykle udostępnia na rekordzie swojej instancji.</p>
 
-    <!-- Article Hero -->
-    <section class="article-hero">
-        <div class="container">
-            <a href="../blog.html" class="article-back">
-                <span class="material-symbols-outlined">arrow_back</span>
-                <span>Powrót do bloga</span>
-            </a>
-            <h1>Sumy zamówień w Odoo i Shopify się nie zgadzają: 8 prawdziwych przyczyn</h1>
-            <div class="article-meta">
-                <span class="article-date">25 sierpnia 2026</span>
-                <span class="article-author">OdooIntegrations Team</span>
-            </div>
-        </div>
-    </section>
+      <h2>Najpierw upewnij się, że porównujesz porównywalne liczby</h2>
+      <p>Zanim ruszysz na polowanie na błąd, sprawdź, co właściwie porównujesz. Oba systemy pokazują kilka „sum”, a one nie znaczą tego samego.</p>
+      <ul>
+          <li>Bieżąca suma Shopify — ile klient jest winien dzisiaj, po zwrotach i edycjach. W Admin API: currentTotalPriceSet.</li>
+          <li>Pierwotna suma Shopify — to, co uzgodniono przy płatności, przed późniejszymi zmianami: originalTotalPriceSet.</li>
+          <li>Suma zamówienia w Odoo — amount_total na sale.order: to, co zaimportował konektor, plus to, co później zsynchronizował ponownie.</li>
+          <li>Zafakturowane netto w Odoo — zaksięgowane faktury sprzedaży minus zaksięgowane korekty (account.move, move_type out_invoice i out_refund).</li>
+      </ul>
+      <p>To, że te cztery liczby się różnią, samo w sobie nie jest problemem. Jedyne realne pytanie brzmi: która para powinna się zgadzać — a to zależy od tego, jak daleko zaszło zamówienie. Zamówienie jeszcze niezafakturowane wymaga innego porównania niż takie, które zafakturowano, zwrócono i zmieniono.</p>
+      <div class="nota" role="note" aria-label="Uwaga"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div>Zasada praktyczna: gdy zamówienie zostało w Odoo zafakturowane, porównuj bieżącą sumę Shopify z kwotą netto z faktur. Wcześniej porównuj z sumą zamówienia sprzedaży i traktuj wynik jako tymczasowy.</div></div>
 
-    <!-- Article Content -->
-    <article class="article-section">
-        <div class="container">
-            <div class="article-content">
-                <!-- Intro -->
-                <p class="article-intro">Shopify twierdzi, że zamówienie to 128,45. Zamówienie sprzedaży w Odoo pokazuje 106,16. Nikt niczego nie ruszał, konektor nie zgłasza błędów, a mimo to obie liczby są sprzeczne. W praktyce niemal każda rozbieżność kwot między Odoo a Shopify sprowadza się do jednej z ośmiu przyczyn — i każda zostawia inny ślad. Ten przewodnik omawia wszystkie osiem, podaje objaw, który zdradza każdą z nich, i wskazuje dokładne pole do sprawdzenia po obu stronach.</p>
-                <p>Dotyczy to każdego zamówienia Shopify żyjącego w Odoo, niezależnie od konektora, który je zaimportował: Shopify Odoo Connector od Emipro, Webkul, moduł OCA czy własny most. Nazwy pól poniżej pochodzą ze standardowych modeli Odoo oraz — tam, gdzie to istotne — z ustawień, które konektor zwykle udostępnia na rekordzie swojej instancji.</p>
+      <h2>1. Przyczyna 1: ceny z podatkiem w cenie</h2>
+      <p>To najczęstszy fałszywy alarm i najłatwiejszy do wykluczenia. Jeśli ceny w Shopify zawierają podatek, a podatki w Odoo są ustawione jako „Wliczony w cenę”, to suma częściowa Shopify i kwota netto w Odoo mierzą dwie różne rzeczy: pierwsza jest brutto, druga netto.</p>
+      <p>Objaw jest jednoznaczny: różnica równa się dokładnie stawce podatku. 128,45 wobec 106,16 to nie zaokrąglenie, to 21 % VAT.</p>
+      <p>Rozwiązaniem jest wybór porównania, które przetrwa to ustawienie. Porównuj sumy brutto — bieżącą sumę Shopify z amount_total w Odoo — albo netto po obu stronach, odejmując w Odoo amount_tax od amount_total. Czego nigdy nie należy robić: porównywać sumy częściowej Shopify z amount_untaxed w Odoo, jeśli nie masz pewności, że obie strony są skonfigurowane tak samo.</p>
+      <div class="nota" role="note" aria-label="Uwaga"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2L22 20.5H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.1" fill="currentColor"/></svg><div>Rozbieżność wynikająca z cen brutto jest niewidoczna w zamówieniach bez podatku — eksport, wewnątrzwspólnotowe odwrotne obciążenie, klienci zwolnieni — więc konfiguracja może wyglądać poprawnie tygodniami i pęknąć przy pierwszym zamówieniu krajowym.</div></div>
 
-                <!-- Section 1: comparable numbers -->
-                <h2>
-                    <span>Najpierw upewnij się, że porównujesz porównywalne liczby</span>
-                </h2>
-                <p>Zanim ruszysz na polowanie na błąd, sprawdź, co właściwie porównujesz. Oba systemy pokazują kilka „sum”, a one nie znaczą tego samego.</p>
-                <ul>
-                    <li>Bieżąca suma Shopify — ile klient jest winien dzisiaj, po zwrotach i edycjach. W Admin API: currentTotalPriceSet.</li>
-                    <li>Pierwotna suma Shopify — to, co uzgodniono przy płatności, przed późniejszymi zmianami: originalTotalPriceSet.</li>
-                    <li>Suma zamówienia w Odoo — amount_total na sale.order: to, co zaimportował konektor, plus to, co później zsynchronizował ponownie.</li>
-                    <li>Zafakturowane netto w Odoo — zaksięgowane faktury sprzedaży minus zaksięgowane korekty (account.move, move_type out_invoice i out_refund).</li>
-                </ul>
-                <p>To, że te cztery liczby się różnią, samo w sobie nie jest problemem. Jedyne realne pytanie brzmi: która para powinna się zgadzać — a to zależy od tego, jak daleko zaszło zamówienie. Zamówienie jeszcze niezafakturowane wymaga innego porównania niż takie, które zafakturowano, zwrócono i zmieniono.</p>
-                <div class="tip-box">
-                    <span class="material-symbols-outlined">info</span>
-                    <span>Zasada praktyczna: gdy zamówienie zostało w Odoo zafakturowane, porównuj bieżącą sumę Shopify z kwotą netto z faktur. Wcześniej porównuj z sumą zamówienia sprzedaży i traktuj wynik jako tymczasowy.</span>
-                </div>
+      <h2>2. Przyczyna 2: zamówienie zamarza, faktura żyje dalej</h2>
+      <p>Konektory importują zamówienie Shopify do sale.order. Gdy tylko zostanie ono zafakturowane, większość przestaje wpychać do niego późniejsze zmiany — i słusznie: zafakturowane zamówienie to dokument księgowy, a nie lustro. Od tego momentu zamówienie zapisuje to, co zamówiono, a faktury to, co faktycznie obciążono.</p>
+      <p>Dlatego gdy zwrot przychodzi po fakturze, bieżąca suma Shopify spada, a zamówienie w Odoo stoi w miejscu. Pieniądze w Odoo owszem się poruszyły, tylko gdzie indziej: w korekcie, czyli account.move z move_type = out_refund.</p>
+      <p>Gdzie szukać: sale.order.invoice_ids daje wszystkie faktury i korekty powiązane z zamówieniem. Zsumuj zaksięgowane out_invoice, odejmij zaksięgowane out_refund — ta kwota netto powinna zgadzać się z bieżącą sumą Shopify. W wierszu miarodajną ilością jest qty_invoiced, a nie product_uom_qty.</p>
+      <p>To także powód, dla którego porównywanie zamówienia sprzedaży z Shopify daje coraz więcej fałszywych alarmów, im starsze jest zamówienie: porównujesz zdjęcie zrobione w chwili importu z żywym dokumentem.</p>
 
-                <!-- Section 2: tax-inclusive -->
-                <h2>
-                    <span class="section-number">1</span>
-                    <span>Przyczyna 1: ceny z podatkiem w cenie</span>
-                </h2>
-                <p>To najczęstszy fałszywy alarm i najłatwiejszy do wykluczenia. Jeśli ceny w Shopify zawierają podatek, a podatki w Odoo są ustawione jako „Wliczony w cenę”, to suma częściowa Shopify i kwota netto w Odoo mierzą dwie różne rzeczy: pierwsza jest brutto, druga netto.</p>
-                <p>Objaw jest jednoznaczny: różnica równa się dokładnie stawce podatku. 128,45 wobec 106,16 to nie zaokrąglenie, to 21 % VAT.</p>
-                <p>Rozwiązaniem jest wybór porównania, które przetrwa to ustawienie. Porównuj sumy brutto — bieżącą sumę Shopify z amount_total w Odoo — albo netto po obu stronach, odejmując w Odoo amount_tax od amount_total. Czego nigdy nie należy robić: porównywać sumy częściowej Shopify z amount_untaxed w Odoo, jeśli nie masz pewności, że obie strony są skonfigurowane tak samo.</p>
-                <div class="warning-box">
-                    <span class="material-symbols-outlined">warning</span>
-                    <span>Rozbieżność wynikająca z cen brutto jest niewidoczna w zamówieniach bez podatku — eksport, wewnątrzwspólnotowe odwrotne obciążenie, klienci zwolnieni — więc konfiguracja może wyglądać poprawnie tygodniami i pęknąć przy pierwszym zamówieniu krajowym.</span>
-                </div>
+      <h2>3. Przyczyna 3: zwroty — pieniądze zawsze się zgadzają, ilości niekoniecznie</h2>
+      <p>Zwroty w Shopify występują w dwóch odmianach i tylko jedna dotyka magazynu. Zwrot może oddać pieniądze i przyjąć sztuki z powrotem na stan albo oddać pieniądze i zostawić sztuki tam, gdzie są: towar uszkodzony, gest handlowy, częściowa korekta ceny.</p>
+      <p>W Admin API rozróżnienie żyje w każdym wierszu zwrotu, w polu restockType: NO_RESTOCK, CANCEL, RETURN lub LEGACY_RESTOCK. Dla uzgadniania oznacza to, że zwrot NO_RESTOCK obniża kwotę bez zmiany żywej ilości wiersza, więc kontrola ilości wiersz po wierszu może wyglądać na błędną, choć pieniądze są idealne.</p>
+      <p>To najczęściej źle odczytywana rozbieżność, bo instynkt każe ufać ilościom bardziej niż kwotom. Tutaj kwoty mają rację, a ilości mówią o czymś innym: o tym, co zafakturowano, wobec tego, co fizycznie wróciło.</p>
+      <div class="nota" role="note" aria-label="Uwaga"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div>Gdy chcesz wiedzieć, „co jeszcze żyje w tym wierszu”, czytaj currentQuantity, nie quantity. To drugie to ilość z płatności i nigdy się nie zmienia.</div></div>
 
-                <!-- Section 3: invoiced vs ordered -->
-                <h2>
-                    <span class="section-number">2</span>
-                    <span>Przyczyna 2: zamówienie zamarza, faktura żyje dalej</span>
-                </h2>
-                <p>Konektory importują zamówienie Shopify do sale.order. Gdy tylko zostanie ono zafakturowane, większość przestaje wpychać do niego późniejsze zmiany — i słusznie: zafakturowane zamówienie to dokument księgowy, a nie lustro. Od tego momentu zamówienie zapisuje to, co zamówiono, a faktury to, co faktycznie obciążono.</p>
-                <p>Dlatego gdy zwrot przychodzi po fakturze, bieżąca suma Shopify spada, a zamówienie w Odoo stoi w miejscu. Pieniądze w Odoo owszem się poruszyły, tylko gdzie indziej: w korekcie, czyli account.move z move_type = out_refund.</p>
-                <p>Gdzie szukać: sale.order.invoice_ids daje wszystkie faktury i korekty powiązane z zamówieniem. Zsumuj zaksięgowane out_invoice, odejmij zaksięgowane out_refund — ta kwota netto powinna zgadzać się z bieżącą sumą Shopify. W wierszu miarodajną ilością jest qty_invoiced, a nie product_uom_qty.</p>
-                <p>To także powód, dla którego porównywanie zamówienia sprzedaży z Shopify daje coraz więcej fałszywych alarmów, im starsze jest zamówienie: porównujesz zdjęcie zrobione w chwili importu z żywym dokumentem.</p>
+      <h2>4. Przyczyna 4: zamówienie zmieniono w Shopify po fakcie</h2>
+      <p>Edycja zamówień w Shopify zmienia zamówienie w miejscu: wiersze są dodawane, usuwane lub zmieniane ilościowo po tym, jak klient zapłacił. Shopify zachowuje obie liczby — originalTotalPriceSet dla płatności i currentTotalPriceSet dla zamówienia po edycji — a większość konektorów ponownie synchronizuje zamówienie sprzedaży, więc amount_total w Odoo podąża za edycją i przestaje odpowiadać temu, co zamówiono.</p>
+      <p>Samo w sobie jest to nieszkodliwe. Groźny wariant to edycja, która przychodzi po fakturze: wiersz już zafakturowany w Odoo zostaje usunięty w Shopify. Teraz Odoo zafakturowało więcej, niż Shopify kiedykolwiek pobierze. To nie jest artefakt wyświetlania, to realne nadmierne zafakturowanie i wymaga korekty.</p>
+      <p>Objaw: kwota netto z faktur w Odoo przewyższa bieżącą sumę Shopify, zamówienie nie ma zwrotu, a pierwotna suma Shopify jest wyższa od bieżącej. Gdy te trzy rzeczy zachodzą naraz, zamówienie zmieniono po zafakturowaniu.</p>
 
-                <!-- Section 4: refunds -->
-                <h2>
-                    <span class="section-number">3</span>
-                    <span>Przyczyna 3: zwroty — pieniądze zawsze się zgadzają, ilości niekoniecznie</span>
-                </h2>
-                <p>Zwroty w Shopify występują w dwóch odmianach i tylko jedna dotyka magazynu. Zwrot może oddać pieniądze i przyjąć sztuki z powrotem na stan albo oddać pieniądze i zostawić sztuki tam, gdzie są: towar uszkodzony, gest handlowy, częściowa korekta ceny.</p>
-                <p>W Admin API rozróżnienie żyje w każdym wierszu zwrotu, w polu restockType: NO_RESTOCK, CANCEL, RETURN lub LEGACY_RESTOCK. Dla uzgadniania oznacza to, że zwrot NO_RESTOCK obniża kwotę bez zmiany żywej ilości wiersza, więc kontrola ilości wiersz po wierszu może wyglądać na błędną, choć pieniądze są idealne.</p>
-                <p>To najczęściej źle odczytywana rozbieżność, bo instynkt każe ufać ilościom bardziej niż kwotom. Tutaj kwoty mają rację, a ilości mówią o czymś innym: o tym, co zafakturowano, wobec tego, co fizycznie wróciło.</p>
-                <div class="tip-box">
-                    <span class="material-symbols-outlined">info</span>
-                    <span>Gdy chcesz wiedzieć, „co jeszcze żyje w tym wierszu”, czytaj currentQuantity, nie quantity. To drugie to ilość z płatności i nigdy się nie zmienia.</span>
-                </div>
+      <h2>5. Przyczyna 5: karty podarunkowe, sprzedane i wykorzystane</h2>
+      <p>Karty podarunkowe wywołują dwie zupełnie różne rozbieżności w zależności od tego, po której stronie transakcji się znajdują — warto je starannie rozdzielić.</p>
+      <p>Sprzedaż karty podarunkowej. W Shopify wiersz ma znacznik isGiftCard i zwykle nie ma żadnego SKU. Konektory nie dopasowują go po SKU: wykrywają znacznik przy imporcie i kierują wiersz na dedykowany produkt skonfigurowany na instancji konektora (w Emipro gift_card_product_id). Jeśli twoje uzgadnianie dopasowuje wiersze po SKU, ta sama karta pojawia się jako dwa niepełne wiersze: jeden po stronie Shopify z nazwą i bez SKU, drugi po stronie Odoo z referencją wewnętrzną produktu syntetycznego. Karta jest w porządku; zły jest klucz dopasowania.</p>
+      <p>Płatność kartą podarunkową. Tutaj Shopify nie ma żadnego wiersza: karta użyta jako płatność jest środkiem płatniczym i pojawia się wyłącznie wśród bramek płatności zamówienia. Konektory, które muszą zbilansować płatność w Odoo, dodają wiersz ujemny — „Gift card for …” — wskazujący na ten sam produkt syntetyczny. Odoo ma wtedy o jeden wiersz więcej niż Shopify, a każdy naiwny widok wiersz po wierszu pokazuje wiersz bez odpowiednika.</p>
+      <div class="nota" role="note" aria-label="Uwaga"><svg class="i-nota" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="7.6" r="1.1" fill="currentColor"/></svg><div>Jeśli różnica to podejrzanie okrągła kwota, która pojawia się też wśród metod płatności zamówienia, szukaj karty podarunkowej, zanim zaczniesz szukać błędu w cenach.</div></div>
 
-                <!-- Section 5: order edits -->
-                <h2>
-                    <span class="section-number">4</span>
-                    <span>Przyczyna 4: zamówienie zmieniono w Shopify po fakcie</span>
-                </h2>
-                <p>Edycja zamówień w Shopify zmienia zamówienie w miejscu: wiersze są dodawane, usuwane lub zmieniane ilościowo po tym, jak klient zapłacił. Shopify zachowuje obie liczby — originalTotalPriceSet dla płatności i currentTotalPriceSet dla zamówienia po edycji — a większość konektorów ponownie synchronizuje zamówienie sprzedaży, więc amount_total w Odoo podąża za edycją i przestaje odpowiadać temu, co zamówiono.</p>
-                <p>Samo w sobie jest to nieszkodliwe. Groźny wariant to edycja, która przychodzi po fakturze: wiersz już zafakturowany w Odoo zostaje usunięty w Shopify. Teraz Odoo zafakturowało więcej, niż Shopify kiedykolwiek pobierze. To nie jest artefakt wyświetlania, to realne nadmierne zafakturowanie i wymaga korekty.</p>
-                <p>Objaw: kwota netto z faktur w Odoo przewyższa bieżącą sumę Shopify, zamówienie nie ma zwrotu, a pierwotna suma Shopify jest wyższa od bieżącej. Gdy te trzy rzeczy zachodzą naraz, zamówienie zmieniono po zafakturowaniu.</p>
+      <h2>6. Przyczyna 6: rabaty, gratisy i produkty-artefakty</h2>
+      <p>Shopify i Odoo modelują ten sam gest handlowy w różnych kształtach. Gratis w Shopify to drugi wiersz za 0,00. Rabat to kwota niesiona przez sam wiersz. Konektory Odoo często wyrażają jedno i drugie jako dodatkowy wiersz wskazujący na produkt syntetyczny skonfigurowany na instancji: zwykle produkt rabatowy, produkt korekty zwrotów, produkt ceł, produkt napiwku i produkt wysyłki.</p>
+      <p>Te wiersze-artefakty nie mają odpowiednika w lineItems Shopify. Wiersz po wierszu wyglądają jak duchy; w sumie są dokładnie tym, co sprawia, że obie kwoty się zgadzają. Ich usunięcie zepsułoby zamówienie, a nie naprawiło.</p>
+      <p>Jak porównywać poprawnie: agreguj wiersze po SKU przed dopasowaniem i wyklucz produkty skonfigurowane jako artefakty na instancji konektora. Gdy te dwie reguły działają, pozostałe różnice są prawdziwe.</p>
 
-                <!-- Section 6: gift cards -->
-                <h2>
-                    <span class="section-number">5</span>
-                    <span>Przyczyna 5: karty podarunkowe, sprzedane i wykorzystane</span>
-                </h2>
-                <p>Karty podarunkowe wywołują dwie zupełnie różne rozbieżności w zależności od tego, po której stronie transakcji się znajdują — warto je starannie rozdzielić.</p>
-                <p>Sprzedaż karty podarunkowej. W Shopify wiersz ma znacznik isGiftCard i zwykle nie ma żadnego SKU. Konektory nie dopasowują go po SKU: wykrywają znacznik przy imporcie i kierują wiersz na dedykowany produkt skonfigurowany na instancji konektora (w Emipro gift_card_product_id). Jeśli twoje uzgadnianie dopasowuje wiersze po SKU, ta sama karta pojawia się jako dwa niepełne wiersze: jeden po stronie Shopify z nazwą i bez SKU, drugi po stronie Odoo z referencją wewnętrzną produktu syntetycznego. Karta jest w porządku; zły jest klucz dopasowania.</p>
-                <p>Płatność kartą podarunkową. Tutaj Shopify nie ma żadnego wiersza: karta użyta jako płatność jest środkiem płatniczym i pojawia się wyłącznie wśród bramek płatności zamówienia. Konektory, które muszą zbilansować płatność w Odoo, dodają wiersz ujemny — „Gift card for …” — wskazujący na ten sam produkt syntetyczny. Odoo ma wtedy o jeden wiersz więcej niż Shopify, a każdy naiwny widok wiersz po wierszu pokazuje wiersz bez odpowiednika.</p>
-                <div class="tip-box">
-                    <span class="material-symbols-outlined">info</span>
-                    <span>Jeśli różnica to podejrzanie okrągła kwota, która pojawia się też wśród metod płatności zamówienia, szukaj karty podarunkowej, zanim zaczniesz szukać błędu w cenach.</span>
-                </div>
+      <h2>7. Przyczyna 7: wysyłka, cła i opłaty</h2>
+      <p>Wysyłka to w Shopify osobne pojęcie — wiersz wysyłki z własną ceną i podatkiem — podczas gdy w Odoo trafia zwykle jako zwykły wiersz zamówienia oznaczony is_delivery, wyceniony z produktu wysyłkowego konektora. Cła, napiwki i dopłaty do płatności działają tak samo.</p>
+      <p>Praktyczny skutek jest taki, że liczba wierszy prawie nigdy się nie zgadza, nawet przy idealnie zsynchronizowanym zamówieniu, a każde porównanie sum częściowych dziedziczy tę różnicę. Najpierw porównuj sumy; wiersze porównuj dopiero po wykluczeniu wierszy wysyłki i opłat po stronie Odoo.</p>
+      <p>To samo dotyczy osi dostawy: za wierszem usługi nie stoi żaden ruch magazynowy, więc jego ilość dostarczona zostaje na zawsze zerowa. To zachowanie poprawne, a nie zaległa wysyłka.</p>
 
-                <!-- Section 7: discounts and artifacts -->
-                <h2>
-                    <span class="section-number">6</span>
-                    <span>Przyczyna 6: rabaty, gratisy i produkty-artefakty</span>
-                </h2>
-                <p>Shopify i Odoo modelują ten sam gest handlowy w różnych kształtach. Gratis w Shopify to drugi wiersz za 0,00. Rabat to kwota niesiona przez sam wiersz. Konektory Odoo często wyrażają jedno i drugie jako dodatkowy wiersz wskazujący na produkt syntetyczny skonfigurowany na instancji: zwykle produkt rabatowy, produkt korekty zwrotów, produkt ceł, produkt napiwku i produkt wysyłki.</p>
-                <p>Te wiersze-artefakty nie mają odpowiednika w lineItems Shopify. Wiersz po wierszu wyglądają jak duchy; w sumie są dokładnie tym, co sprawia, że obie kwoty się zgadzają. Ich usunięcie zepsułoby zamówienie, a nie naprawiło.</p>
-                <p>Jak porównywać poprawnie: agreguj wiersze po SKU przed dopasowaniem i wyklucz produkty skonfigurowane jako artefakty na instancji konektora. Gdy te dwie reguły działają, pozostałe różnice są prawdziwe.</p>
+      <h2>8. Przyczyna 8: waluta, presentment money i zaokrąglenia</h2>
+      <p>Shopify zwraca każde pole pieniężne podwójnie: shopMoney w walucie twojego sklepu i presentmentMoney w walucie, którą faktycznie widział klient. Jeśli sprzedajesz w wielu walutach, konektor zaimportował jedną z nich, a ty możesz czytać tę drugą.</p>
+      <p>Odoo dokłada własne, drugie przeliczenie: zamówienie jest zapisane we własnej walucie i przeliczane na walutę firmy po kursie z danego dnia. Nieaktualny kurs daje niewielką różnicę, która zawsze przechyla się w tę samą stronę — to wiarygodna wskazówka, bo prawdziwe błędy rzadko bywają aż tak konsekwentne.</p>
+      <p>Jest też zwykłe zaokrąglenie. Różnice rzędu jednego do trzech groszy przy zamówieniach wielowierszowych z procentowymi rabatami w wierszach to zaokrąglenie, a gonienie za nimi to stracone popołudnie. Wszystko większe ma za sobą jedną z powyższych przyczyn.</p>
 
-                <!-- Section 8: shipping and fees -->
-                <h2>
-                    <span class="section-number">7</span>
-                    <span>Przyczyna 7: wysyłka, cła i opłaty</span>
-                </h2>
-                <p>Wysyłka to w Shopify osobne pojęcie — wiersz wysyłki z własną ceną i podatkiem — podczas gdy w Odoo trafia zwykle jako zwykły wiersz zamówienia oznaczony is_delivery, wyceniony z produktu wysyłkowego konektora. Cła, napiwki i dopłaty do płatności działają tak samo.</p>
-                <p>Praktyczny skutek jest taki, że liczba wierszy prawie nigdy się nie zgadza, nawet przy idealnie zsynchronizowanym zamówieniu, a każde porównanie sum częściowych dziedziczy tę różnicę. Najpierw porównuj sumy; wiersze porównuj dopiero po wykluczeniu wierszy wysyłki i opłat po stronie Odoo.</p>
-                <p>To samo dotyczy osi dostawy: za wierszem usługi nie stoi żaden ruch magazynowy, więc jego ilość dostarczona zostaje na zawsze zerowa. To zachowanie poprawne, a nie zaległa wysyłka.</p>
+      <h2>Szybki przewodnik: od objawu do przyczyny</h2>
+      <table class="tabla tabla--textos"><thead><tr><th scope="col">Co widzisz</th><th scope="col">Najbardziej prawdopodobna przyczyna</th><th scope="col">Gdzie sprawdzić</th></tr></thead>
+<tbody><tr><td>Różnica równa się dokładnie stawce podatku</td><td>Ceny z podatkiem w cenie</td><td>Podatek Odoo „Wliczony w cenę”; porównać sumy brutto</td></tr><tr><td>Odoo wyżej niż Shopify, zamówienie ma zwrot</td><td>Zwrot zaksięgowany po fakturze</td><td>account.move out_refund; qty_invoiced w wierszu</td></tr><tr><td>Odoo wyżej, brak zwrotu, w Shopify pierwotna &gt; bieżąca</td><td>Zamówienie zmienione po fakturze (nadmierne fakturowanie)</td><td>originalTotalPriceSet wobec currentTotalPriceSet</td></tr><tr><td>Kwoty się zgadzają, ilość jednego wiersza nie</td><td>Zwrot bez przyjęcia na magazyn</td><td>refundLineItems.restockType; currentQuantity</td></tr><tr><td>Jeden wiersz więcej w Odoo, okrągła różnica</td><td>Karta podarunkowa użyta jako płatność</td><td>Bramki płatności zamówienia; ujemny wiersz w Odoo</td></tr><tr><td>Jedna karta podarunkowa jako dwa niepełne wiersze</td><td>Dopasowanie po SKU zamiast po znaczniku karty</td><td>isGiftCard; produkt karty podarunkowej instancji</td></tr><tr><td>Dodatkowe wiersze Odoo z nazwą rabatu lub cła</td><td>Produkty-artefakty konektora</td><td>Produkt rabatu / cła / napiwku / wysyłki na instancji</td></tr><tr><td>Różnica rzędu kilku groszy</td><td>Zaokrąglenie lub kurs waluty</td><td>shopMoney wobec presentmentMoney; kurs dnia w Odoo</td></tr></tbody></table>
+<div class="fichas"><div class="ficha"><h3>Różnica równa się dokładnie stawce podatku</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Ceny z podatkiem w cenie</dd><dt>Gdzie sprawdzić</dt><dd>Podatek Odoo „Wliczony w cenę”; porównać sumy brutto</dd></dl></div><div class="ficha"><h3>Odoo wyżej niż Shopify, zamówienie ma zwrot</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Zwrot zaksięgowany po fakturze</dd><dt>Gdzie sprawdzić</dt><dd>account.move out_refund; qty_invoiced w wierszu</dd></dl></div><div class="ficha"><h3>Odoo wyżej, brak zwrotu, w Shopify pierwotna &gt; bieżąca</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Zamówienie zmienione po fakturze (nadmierne fakturowanie)</dd><dt>Gdzie sprawdzić</dt><dd>originalTotalPriceSet wobec currentTotalPriceSet</dd></dl></div><div class="ficha"><h3>Kwoty się zgadzają, ilość jednego wiersza nie</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Zwrot bez przyjęcia na magazyn</dd><dt>Gdzie sprawdzić</dt><dd>refundLineItems.restockType; currentQuantity</dd></dl></div><div class="ficha"><h3>Jeden wiersz więcej w Odoo, okrągła różnica</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Karta podarunkowa użyta jako płatność</dd><dt>Gdzie sprawdzić</dt><dd>Bramki płatności zamówienia; ujemny wiersz w Odoo</dd></dl></div><div class="ficha"><h3>Jedna karta podarunkowa jako dwa niepełne wiersze</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Dopasowanie po SKU zamiast po znaczniku karty</dd><dt>Gdzie sprawdzić</dt><dd>isGiftCard; produkt karty podarunkowej instancji</dd></dl></div><div class="ficha"><h3>Dodatkowe wiersze Odoo z nazwą rabatu lub cła</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Produkty-artefakty konektora</dd><dt>Gdzie sprawdzić</dt><dd>Produkt rabatu / cła / napiwku / wysyłki na instancji</dd></dl></div><div class="ficha"><h3>Różnica rzędu kilku groszy</h3><dl><dt>Najbardziej prawdopodobna przyczyna</dt><dd>Zaokrąglenie lub kurs waluty</dd><dt>Gdzie sprawdzić</dt><dd>shopMoney wobec presentmentMoney; kurs dnia w Odoo</dd></dl></div></div>
 
-                <!-- Section 9: currency and rounding -->
-                <h2>
-                    <span class="section-number">8</span>
-                    <span>Przyczyna 8: waluta, presentment money i zaokrąglenia</span>
-                </h2>
-                <p>Shopify zwraca każde pole pieniężne podwójnie: shopMoney w walucie twojego sklepu i presentmentMoney w walucie, którą faktycznie widział klient. Jeśli sprzedajesz w wielu walutach, konektor zaimportował jedną z nich, a ty możesz czytać tę drugą.</p>
-                <p>Odoo dokłada własne, drugie przeliczenie: zamówienie jest zapisane we własnej walucie i przeliczane na walutę firmy po kursie z danego dnia. Nieaktualny kurs daje niewielką różnicę, która zawsze przechyla się w tę samą stronę — to wiarygodna wskazówka, bo prawdziwe błędy rzadko bywają aż tak konsekwentne.</p>
-                <p>Jest też zwykłe zaokrąglenie. Różnice rzędu jednego do trzech groszy przy zamówieniach wielowierszowych z procentowymi rabatami w wierszach to zaokrąglenie, a gonienie za nimi to stracone popołudnie. Wszystko większe ma za sobą jedną z powyższych przyczyn.</p>
+      <h2>Pięciominutowa kontrola, którą można powtarzać</h2>
+      <p>Gdy rozbieżność ląduje na twoim biurku, ta kolejność rozwiązuje ją szybciej niż wpatrywanie się w dwa ekrany:</p>
+      <ol>
+          <li>Otwórz zamówienie w Shopify. Zapisz bieżącą sumę i sprawdź, czy ma zwroty albo czy było edytowane.</li>
+          <li>Otwórz zamówienie sprzedaży w Odoo. Zapisz amount_total i spójrz na invoice_status.</li>
+          <li>Jeśli jest zafakturowane: zsumuj zaksięgowane faktury, odejmij zaksięgowane korekty i porównaj tę liczbę — nie sumę zamówienia — z bieżącą sumą Shopify.</li>
+          <li>Jeśli nie jest jeszcze zafakturowane: porównaj z amount_total i traktuj wynik jako tymczasowy. Zmieni się w chwili zaksięgowania faktury.</li>
+          <li>Jeśli nadal się nie zgadzają, przejdź osiem przyczyn po kolei: najpierw podatek, potem fakturowanie, zwroty, edycje, karty podarunkowe, artefakty, wysyłka, waluta. Pierwsza, która pasuje, prawie zawsze jest odpowiedzią.</li>
+      </ol>
+      <p>Pięć minut na zamówienie jest w porządku, gdy zdarza się to dwa razy w miesiącu. Przestaje być w porządku, gdy pracownik obsługi klienta musi to robić przed odpowiedzią na każdy e-mail „naliczyliście mi złą kwotę”, albo gdy ktoś musi wyrywkowo sprawdzić dzień zamówień przed zamknięciem okresu.</p>
 
-                <!-- Section 10: quick reference table -->
-                <h2>
-                    <span>Szybki przewodnik: od objawu do przyczyny</span>
-                </h2>
-                <div class="table-scroll">
-                    <table class="article-table">
-                        <thead>
-                            <tr>
-                                <th>Co widzisz</th>
-                                <th>Najbardziej prawdopodobna przyczyna</th>
-                                <th>Gdzie sprawdzić</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Różnica równa się dokładnie stawce podatku</td>
-                                <td>Ceny z podatkiem w cenie</td>
-                                <td>Podatek Odoo „Wliczony w cenę”; porównać sumy brutto</td>
-                            </tr>
-                            <tr>
-                                <td>Odoo wyżej niż Shopify, zamówienie ma zwrot</td>
-                                <td>Zwrot zaksięgowany po fakturze</td>
-                                <td>account.move out_refund; qty_invoiced w wierszu</td>
-                            </tr>
-                            <tr>
-                                <td>Odoo wyżej, brak zwrotu, w Shopify pierwotna > bieżąca</td>
-                                <td>Zamówienie zmienione po fakturze (nadmierne fakturowanie)</td>
-                                <td>originalTotalPriceSet wobec currentTotalPriceSet</td>
-                            </tr>
-                            <tr>
-                                <td>Kwoty się zgadzają, ilość jednego wiersza nie</td>
-                                <td>Zwrot bez przyjęcia na magazyn</td>
-                                <td>refundLineItems.restockType; currentQuantity</td>
-                            </tr>
-                            <tr>
-                                <td>Jeden wiersz więcej w Odoo, okrągła różnica</td>
-                                <td>Karta podarunkowa użyta jako płatność</td>
-                                <td>Bramki płatności zamówienia; ujemny wiersz w Odoo</td>
-                            </tr>
-                            <tr>
-                                <td>Jedna karta podarunkowa jako dwa niepełne wiersze</td>
-                                <td>Dopasowanie po SKU zamiast po znaczniku karty</td>
-                                <td>isGiftCard; produkt karty podarunkowej instancji</td>
-                            </tr>
-                            <tr>
-                                <td>Dodatkowe wiersze Odoo z nazwą rabatu lub cła</td>
-                                <td>Produkty-artefakty konektora</td>
-                                <td>Produkt rabatu / cła / napiwku / wysyłki na instancji</td>
-                            </tr>
-                            <tr>
-                                <td>Różnica rzędu kilku groszy</td>
-                                <td>Zaokrąglenie lub kurs waluty</td>
-                                <td>shopMoney wobec presentmentMoney; kurs dnia w Odoo</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Section 11: five-minute check -->
-                <h2>
-                    <span>Pięciominutowa kontrola, którą można powtarzać</span>
-                </h2>
-                <p>Gdy rozbieżność ląduje na twoim biurku, ta kolejność rozwiązuje ją szybciej niż wpatrywanie się w dwa ekrany:</p>
-                <ol>
-                    <li>Otwórz zamówienie w Shopify. Zapisz bieżącą sumę i sprawdź, czy ma zwroty albo czy było edytowane.</li>
-                    <li>Otwórz zamówienie sprzedaży w Odoo. Zapisz amount_total i spójrz na invoice_status.</li>
-                    <li>Jeśli jest zafakturowane: zsumuj zaksięgowane faktury, odejmij zaksięgowane korekty i porównaj tę liczbę — nie sumę zamówienia — z bieżącą sumą Shopify.</li>
-                    <li>Jeśli nie jest jeszcze zafakturowane: porównaj z amount_total i traktuj wynik jako tymczasowy. Zmieni się w chwili zaksięgowania faktury.</li>
-                    <li>Jeśli nadal się nie zgadzają, przejdź osiem przyczyn po kolei: najpierw podatek, potem fakturowanie, zwroty, edycje, karty podarunkowe, artefakty, wysyłka, waluta. Pierwsza, która pasuje, prawie zawsze jest odpowiedzią.</li>
-                </ol>
-                <p>Pięć minut na zamówienie jest w porządku, gdy zdarza się to dwa razy w miesiącu. Przestaje być w porządku, gdy pracownik obsługi klienta musi to robić przed odpowiedzią na każdy e-mail „naliczyliście mi złą kwotę”, albo gdy ktoś musi wyrywkowo sprawdzić dzień zamówień przed zamknięciem okresu.</p>
-
-                <!-- Keep reading -->
-                <h3>Czytaj dalej</h3>
-                <ul>
-                    <li><a href="../user-guide.html">Przewodnik użytkownika</a></li>
-                    <li><a href="../pricing.html">Cennik</a></li>
-                    <li><a href="../changelog.html">Historia zmian</a></li>
-                </ul>
-
-                <!-- CTA -->
-                <div class="article-cta">
-                    <h3>Albo sprawdź to jednym kliknięciem</h3>
-                    <p>Odoo–Shopify Order Check wykonuje całe to porównanie za ciebie, wewnątrz strony zamówienia, którą i tak masz otwartą: sumy, podatki, ilości, wiersze, adresy i dostawę, przy czym zwroty i karty podarunkowe są traktowane jako kontekst, a nie jako błędy. Rozszerzenie działa tylko do odczytu — nigdy nie zapisuje do Odoo ani do Shopify — i nie wymaga żadnych kluczy API.</p>
-                    <a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=order-totals-mismatch&amp;utm_content=footer_cta" target="_blank" class="btn btn-primary btn-lg">Wypróbuj za darmo przez 14 dni</a>
-                </div>
-            </div>
-        </div>
-    </article>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>Odoo–Shopify Order Check</h4>
-                    <p><span>Stworzone przez</span> <strong>OdooIntegrations Team</strong></p>
-                </div>
-                <div class="footer-section">
-                    <h4>Zasoby</h4>
-                    <ul>
-                        <li><a href="../">Strona główna</a></li>
-                        <li><a href="../pricing.html">Cennik</a></li>
-                        <li><a href="../user-guide.html">Przewodnik użytkownika</a></li>
-                        <li><a href="../blog.html">Blog</a></li>
-                        <li><a href="../changelog.html">Historia zmian</a></li>
-                        <li><a href="../privacy.html">Polityka prywatności</a></li>
-                        <li><a href="mailto:odoointegrations.team@gmail.com">Wsparcie</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Więcej integracji</h4>
-                    <ul>
-                        <li><a href="https://integrationnode.com/gmail-odoo/">Integracja z Gmailem</a></li>
-                        <li><a href="https://integrationnode.com/shopify-odoo/">Integracja z Shopify</a></li>
-                        <li><a href="https://integrationnode.com/">IntegrationNode</a></li>
-                        <li><a href="https://integrationnode.com/services/?src=shopify">Usługi doradcze</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Informacje prawne</h4>
-                    <p class="small-text">Niezwiązane z Odoo S.A. ani Shopify Inc.</p>
-                    <p class="small-text">Odoo jest znakiem towarowym Odoo S.A.; Shopify jest znakiem towarowym Shopify Inc.</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>2026 IntegrationNode. Wszelkie prawa zastrzeżone.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Language Switcher Script (nested page: /blog/<article>.html) -->
-    <script>
-    (function() {
-        var LANGUAGES = [
-            { code: 'en', name: 'English', path: '' },
-            { code: 'es', name: 'Español', path: 'es/' },
-            { code: 'fr', name: 'Français', path: 'fr/' },
-            { code: 'de', name: 'Deutsch', path: 'de/' },
-            { code: 'it', name: 'Italiano', path: 'it/' },
-            { code: 'pt', name: 'Português', path: 'pt/' },
-            { code: 'nl', name: 'Nederlands', path: 'nl/' },
-            { code: 'pl', name: 'Polski', path: 'pl/' }
-        ];
-
-        var dropdown = document.getElementById('lang-dropdown');
-        if (!dropdown) return;
-
-        var toggle = dropdown.querySelector('.lang-toggle');
-        var menu = dropdown.querySelector('.lang-menu');
-        var path = window.location.pathname;
-        var parts = path.split('/').filter(Boolean);
-        // Always "blog/<file>.html" for this page, whatever the base path is.
-        var page = parts.slice(-2).join('/');
-
-        var currentLang = LANGUAGES[0];
-        for (var i = 1; i < LANGUAGES.length; i++) {
-            if (path.indexOf('/' + LANGUAGES[i].path) !== -1) {
-                currentLang = LANGUAGES[i];
-                break;
-            }
-        }
-
-        LANGUAGES.forEach(function(lang) {
-            if (lang.code === currentLang.code) return;
-            var link = document.createElement('a');
-            // From /blog/x.html -> ../<lang>/blog/x.html ; from /<lang>/blog/x.html -> ../../<lang2>/blog/x.html
-            link.href = (currentLang.path ? '../../' : '../') + lang.path + page;
-            link.textContent = lang.name;
-            link.setAttribute('role', 'menuitem');
-            link.setAttribute('data-lang', lang.code);
-            menu.appendChild(link);
-        });
-
-        toggle.addEventListener('click', function(e) {
-            e.preventDefault();
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', !expanded);
-            dropdown.classList.toggle('open');
-        });
-
-        document.addEventListener('click', function(e) {
-            if (!dropdown.contains(e.target)) {
-                toggle.setAttribute('aria-expanded', 'false');
-                dropdown.classList.remove('open');
-            }
-        });
-    })();
-    </script>
+      <h3>Czytaj dalej</h3>
+      <ul>
+          <li><a href="/shopify-odoo/pl/user-guide.html">Przewodnik użytkownika</a></li>
+          <li><a href="/shopify-odoo/pl/pricing.html">Cennik</a></li>
+          <li><a href="/shopify-odoo/pl/changelog.html">Historia zmian</a></li>
+      </ul></div>
+</article>
+<section class="salida-lectura"><div class="salida-lectura__caja salida-lectura__caja--estrecha">
+<h2 class="salida-lectura__titulo">Albo sprawdź to jednym kliknięciem</h2>
+<p class="salida-lectura__texto">Odoo–Shopify Order Check wykonuje całe to porównanie za ciebie, wewnątrz strony zamówienia, którą i tak masz otwartą: sumy, podatki, ilości, wiersze, adresy i dostawę, przy czym zwroty i karty podarunkowe są traktowane jako kontekst, a nie jako błędy. Rozszerzenie działa tylko do odczytu — nigdy nie zapisuje do Odoo ani do Shopify — i nie wymaga żadnych kluczy API.</p>
+<div class="salida-lectura__acciones"><a href="https://chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei/?utm_source=blog&amp;utm_medium=content&amp;utm_campaign=order-totals-mismatch&amp;utm_content=footer_cta" class="boton boton--relleno boton--normal">Wypróbuj za darmo przez 14 dni</a><a href="/shopify-odoo/pl/blog.html" class="enlace acciones__enlace">Powrót do bloga<svg class="i-chev" width="8" height="12" viewBox="0 0 8 12" aria-hidden="true"><path d="M1.5 1.5L6 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></div>
+</div></section>
+<dialog class="visor" data-visor-dialogo aria-label="Powiększony zrzut ekranu"></dialog>
+</main>
+<footer class="pie"><div class="pie__in">
+<div class="pie__marca pie__marca--lineas"><div class="pie__nombre">IntegrationNode</div><p>Stworzone przez OdooIntegrations Team</p><p>Niezwiązane z Odoo S.A. ani Shopify Inc. Odoo jest znakiem towarowym Odoo S.A.; Shopify jest znakiem towarowym Shopify Inc.</p></div>
+<div class="pie__col"><span class="pie__titulo">Produkty</span>
+<a href="https://integrationnode.com/gmail-odoo/pl/">Integracja z Gmailem</a><a href="/shopify-odoo/pl/">Integracja z Shopify</a><a href="https://integrationnode.com/outlook-odoo/?src=home">Outlook (lista oczekujących)</a></div><div class="pie__col"><span class="pie__titulo">Shopify</span>
+<a href="/shopify-odoo/pl/pricing.html">Cennik</a><a href="/shopify-odoo/pl/user-guide.html">Przewodnik użytkownika</a><a href="/shopify-odoo/pl/blog.html">Blog</a><a href="/shopify-odoo/pl/changelog.html">Historia zmian</a><a href="/shopify-odoo/pl/privacy.html">Polityka prywatności</a><a href="mailto:odoointegrations.team@gmail.com">Wsparcie</a></div><div class="pie__col"><span class="pie__titulo">IntegrationNode</span>
+<a href="https://integrationnode.com/pl/services/?src=shopify">Usługi doradcze</a></div>
+</div><p class="pie__copy">© 2026 IntegrationNode. Wszelkie prawa zastrzeżone.</p></footer>
 </body>
 </html>

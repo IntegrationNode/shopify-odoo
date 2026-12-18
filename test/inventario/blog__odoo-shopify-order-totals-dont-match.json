@@ -1,0 +1,862 @@
+{
+  "ruta": "blog/odoo-shopify-order-totals-dont-match.html",
+  "idiomas": {
+    "de": {
+      "head": {
+        "titulo": "Odoo und Shopify weichen ab? 8 echte Ursachen",
+        "descripcion": "Shopify nennt eine Summe, Odoo eine andere. Die 8 echten Gründe für die Abweichung — Steuer, Rechnung, Erstattungen, Bestelländerungen, Geschenkkarten — und wie man sie unterscheidet.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Acht echte Ursachen für eine Betragsabweichung zwischen Odoo und Shopify, jede mit dem Symptom, das sie verrät, und dem Feld, das man prüfen muss.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Warum die Summen von Odoo und Shopify nicht übereinstimmen",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Acht echte Ursachen für eine Betragsabweichung zwischen Odoo und Shopify, jede mit dem Symptom, das sie verrät, und dem Feld, das man prüfen muss.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Warum die Summen von Odoo und Shopify nicht übereinstimmen"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/de/",
+        "/shopify-odoo/de/blog.html",
+        "/shopify-odoo/de/changelog.html",
+        "/shopify-odoo/de/pricing.html",
+        "/shopify-odoo/de/privacy.html",
+        "/shopify-odoo/de/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "en": {
+      "head": {
+        "titulo": "Odoo and Shopify Totals Don't Match? 8 Real Causes",
+        "descripcion": "Shopify says one total, Odoo says another. The 8 real reasons the amounts differ — tax, invoicing, refunds, edits, gift cards — and how to tell them apart.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Eight real causes behind an Odoo–Shopify amount mismatch, each with the symptom that identifies it and the exact field to check.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Why Odoo and Shopify Order Totals Don't Match",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Eight real causes behind an Odoo–Shopify amount mismatch, each with the symptom that identifies it and the exact field to check.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Why Odoo and Shopify Order Totals Don't Match"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/blog.html",
+        "/shopify-odoo/changelog.html",
+        "/shopify-odoo/pricing.html",
+        "/shopify-odoo/privacy.html",
+        "/shopify-odoo/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "es": {
+      "head": {
+        "titulo": "¿Odoo y Shopify no cuadran? 8 causas reales",
+        "descripcion": "Shopify dice un total y Odoo otro. Las 8 razones reales por las que difieren los importes — impuestos, facturación, reembolsos, ediciones, tarjetas regalo — y cómo distinguirlas.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Ocho causas reales de un descuadre de importes entre Odoo y Shopify, cada una con el síntoma que la identifica y el campo exacto que hay que mirar.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Por qué los totales de Odoo y Shopify no cuadran",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Ocho causas reales de un descuadre de importes entre Odoo y Shopify, cada una con el síntoma que la identifica y el campo exacto que hay que mirar.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Por qué los totales de Odoo y Shopify no cuadran"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/es/",
+        "/shopify-odoo/es/blog.html",
+        "/shopify-odoo/es/changelog.html",
+        "/shopify-odoo/es/pricing.html",
+        "/shopify-odoo/es/privacy.html",
+        "/shopify-odoo/es/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "fr": {
+      "head": {
+        "titulo": "Totaux Odoo et Shopify différents ? 8 causes réelles",
+        "descripcion": "Shopify affiche un total, Odoo un autre. Les 8 vraies raisons de l'écart — TVA, facturation, remboursements, modifications, cartes cadeaux — et comment les distinguer.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Huit causes réelles d'un écart de montant entre Odoo et Shopify, chacune avec le symptôme qui l'identifie et le champ exact à vérifier.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Pourquoi les totaux Odoo et Shopify ne correspondent pas",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Huit causes réelles d'un écart de montant entre Odoo et Shopify, chacune avec le symptôme qui l'identifie et le champ exact à vérifier.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Pourquoi les totaux Odoo et Shopify ne correspondent pas"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/fr/",
+        "/shopify-odoo/fr/blog.html",
+        "/shopify-odoo/fr/changelog.html",
+        "/shopify-odoo/fr/pricing.html",
+        "/shopify-odoo/fr/privacy.html",
+        "/shopify-odoo/fr/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "it": {
+      "head": {
+        "titulo": "Totali Odoo e Shopify diversi? 8 cause reali",
+        "descripcion": "Shopify dice un totale, Odoo un altro. Le 8 ragioni reali della differenza — imposte, fatturazione, rimborsi, modifiche, gift card — e come distinguerle.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Otto cause reali di uno scostamento di importo tra Odoo e Shopify, ciascuna con il sintomo che la identifica e il campo esatto da controllare.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Perché i totali di Odoo e Shopify non coincidono",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Otto cause reali di uno scostamento di importo tra Odoo e Shopify, ciascuna con il sintomo che la identifica e il campo esatto da controllare.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Perché i totali di Odoo e Shopify non coincidono"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/it/",
+        "/shopify-odoo/it/blog.html",
+        "/shopify-odoo/it/changelog.html",
+        "/shopify-odoo/it/pricing.html",
+        "/shopify-odoo/it/privacy.html",
+        "/shopify-odoo/it/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "nl": {
+      "head": {
+        "titulo": "Odoo en Shopify verschillen? 8 echte oorzaken",
+        "descripcion": "Shopify noemt het ene totaal, Odoo het andere. De 8 echte redenen voor het verschil — btw, facturatie, terugbetalingen, orderwijzigingen, cadeaubonnen — en hoe je ze uit elkaar houdt.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Acht echte oorzaken van een bedragsverschil tussen Odoo en Shopify, elk met het symptoom dat het verraadt en het veld dat je moet controleren.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Waarom de totalen van Odoo en Shopify niet kloppen",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Acht echte oorzaken van een bedragsverschil tussen Odoo en Shopify, elk met het symptoom dat het verraadt en het veld dat je moet controleren.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Waarom de totalen van Odoo en Shopify niet kloppen"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/nl/",
+        "/shopify-odoo/nl/blog.html",
+        "/shopify-odoo/nl/changelog.html",
+        "/shopify-odoo/nl/pricing.html",
+        "/shopify-odoo/nl/privacy.html",
+        "/shopify-odoo/nl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pl": {
+      "head": {
+        "titulo": "Sumy w Odoo i Shopify się różnią? 8 przyczyn",
+        "descripcion": "Shopify podaje jedną sumę, Odoo drugą. Osiem prawdziwych powodów różnicy — podatek, fakturowanie, zwroty, edycje, karty podarunkowe — i jak je rozróżnić.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Osiem prawdziwych przyczyn rozbieżności kwot między Odoo a Shopify, każda z objawem, który ją zdradza, i dokładnym polem do sprawdzenia.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Dlaczego sumy zamówień w Odoo i Shopify się nie zgadzają",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Osiem prawdziwych przyczyn rozbieżności kwot między Odoo a Shopify, każda z objawem, który ją zdradza, i dokładnym polem do sprawdzenia.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Dlaczego sumy zamówień w Odoo i Shopify się nie zgadzają"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pl/",
+        "/shopify-odoo/pl/blog.html",
+        "/shopify-odoo/pl/changelog.html",
+        "/shopify-odoo/pl/pricing.html",
+        "/shopify-odoo/pl/privacy.html",
+        "/shopify-odoo/pl/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    },
+    "pt": {
+      "head": {
+        "titulo": "Totais do Odoo e da Shopify diferentes? 8 causas",
+        "descripcion": "A Shopify diz um total, o Odoo diz outro. As 8 razões reais para a diferença — impostos, faturação, reembolsos, edições, cartões-presente — e como distingui-las.",
+        "robots": "index, follow",
+        "verificacion": null,
+        "canonical": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+        "hreflang": {
+          "de": "https://integrationnode.com/shopify-odoo/de/blog/odoo-shopify-order-totals-dont-match.html",
+          "en": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html",
+          "es": "https://integrationnode.com/shopify-odoo/es/blog/odoo-shopify-order-totals-dont-match.html",
+          "fr": "https://integrationnode.com/shopify-odoo/fr/blog/odoo-shopify-order-totals-dont-match.html",
+          "it": "https://integrationnode.com/shopify-odoo/it/blog/odoo-shopify-order-totals-dont-match.html",
+          "nl": "https://integrationnode.com/shopify-odoo/nl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pl": "https://integrationnode.com/shopify-odoo/pl/blog/odoo-shopify-order-totals-dont-match.html",
+          "pt": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html",
+          "x-default": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "og": {
+          "og:description": "Oito causas reais de uma divergência de valores entre Odoo e Shopify, cada uma com o sintoma que a identifica e o campo exato a verificar.",
+          "og:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "og:site_name": "Odoo–Shopify Order Check",
+          "og:title": "Porque é que os totais do Odoo e da Shopify não coincidem",
+          "og:type": "article",
+          "og:url": "https://integrationnode.com/shopify-odoo/pt/blog/odoo-shopify-order-totals-dont-match.html"
+        },
+        "twitter": {
+          "twitter:card": "summary_large_image",
+          "twitter:description": "Oito causas reais de uma divergência de valores entre Odoo e Shopify, cada uma com o sintoma que a identifica e o campo exato a verificar.",
+          "twitter:image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+          "twitter:title": "Porque é que os totais do Odoo e da Shopify não coincidem"
+        },
+        "article": {
+          "article:author": "OdooIntegrations Team",
+          "article:published_time": "2026-08-25"
+        },
+        "ga4": "G-XXXXXXXXXX",
+        "ahrefs": "TODO_AHREFS_KEY",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Odoo and Shopify order totals don't match: 8 real causes",
+            "description": "Shopify says one total, Odoo says another. The eight real reasons an Odoo–Shopify order amount differs — tax-inclusive prices, invoicing, refunds, order edits, gift cards, discount artifacts, shipping and currency — each with the symptom that identifies it and the field to check.",
+            "image": "https://integrationnode.com/shopify-odoo/assets/og-image.png",
+            "author": {
+              "@type": "Organization",
+              "name": "OdooIntegrations Team"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "IntegrationNode",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://integrationnode.com/shopify-odoo/favicon.png"
+              }
+            },
+            "datePublished": "2026-08-25T00:00:00+00:00",
+            "dateModified": "2026-08-25T00:00:00+00:00",
+            "mainEntityOfPage": {
+              "@type": "WebPage",
+              "@id": "https://integrationnode.com/shopify-odoo/blog/odoo-shopify-order-totals-dont-match.html"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Odoo–Shopify Order Check",
+                "item": "https://integrationnode.com/shopify-odoo/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://integrationnode.com/shopify-odoo/blog.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Odoo and Shopify order totals don't match"
+              }
+            ]
+          }
+        ]
+      },
+      "destinos": [
+        "/",
+        "/gmail-odoo/",
+        "/services/?src=shopify",
+        "/shopify-odoo/",
+        "/shopify-odoo/pt/",
+        "/shopify-odoo/pt/blog.html",
+        "/shopify-odoo/pt/changelog.html",
+        "/shopify-odoo/pt/pricing.html",
+        "/shopify-odoo/pt/privacy.html",
+        "/shopify-odoo/pt/user-guide.html",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/footer_cta",
+        "chromewebstore.google.com/detail/chemgagmpiackpmhclekpacpfjmffbei blog/content/order-totals-mismatch/navbar"
+      ],
+      "formularios": [],
+      "anclas": []
+    }
+  },
+  "destinosNuevos": [
+    "/outlook-odoo/?src=menu",
+    "/outlook-odoo/?src=home"
+  ],
+  "destinosRetirados": [],
+  "cambiosBuscados": {
+    "ga4": "GA4 del dominio (G-0YPS5MV3D6) en lugar del identificador de ejemplo (decisión de Laciel, 13-dic; FR-013)",
+    "ahrefs": "sin Ahrefs, que nunca tuvo clave (decisión de Laciel, 13-dic)",
+    "verificacion": "sin TODO_SEARCH_CONSOLE, que nunca tuvo valor (research R2)"
+  }
+}
