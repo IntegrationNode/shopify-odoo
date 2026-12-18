@@ -4,15 +4,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { RAIZ } from '../herramientas/inventario.js';
 import { IDIOMAS } from '../sitio/prefijo.js';
 import { PLANES } from '../sitio/planes.js';
 
 const pagina = (l, f) => readFileSync(join(RAIZ, l === 'en' ? '' : l, f), 'utf8');
-// Los importes de main, tal como los escribía src/pricing.html (data-monthly / data-annual).
-const DE_MAIN = [...execFileSync('git', ['show', 'main:src/pricing.html'], { cwd: RAIZ }).toString().matchAll(/data-monthly="\$(\d+)" data-annual="\$(\d+)"/g)].map(([, m, a]) => [Number(m), Number(a)]);
+// Los importes de main, tal como los escribía src/pricing.html (data-monthly / data-annual), grabados en el inventario.
+const DE_MAIN = JSON.parse(readFileSync(join(RAIZ, 'test', 'inventario', 'precios.json'), 'utf8')).planes;
 
 test('los importes de los planes son los de main', () => {
   assert.deepEqual(PLANES.map((p) => [p.mensual, p.anual]), DE_MAIN);

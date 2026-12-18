@@ -1,0 +1,18 @@
+{
+  "ref": "23f8648",
+  "fuente": "src/pricing.html, data-monthly / data-annual",
+  "planes": [
+    [
+      19,
+      190
+    ],
+    [
+      39,
+      390
+    ],
+    [
+      79,
+      790
+    ]
+  ]
+}
