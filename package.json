@@ -13,7 +13,7 @@
     "check:design": "integrationnode-arnes"
   },
   "dependencies": {
-    "@integrationnode/ui": "file:.paquete/integrationnode-ui-1.3.0.tgz"
+    "@integrationnode/ui": "https://github.com/IntegrationNode/integrationnode.github.io/releases/download/ui-v1.3.0/integrationnode-ui-1.3.0.tgz"
   },
   "devDependencies": {
     "@playwright/test": "1.65.2",
