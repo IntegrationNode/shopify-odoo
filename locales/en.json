@@ -718,8 +718,13 @@
       "deliveryGhostRow": "No phantom rows in the delivery check",
       "deliveryGhostRowDesc": "Odoo-only service lines that never produce a delivery order (such as gift card payments) no longer appear in the delivery block."
     },
+    "v132": {
+      "date": "December 26, 2026",
+      "draftInvoice": "Draft invoices no longer show a false difference",
+      "draftInvoiceDesc": "If an order's only invoice was still a draft in Odoo, the panel said the order was invoiced, showed Odoo at 0 and flagged a difference that wasn't there. It now compares the original order with Shopify and tells you the invoice is still a draft."
+    },
     "v131": {
-      "date": "November 28, 2026",
+      "date": "December 8, 2026",
       "serverDown": "Odoo being down no longer looks like a logged-out session",
       "serverDownDesc": "When Odoo answered with a server error page (during maintenance or an update, for example), the panel said your session had expired. It now says the system could not be reached, so you know to try again later instead of logging in again."
     },

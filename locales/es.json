@@ -718,8 +718,13 @@
       "deliveryGhostRow": "Sin filas fantasma en la comprobación de entrega",
       "deliveryGhostRowDesc": "Las líneas de servicio solo de Odoo que nunca generan un albarán (como los pagos con tarjeta regalo) ya no aparecen en el bloque de entrega."
     },
+    "v132": {
+      "date": "26 de diciembre de 2026",
+      "draftInvoice": "Las facturas en borrador ya no muestran una diferencia falsa",
+      "draftInvoiceDesc": "Si la única factura de un pedido seguía en borrador en Odoo, el panel decía que el pedido estaba facturado, mostraba Odoo a 0 y marcaba una diferencia que no existía. Ahora compara el pedido original con Shopify y te avisa de que la factura sigue en borrador."
+    },
     "v131": {
-      "date": "28 de noviembre de 2026",
+      "date": "8 de diciembre de 2026",
       "serverDown": "Odoo caído ya no parece una sesión cerrada",
       "serverDownDesc": "Cuando Odoo respondía con una página de error del servidor (durante un mantenimiento o una actualización, por ejemplo), el panel decía que tu sesión había caducado. Ahora dice que no se pudo conectar con el sistema, para que sepas que debes volver a intentarlo más tarde en lugar de iniciar sesión de nuevo."
     },

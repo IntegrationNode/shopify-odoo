@@ -718,8 +718,13 @@
       "deliveryGhostRow": "Geen spookrijen meer in de leveringscontrole",
       "deliveryGhostRowDesc": "Serviceregels die alleen in Odoo bestaan en nooit een leveringsbon genereren (zoals betalingen met een cadeaubon) verschijnen niet meer in het leveringsblok."
     },
+    "v132": {
+      "date": "26 december 2026",
+      "draftInvoice": "Conceptfacturen tonen geen onterecht verschil meer",
+      "draftInvoiceDesc": "Als de enige factuur van een order in Odoo nog een concept was, meldde het paneel dat de order gefactureerd was, toonde het Odoo op 0 en markeerde het een verschil dat er niet was. Nu vergelijkt het de oorspronkelijke order met Shopify en meldt het dat de factuur nog een concept is."
+    },
     "v131": {
-      "date": "28 november 2026",
+      "date": "8 december 2026",
       "serverDown": "Een storing in Odoo lijkt niet langer op een verlopen sessie",
       "serverDownDesc": "Als Odoo antwoordde met een serverfoutpagina (bijvoorbeeld tijdens onderhoud of een update), meldde het paneel dat je sessie was verlopen. Nu meldt het dat het systeem niet bereikbaar is, zodat je weet dat je het later opnieuw moet proberen in plaats van opnieuw in te loggen."
     },

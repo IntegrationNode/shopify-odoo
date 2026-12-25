@@ -718,8 +718,13 @@
       "deliveryGhostRow": "Plus de lignes fantômes dans la vérification de livraison",
       "deliveryGhostRowDesc": "Les lignes de service présentes uniquement dans Odoo qui ne génèrent jamais de bon de livraison (comme les paiements par carte cadeau) n'apparaissent plus dans le bloc livraison."
     },
+    "v132": {
+      "date": "26 décembre 2026",
+      "draftInvoice": "Les factures brouillon n'affichent plus de fausse différence",
+      "draftInvoiceDesc": "Si la seule facture d'une commande était encore en brouillon dans Odoo, le panneau indiquait que la commande était facturée, affichait Odoo à 0 et signalait une différence qui n'existait pas. Il compare désormais la commande d'origine avec Shopify et vous indique que la facture est encore en brouillon."
+    },
     "v131": {
-      "date": "28 novembre 2026",
+      "date": "8 décembre 2026",
       "serverDown": "Une panne d'Odoo ne ressemble plus à une session fermée",
       "serverDownDesc": "Quand Odoo répondait par une page d'erreur du serveur (pendant une maintenance ou une mise à jour, par exemple), le panneau indiquait que votre session avait expiré. Il indique désormais que le système est injoignable : vous savez qu'il faut réessayer plus tard au lieu de vous reconnecter."
     },

@@ -718,8 +718,13 @@
       "deliveryGhostRow": "Brak widmowych wierszy w kontroli dostawy",
       "deliveryGhostRowDesc": "Wiersze usług istniejące tylko w Odoo, które nigdy nie generują dokumentu dostawy (np. płatności kartą podarunkową), nie pojawiają się już w bloku dostawy."
     },
+    "v132": {
+      "date": "26 grudnia 2026",
+      "draftInvoice": "Szkice faktur nie pokazują już fałszywej różnicy",
+      "draftInvoiceDesc": "Jeśli jedyna faktura zamówienia była w Odoo wciąż szkicem, panel informował, że zamówienie jest zafakturowane, pokazywał Odoo z wartością 0 i oznaczał różnicę, której nie było. Teraz porównuje pierwotne zamówienie z Shopify i informuje, że faktura jest wciąż szkicem."
+    },
     "v131": {
-      "date": "28 listopada 2026",
+      "date": "8 grudnia 2026",
       "serverDown": "Awaria Odoo nie wygląda już jak wygasła sesja",
       "serverDownDesc": "Gdy Odoo odpowiadało stroną błędu serwera (na przykład podczas prac konserwacyjnych lub aktualizacji), panel informował, że Twoja sesja wygasła. Teraz informuje, że nie udało się połączyć z systemem, więc wiesz, że trzeba spróbować ponownie później, zamiast logować się jeszcze raz."
     },

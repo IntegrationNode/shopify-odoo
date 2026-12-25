@@ -718,8 +718,13 @@
       "deliveryGhostRow": "Keine Phantomzeilen in der Lieferprüfung",
       "deliveryGhostRowDesc": "Nur in Odoo vorhandene Dienstleistungszeilen, die nie einen Lieferschein erzeugen (z. B. Zahlungen mit Geschenkkarte), erscheinen nicht mehr im Lieferblock."
     },
+    "v132": {
+      "date": "26. Dezember 2026",
+      "draftInvoice": "Rechnungsentwürfe zeigen keine falsche Abweichung mehr",
+      "draftInvoiceDesc": "War die einzige Rechnung eines Auftrags in Odoo noch ein Entwurf, meldete das Panel den Auftrag als abgerechnet, zeigte Odoo mit 0 an und markierte eine Abweichung, die es nicht gab. Jetzt vergleicht es den ursprünglichen Auftrag mit Shopify und weist Sie darauf hin, dass die Rechnung noch ein Entwurf ist."
+    },
     "v131": {
-      "date": "28. November 2026",
+      "date": "8. Dezember 2026",
       "serverDown": "Ein Ausfall von Odoo sieht nicht mehr wie eine abgelaufene Sitzung aus",
       "serverDownDesc": "Wenn Odoo mit einer Server-Fehlerseite antwortete (zum Beispiel während einer Wartung oder eines Updates), meldete das Panel, Ihre Sitzung sei abgelaufen. Jetzt meldet es, dass das System nicht erreichbar ist – so wissen Sie, dass Sie es später erneut versuchen sollten, statt sich neu anzumelden."
     },

@@ -718,8 +718,13 @@
       "deliveryGhostRow": "Sem linhas fantasma na verificação de entrega",
       "deliveryGhostRowDesc": "As linhas de serviço apenas do Odoo que nunca geram uma guia de entrega (como pagamentos com cartão-presente) já não aparecem no bloco de entrega."
     },
+    "v132": {
+      "date": "26 de dezembro de 2026",
+      "draftInvoice": "Faturas em rascunho não mostram mais uma diferença falsa",
+      "draftInvoiceDesc": "Se a única fatura de um pedido ainda estava em rascunho no Odoo, o painel dizia que o pedido estava faturado, mostrava o Odoo com 0 e marcava uma diferença que não existia. Agora ele compara o pedido original com o Shopify e avisa que a fatura ainda está em rascunho."
+    },
     "v131": {
-      "date": "28 de novembro de 2026",
+      "date": "8 de dezembro de 2026",
       "serverDown": "Odoo fora do ar não parece mais uma sessão encerrada",
       "serverDownDesc": "Quando o Odoo respondia com uma página de erro do servidor (durante uma manutenção ou uma atualização, por exemplo), o painel dizia que sua sessão tinha expirado. Agora ele diz que não foi possível conectar ao sistema, para você saber que deve tentar de novo mais tarde em vez de fazer login outra vez."
     },
